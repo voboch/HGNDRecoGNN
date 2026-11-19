@@ -1,0 +1,248 @@
+{
+  "state": "pass",
+  "scope": "software replay of previously scored odd files",
+  "config_sha256": "2b9f9d7062d73e2bb8ae81732104200eaac97d9255a861d5f56b461b7ff83bd9",
+  "entry_point_sha256": "f99345135728ef8fe2bb57ece775b979bd34ea184098c978ad794e954ecb8b1b",
+  "scorer_sha256": "cb925323f0327f946d3ef422da0b25991706f17e74be0a7150cdfb4aceb0ec09",
+  "architecture_sha256": "ef21cfd8aa033fbae1b8a39fed699fa7ffa846a78349bdcb9b4e0feb7a6a0acd",
+  "environment": {
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.11.14",
+    "torch": "2.7.1",
+    "torch_geometric": "2.7.0",
+    "torch_threads": 2,
+    "device": "cpu"
+  },
+  "recipe": {
+    "model": "student_dynedge",
+    "seed": 42,
+    "architecture": {
+      "hidden": 128,
+      "num_layers": 4,
+      "dropout": 0.1,
+      "k": 8
+    },
+    "epochs": 30,
+    "batch_size": 256,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "scheduler": "multistep",
+    "milestones": [
+      10,
+      15,
+      25
+    ],
+    "gamma": 0.1,
+    "validation_aggregation": "population",
+    "loss": "native hetero_cluster_loss: BCEWithLogits + 0.5 signal SmoothL1",
+    "selector": "minimum population validation composite loss",
+    "threshold": "first of 401 validation cuts [0.001,0.999] reaching count purity 0.70",
+    "previously_opened_test": true
+  },
+  "checkpoints": {
+    "checkpoints/epoch_022.pt": "b08feaf74f3dde3c30b8c2c42ef5cd56009badaf628d8060ba24139ae173785c",
+    "checkpoints/epoch_023.pt": "1b1ccd0762784d1e0a96b48a7108ed6a8568009b2a1076d85b8dad9310e2abe5"
+  },
+  "scaler": {
+    "path": "scalers/fold_0.pkl",
+    "sha256": "a52b0a0b8c350bc7befc57ab026209c1d070816a6f8c764d1fadf3892a9313a5"
+  },
+  "selection": {
+    "e_cls": 22,
+    "e_en": 23
+  },
+  "target": "75",
+  "cut": 0.36277499999999996,
+  "calibration": null,
+  "processed_events": 12224,
+  "candidates": 18486,
+  "tolerance": {
+    "atol": 2e-06,
+    "rtol": 1e-05
+  },
+  "files": {
+    "bigSpot/10943245/0005": {
+      "processed_span": 4133,
+      "row_interval_half_open": [
+        0,
+        4133
+      ],
+      "candidates": 6265,
+      "max_abs_error": {
+        "cl_score": 4.470000000145191e-07,
+        "e_pred_raw": 1.4300000001910007e-06
+      },
+      "pack": {
+        "path": "packs/B/fold_0/bigSpot/10943245/0005.pt",
+        "sha256": "11fc2cb6b2eea0de186bc6019d42c56b43f9676afe04983a75fdc9c8b2712997",
+        "bytes": 2985970
+      },
+      "old_prediction": {
+        "path": "predictions/bigSpot/10943245/0005.csv",
+        "sha256": "a2e10a059f5984eb3d442422d440685fb93e0f8c43b5016d7ef9bcfe6b266873"
+      },
+      "new_prediction": {
+        "path": "predictions/bigSpot/10943245/0005.csv",
+        "sha256": "731966e31f99f70494dc003308dd7e8c210bf11349a630b82afffbf3f3295353"
+      },
+      "legacy_cuda": {
+        "soft": 219,
+        "hard": 319,
+        "overflow": 2,
+        "Rn_open": 1.4657534246575343,
+        "Rn_bounded": 1.45662100456621
+      },
+      "config_cpu": {
+        "soft": 219,
+        "hard": 319,
+        "overflow": 2,
+        "Rn_open": 1.4657534246575343,
+        "Rn_bounded": 1.45662100456621
+      },
+      "geometric_mc": {
+        "soft": 730,
+        "hard": 740,
+        "overflow": 20,
+        "Rn_open": 1.0410958904109588,
+        "Rn_bounded": 1.0136986301369864
+      }
+    },
+    "defaultSpot/10943245/0003": {
+      "processed_span": 4085,
+      "row_interval_half_open": [
+        0,
+        4085
+      ],
+      "candidates": 6190,
+      "max_abs_error": {
+        "cl_score": 7.740000000922009e-07,
+        "e_pred_raw": 1.4300000001910007e-06
+      },
+      "pack": {
+        "path": "packs/B/fold_0/defaultSpot/10943245/0003.pt",
+        "sha256": "d1bd5cfa8bbe1bf61cf59309f6ee455438a0c3e6c6b58b4b5fc8664980ab9434",
+        "bytes": 2872370
+      },
+      "old_prediction": {
+        "path": "predictions/defaultSpot/10943245/0003.csv",
+        "sha256": "9228dd21beef3703dc48fd21ee83f75454e37f6b7a3bc4b966fb391f9f025cfd"
+      },
+      "new_prediction": {
+        "path": "predictions/defaultSpot/10943245/0003.csv",
+        "sha256": "fa99015028ab071f7f7c07d217cca8c5a20e5d8a66add7146c9ebef2a4e74c90"
+      },
+      "legacy_cuda": {
+        "soft": 219,
+        "hard": 343,
+        "overflow": 4,
+        "Rn_open": 1.5844748858447488,
+        "Rn_bounded": 1.5662100456621004
+      },
+      "config_cpu": {
+        "soft": 219,
+        "hard": 343,
+        "overflow": 4,
+        "Rn_open": 1.5844748858447488,
+        "Rn_bounded": 1.5662100456621004
+      },
+      "geometric_mc": {
+        "soft": 712,
+        "hard": 712,
+        "overflow": 22,
+        "Rn_open": 1.0308988764044944,
+        "Rn_bounded": 1.0
+      }
+    },
+    "zeroSpot/10943245/0004": {
+      "processed_span": 4006,
+      "row_interval_half_open": [
+        0,
+        4006
+      ],
+      "candidates": 6031,
+      "max_abs_error": {
+        "cl_score": 3.869999999905893e-07,
+        "e_pred_raw": 1.4300000001910007e-06
+      },
+      "pack": {
+        "path": "packs/B/fold_0/zeroSpot/10943245/0004.pt",
+        "sha256": "cef214efc76ae9162dd518bb8de81da99895228fe15d7e590e54a6fa2871b461",
+        "bytes": 2895794
+      },
+      "old_prediction": {
+        "path": "predictions/zeroSpot/10943245/0004.csv",
+        "sha256": "6b8c665b3d0ba5effc8df9ae14fa003527da245522698c5bb28632271cb3c5f6"
+      },
+      "new_prediction": {
+        "path": "predictions/zeroSpot/10943245/0004.csv",
+        "sha256": "6ab97fcfc99bf6d939ba3a176984cec35c32c32d2ee0c3409e6b1d680f02aa42"
+      },
+      "legacy_cuda": {
+        "soft": 189,
+        "hard": 328,
+        "overflow": 2,
+        "Rn_open": 1.746031746031746,
+        "Rn_bounded": 1.7354497354497354
+      },
+      "config_cpu": {
+        "soft": 189,
+        "hard": 328,
+        "overflow": 2,
+        "Rn_open": 1.746031746031746,
+        "Rn_bounded": 1.7354497354497354
+      },
+      "geometric_mc": {
+        "soft": 687,
+        "hard": 709,
+        "overflow": 15,
+        "Rn_open": 1.0538573508005822,
+        "Rn_bounded": 1.032023289665211
+      }
+    }
+  },
+  "contrasts_percent": {
+    "defaultSpot/zeroSpot": {
+      "legacy_cuda": {
+        "Rn_open": -9.252801992528026,
+        "Rn_bounded": -9.751921149348474
+      },
+      "config_cpu": {
+        "Rn_open": -9.252801992528026,
+        "Rn_bounded": -9.751921149348474
+      },
+      "geometric_mc": {
+        "Rn_open": -2.1785182196287667,
+        "Rn_bounded": -3.1029619181946355
+      }
+    },
+    "bigSpot/zeroSpot": {
+      "legacy_cuda": {
+        "Rn_open": -16.052303860523033,
+        "Rn_bounded": -16.066655529568997
+      },
+      "config_cpu": {
+        "Rn_open": -16.052303860523033,
+        "Rn_bounded": -16.066655529568997
+      },
+      "geometric_mc": {
+        "Rn_open": -1.210928630893815,
+        "Rn_bounded": -1.7756052321425075
+      }
+    },
+    "bigSpot/defaultSpot": {
+      "legacy_cuda": {
+        "Rn_open": -7.49279538904899,
+        "Rn_bounded": -6.99708454810496
+      },
+      "config_cpu": {
+        "Rn_open": -7.49279538904899,
+        "Rn_bounded": -6.99708454810496
+      },
+      "geometric_mc": {
+        "Rn_open": 0.989138143406354,
+        "Rn_bounded": 1.3698630136986356
+      }
+    }
+  }
+}

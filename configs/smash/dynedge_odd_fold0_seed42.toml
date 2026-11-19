@@ -1,0 +1,44 @@
+# Paths are relative to the HGNDRecoGNN checkout. Set --native-dir to the
+# extracted prepare/ directory; none of the other inputs should be regenerated.
+[experiment]
+model = "student_dynedge"
+fold = 0
+seed = 42
+scope = "odd"
+device = "cpu"
+# One nonempty accepted test file per potential, in accepted content order.
+contents = ["bigSpot/10943245/0005", "defaultSpot/10943245/0003", "zeroSpot/10943245/0004"]
+
+[data]
+prepare = "results/smash_train_20261028/prepare_4465983/summary.json"
+prepare_sha256 = "2b58f9ccce0efccb4c66afa96e93c4bbd124c1c61a22593baa05c26544de7133"
+split = "results/smash_train_20261028/split/split_manifest.json"
+split_sha256 = "848ebf492b254b75e09297b95f89d7c2773f7877afe5e629520d520904a59886"
+spans = "reports/rule_tof_odd_20261110/plan.json"
+spans_sha256 = "ca5261eca36567c661f2ccea945da3f3fbd6bf89af6d9883aa3a5810269140b3"
+
+[weights]
+fit = "results/smash_architecture_20261112/fits/fit_0_23_30_4515458/summary.json"
+fit_sha256 = "05d96d8050f51adef97f7af42b66074c33bbea09770cd35676fd531ed8ed006c"
+fit_receipt_sha256 = "520f2bca70a8e5d7d152be80a1f6de2f967a9f1d8ce4d1e6077e657b32a529fb"
+acceptance = "reports/smash_architecture_20261112/fit_acceptance_20261116.json"
+acceptance_sha256 = "cb47b3a3ea1f5a507359f37145c69ec7acadec665de56f2526a7544c72adbd31"
+
+[operating_point]
+# Frozen on even files by the signed open-band 90/0 objective with a width ceiling.
+# Full scan/rationale: reports/smash_architecture_20261112/even_result/frozen_policy.json.
+policy = "reports/smash_architecture_20261112/even_result/frozen_policy.json"
+policy_sha256 = "8587f2bbdc750adc619daa46d4c707694c6416e652ef0e0dd372e81f56570f69"
+energy = "raw"
+
+[reference]
+# Accepted historical CUDA inference, not an additional model fit or threshold scan.
+task = 0
+summary = "results/smash_architecture_20261112/score_odd_accepted/score_odd_0_4522500/summary.json"
+summary_sha256 = "957c7b8d90de2b5573855e8b9785959d3bf845dadf0979340644fcd19cc1e74c"
+acceptance = "reports/smash_architecture_20261112/score_odd_acceptance_20261116.json"
+acceptance_sha256 = "1513c7b39e4a969926c48444703b1fa1324032b74e6bef1456f99c9a60dd94b0"
+release = "reports/smash_architecture_20261112/odd_release_20261116.json"
+release_sha256 = "680506ddbdc0a66b7cbcb4e1f1b504943e3fdbe811029377c8bc7097ad5698c8"
+ledger = "reports/smash_architecture_20261112/odd_result/file_counts.npz"
+ledger_sha256 = "632e168f12f91829b8750a22aebc099ebd5e80280be5fd002df07e548e647ca3"
