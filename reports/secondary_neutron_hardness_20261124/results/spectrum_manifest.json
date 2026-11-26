@@ -1,0 +1,30 @@
+{
+  "events": 1180595,
+  "bootstrap_draws": 400,
+  "seeds": [
+    "42",
+    "123",
+    "456"
+  ],
+  "truth_energy": "MCTrack birth kinetic energy, unique neutron with positive linked cell",
+  "reco_energy": "Frozen candidate kinetic energy, strictly between 0.3 and 4 GeV",
+  "surface_ids": [
+    5,
+    6
+  ],
+  "validation": "Candidate keys, rules predictions and selection replayed exactly; histograms close by event block, category and seed against accepted bands.",
+  "provenance": {
+    "registered_plan_sha256": "cb0eb6946a0b6a484ac84491599a09b05ac1fcbcd045c0082a59428ebea11f7a",
+    "source_package_sha256": "96902b36fa90cbdad502310887b435303a09054a00677aee34c1683eff990b27",
+    "historical_score_acceptance_sha256": "7d27c619c9f5fd8b145a9d301d41563257af7936616b6a4a01365d29ea533476",
+    "historical_counts_sha256": "0781663d4b830b2da2cae3dd2edcaf28d140635e375914ee289bed4b796ee53a",
+    "responding_results_sha256": "2cfbdc27dbded7c01abfbc90842223a4ad2c92f9fe0888b6670594a4cf9b2491",
+    "responding_counts_sha256": "de725538c8dcf98eb2ad0e988b098e54882e8745819544c61183e84343417df6",
+    "primary_summary_sha256": "50563de5950c168a452c9445368460eb9b472b8841e634326fc7334f5947e1b3",
+    "kinematics_summary_sha256": "36c65ca010bac31e749a5259802e9e3ff00eca9a12f8bd430d877c7a93c25ecd",
+    "policy_sha256": "8587f2bbdc750adc619daa46d4c707694c6416e652ef0e0dd372e81f56570f69",
+    "hardness_ledger_sha256": "2fef0f03bd86f71170a774fd4edeadb8928485b775e5b59a32ee30f1162e7f42",
+    "spectrum_code_sha256": "9b3eaa27c0b0d6c77763d76d1bdf2cee9b5664b3b473cf80bfd8b3ed87f6a7af",
+    "spectrum_ledger_sha256": "6f8854e5c7ff8be1f021962d48ba1da54738ed3293c1fd31007d27ece4fa62c2"
+  }
+}

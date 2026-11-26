@@ -1,0 +1,15 @@
+{
+  "events": 4168,
+  "seed": 42,
+  "resolved_fold_cut": 0.36277499999999996,
+  "all_clusters": 6302,
+  "selected_clusters": 1121,
+  "entrance_link_counts": {
+    "primary_only": 660,
+    "nonprimary_only": 315,
+    "both": 2,
+    "neither": 144
+  },
+  "independent_replay_agrees": true,
+  "reference_sha256": "39ae443d2f1fa660a7a4d6462890264e9224d38e38afa3b9e1c7a46c5a5ea32b"
+}

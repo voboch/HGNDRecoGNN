@@ -1,0 +1,21 @@
+{
+  "source": "/home/vbocharnikov/hgnd_experiments/cluster_context_20261123_dd20978d99de",
+  "receipts": "/home/vbocharnikov/hgnd_experiments/cluster_context_20261123_dd20978d99de_receipts",
+  "campaign": "/scratch/vbocharnikov/hgnd/experiments/cluster_context_20261123_dd20978d99de",
+  "source_sums_sha256": "dd20978d99de8bdd8f3334554488ba56e635401701d8b4f38afb0c0156236b17",
+  "archive_sha256": "21e34ce6d519fcc2d4e5624b165459bb6f25849088bfab5aa1e0039d9172b10c",
+  "registered_files": 159,
+  "base_sums_sha256": "2d31e3e25c45dff5b15818357e8d3d185cc752ef229a726971ab234f8f5d3969",
+  "overlays": [
+    "HGNDRecoGNN/models/student_pipeline.py",
+    "HGNDRecoGNN/models/student_ufc.py",
+    "HGNDRecoGNN/scripts/student_pipeline.py",
+    "HGNDRecoGNN/scripts/smash_architecture.py",
+    "slurm/smash_architecture.hpc.sbatch",
+    "HGNDRecoGNN/reports/cluster_context_20261123/plan.json",
+    "HGNDRecoGNN/reports/cluster_context_20261123/accept_probe.py",
+    "HGNDRecoGNN/reports/cluster_context_20261123/submit_pilot.sh",
+    "HGNDRecoGNN/reports/cluster_context_20261123/README.md"
+  ],
+  "plan_sha256": "cb0eb6946a0b6a484ac84491599a09b05ac1fcbcd045c0082a59428ebea11f7a"
+}

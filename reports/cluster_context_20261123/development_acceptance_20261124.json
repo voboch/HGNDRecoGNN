@@ -1,0 +1,52 @@
+{
+  "schema": "cluster-context-development-acceptance-v1",
+  "state": "accepted_numerical_development_reduction",
+  "date": "2026-11-24",
+  "source_sums_sha256": "dd20978d99de8bdd8f3334554488ba56e635401701d8b4f38afb0c0156236b17",
+  "plan_sha256": "cb0eb6946a0b6a484ac84491599a09b05ac1fcbcd045c0082a59428ebea11f7a",
+  "array_id": "4550473",
+  "tasks": 9,
+  "files": 286,
+  "events": 1180595,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "bootstrap_draws": 400,
+  "score_gpu_seconds": 2827,
+  "score_max_seconds": 523,
+  "score_index_sha256": "b527b1a9566625474aa4bcbea50f6ceb17c1c3656a97a617599ab11029aa695f",
+  "results_sha256": "de6aadb6641e499ac6cc679aa4c61316d066d48ca0982e7edf72231fc982eb1a",
+  "counts_sha256": "d7bceb2d2b78ff7b17bd5d4a7621fb8332cef2c78bbb5a2176ab014228b20d3c",
+  "rn_receipt_sha256": "8fa5a15ac5515cbf49de75074bfbf5e5e842492da6172a854ef06b06c8d27e72",
+  "freeze_sha256": "f16754669e9ebc5c2a6ee38064847d2f63d0a243e41e091d1d609ca97e04732a",
+  "frozen_context_target": "85",
+  "frozen_baseline_target": "75",
+  "odd_proposal_sha256": "00970f0e67908d45ce4c48ed5cadef9e0ee47a6fe90a223cd312e3ca26063629",
+  "odd_release_sha256": "a91424d4183c96ded08a6e6f8480cc8308cdbf2b8775246d8e1434aa5b849691",
+  "verified": [
+    "Nine published archives/member hashes, actual numeric job/array IDs, Slurm successful completions/caps, baseline candidate keys/native float32 targets and sizes.",
+    "Actual paired286file reduction checks candidate keys/spans/baseline energies and masks.",
+    "Saved content order and all400draws exactly match accepted historical ledger;processed events1180595.",
+    "All8scan points,positive bands,maximum eligible signed90/0 selects85;target95 fails inherited SD ceiling.",
+    "Freeze binds actual development counts/receipt and all9selected fit identities;odd proposal rechecks these bindings."
+  ],
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2"
+  },
+  "script_sha256": {
+    "accept_context_scores.py": "cac010d3233d7854375aeeee6fe8c94a1ad6119250068fc4615e20a609b380db",
+    "compare_reconstruction.py": "8190a00ece90f36b11bdf04148c380333373aa6215c53603a003df96b5fa1853",
+    "rn_reduce.py": "bf2e0e3f436f4e748e4c12eac433b4ce4b70b4dea7685b6d3fd0263b23625068",
+    "inference_handoff.py": "6163168c25861838c9e9476a3c857ba5baee2169a0eae2c5dd2dada5216188fa"
+  },
+  "scope": [
+    "Previously inspected single-production development sample; not independent confirmation.",
+    "Main compare_reconstruction output uses historical70/70 diagnostic policy. Current requested primary width-aware physics comparison is baseline75/context85 in separate secondary reducer output.",
+    "Before-selection isolated energy comparisons are common-population comparisons independent of classifier cut.",
+    "No retrospective scoring performed here;odd proposal is not a submission."
+  ]
+}

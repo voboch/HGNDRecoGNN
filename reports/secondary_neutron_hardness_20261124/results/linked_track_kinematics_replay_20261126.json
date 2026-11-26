@@ -1,0 +1,30 @@
+{
+  "scope": "accepted development CSV, positive linked cells, stored surfaces 5/6",
+  "events": 1180595,
+  "tracks": 498581,
+  "linked_cells": 1913737,
+  "exact_track_kinematics_across_repeated_links": true,
+  "max_abs_original_energy_vs_mass_shell_GeV": 1.103237335042806e-06,
+  "different_bands_if_energy_recomputed_from_rounded_momentum": 0,
+  "accepted_track_band_counts_reproduced_exactly": true,
+  "accepted_counts_sha256": "2fef0f03bd86f71170a774fd4edeadb8928485b775e5b59a32ee30f1162e7f42",
+  "bootstrap_draws": 400,
+  "R_n": {
+    "0": 0.696437168993741,
+    "18": 0.6961458976926519,
+    "90": 0.714437521132203
+  },
+  "C_90_0_percent": 2.5846340402064127,
+  "C_90_0_SD_pp": 1.0486378035401482,
+  "date": "2026-11-26",
+  "source_extraction_inventory_sha256": "28b86f292337af407cba4e9020c68eb3331ff57717c782794b3c84c0577cac33",
+  "neutron_mass_GeV": 0.93956542052,
+  "band_edges_GeV": [
+    0.3,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "interpreted_energy": "Stored Ekin of the same linked MC track, applied at the saved crossing per the production transport convention supplied by the collaborator",
+  "crossing_and_timing": "First front entry and prompt timing not verified"
+}
