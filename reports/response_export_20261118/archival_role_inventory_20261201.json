@@ -1,0 +1,75 @@
+{
+  "state": "archival_index_cross_checked",
+  "inputs": {
+    "development": {
+      "path": "reports/first_hit_tof_20261110/plan.json",
+      "sha256": "eff3c75dab2371ab359715a8f21fd4a3dc22ce7504c1fb136afa754f0c27a533"
+    },
+    "retrospective": {
+      "path": "reports/rule_tof_odd_20261110/plan.json",
+      "sha256": "ca5261eca36567c661f2ccea945da3f3fbd6bf89af6d9883aa3a5810269140b3"
+    },
+    "historical_mapping": {
+      "path": "reports/response_export_20261118/inputs_s286_ncx.json",
+      "sha256": "9823f04bae0a7b32849c712597e0335a4d4ce539b46f67b4d235c82b6ab4aef7"
+    },
+    "new_pilot_examples": {
+      "path": "reports/response_export_20261118/input_bmnsim_pilot_ncx.json",
+      "sha256": "dd395b01aeebd03e3a9e857949647208fc02cbc10ac3e7e53ec634e003e0dbda"
+    }
+  },
+  "archival_roles": {
+    "development": {
+      "zeroSpot": {
+        "partitions": 98,
+        "processed_events": 403487
+      },
+      "defaultSpot": {
+        "partitions": 100,
+        "processed_events": 412300
+      },
+      "bigSpot": {
+        "partitions": 88,
+        "processed_events": 364808
+      }
+    },
+    "retrospective": {
+      "zeroSpot": {
+        "partitions": 97,
+        "processed_events": 400813
+      },
+      "defaultSpot": {
+        "partitions": 100,
+        "processed_events": 411970
+      },
+      "bigSpot": {
+        "partitions": 85,
+        "processed_events": 352433
+      }
+    }
+  },
+  "cross_role_file_level_overlap": {
+    "same_record_keys": 0,
+    "same_primary_csv_bytes": 0
+  },
+  "development_transport_history_bound_to_accepted_primary_csv_sha256": 286,
+  "pilot_basename_hints": [
+    {
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "historical_development_key_for_same_stem": null
+    },
+    {
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "historical_development_key_for_same_stem": null
+    },
+    {
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "historical_development_key_for_same_stem": null
+    },
+    {
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "historical_development_key_for_same_stem": null
+    }
+  ],
+  "scope": "Archived evaluation roles and whole primary-CSV byte overlap. Pilot stems compare only the known development mappings. Generator event group mapping and overlap with all training data require separate provenance."
+}

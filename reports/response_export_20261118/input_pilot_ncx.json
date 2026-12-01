@@ -1,0 +1,13 @@
+[
+  {
+    "content": "bigSpot/10943245/0001",
+    "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_1574345_107.mcini.root",
+    "historical_primary_index": "0001",
+    "expected_processed_span": 4168,
+    "historical_max_events": 10000,
+    "accepted_primary_sha256": "33681207d27bda4f22399da3657ca6235714174674825cf970e461df4a23564d",
+    "conversion_log": "/Users/vovvy/ncx/HGND/out/convert_3543643_0.out",
+    "source_mapping_status": "Historical ROOT basename in the 0_1000 directory reported on 2026-12-01; exact file presence and event parity pending.",
+    "historical_input": "/scratch2/shabanov/Simulation/Smash_bigSpot_NoAbsorber/bigSpot_10_200/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_1574345_107.mcini.root"
+  }
+]

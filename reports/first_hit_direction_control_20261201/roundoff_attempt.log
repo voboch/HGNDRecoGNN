@@ -1,0 +1,24 @@
+Extracted SHA-bound data/smash_xecs_2.87gev_hardSkyrme_defaultSpot.tar.gz 200
+Extracted SHA-bound data/smash_xecs_2.87gev_hardSkyrme_zeroSpot.tar.gz 196
+Extracted SHA-bound data/smash_xecs_2.87gev_hardSkyrme_bigSpot.tar.gz 176
+Traceback (most recent call last):
+  File "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/first_hit_direction_control_20261201/run.py", line 150, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/first_hit_direction_control_20261201/run.py", line 100, in main
+    for name in ('y_lab','pT_GeV','y_nn_cm'):np.testing.assert_array_equal(old[name],z[prefix+name])
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/pyg/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/pyg/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 1468 / 6302 (23.3%)
+Max absolute difference among violations: 4.4408921e-16
+Max relative difference among violations: 3.22429501e-16
+ ACTUAL: array([1.962237, 1.023885, 1.324191, ..., 1.737708, 1.807707, 2.016851],
+      shape=(6302,))
+ DESIRED: array([1.962237, 1.023885, 1.324191, ..., 1.737708, 1.807707, 2.016851],
+      shape=(6302,))

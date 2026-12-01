@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/first_hit_direction_control_20261201/run.py", line 17, in <module>
+    from HGNDRecoGNN.analysis.truth_reach import Y_CM
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'HGNDRecoGNN.analysis.kinematics'

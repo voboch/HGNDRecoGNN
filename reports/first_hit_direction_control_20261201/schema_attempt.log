@@ -1,0 +1,9 @@
+Reused 572 SHA-verified raw CSVs
+Traceback (most recent call last):
+  File "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/first_hit_direction_control_20261201/run.py", line 162, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/first_hit_direction_control_20261201/run.py", line 115, in main
+    np.testing.assert_array_equal(scan.histogram(old['y_nn_cm'],old['pT_GeV'],k70),oldscan['candidate_counts'][fi,si,1,0])
+                                                                                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'candidate_counts'

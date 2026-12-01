@@ -1,0 +1,20 @@
+{
+  "state": "passed",
+  "files": 286,
+  "unchanged_head_joint_bin_moves_all_candidates_all_seeds": 0,
+  "checked": "output SHA; accepted input ledger SHA; candidate conservation; joint denominators; paired central and SD recomputation; unchanged-hit numerical-bin control",
+  "inputs": [
+    {
+      "path": "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/rapidity_export_20261117/scan_results/counts.npz",
+      "sha256": "6fc139e14e7ed0a9085e6dd8f30a53cebafc84c916b31e8bc283d4087e158742"
+    },
+    {
+      "path": "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/rapidity_export_20261117/joint_results_20261118/joint_counts.npz",
+      "sha256": "6a6c02d2b26da212757c5b6aa47e681d51784cc0bd5ba2457e6a97d6c20038ef"
+    },
+    {
+      "path": "/Users/vovvy/Project/BM@N/HGND/HGNDRecoGNN/reports/smash_architecture_20261112/even_result/file_counts.npz",
+      "sha256": "0781663d4b830b2da2cae3dd2edcaf28d140635e375914ee289bed4b796ee53a"
+    }
+  ]
+}

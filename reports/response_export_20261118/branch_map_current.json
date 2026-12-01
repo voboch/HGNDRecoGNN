@@ -1,0 +1,34 @@
+{
+  "branches": {
+    "surface": [
+      "NdetSurfacePoint"
+    ],
+    "tof400": [
+      "TOF400Point",
+      "Tof400Point"
+    ],
+    "tof700": [
+      "TOF700Point",
+      "Tof700Point"
+    ],
+    "tracking": [
+      "SiliconPoint",
+      "StsPoint",
+      "GemPoint",
+      "GEMPoint"
+    ]
+  },
+  "entrance_surfaces": [],
+  "production": {
+    "status": "SMASH Xe+Cs 2.87 GeV per nucleon, NoAbsorber. Directory names confirmed by operator; geometry and timing pending on NCX.",
+    "beam_kinetic_GeV_per_nucleon": 2.87,
+    "target": "Xe+Cs",
+    "historical_root_mapping_sha256": "2fbb3b2004f891352686675d21b991cfe0c5271215024df3b46649445822c332",
+    "root_directories": {
+      "zeroSpot": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000",
+      "defaultSpot": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000",
+      "bigSpot": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000",
+      "bigSpot_500_1000": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000"
+    }
+  }
+}

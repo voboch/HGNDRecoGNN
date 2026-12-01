@@ -1,0 +1,150 @@
+from types import SimpleNamespace
+import csv
+import gzip
+import json
+
+import pytest
+
+from scripts.export_bmn_response import event_clock, positive_cell
+from scripts import export_bmn_response as exporter
+from scripts.verify_bmn_response_export import verify
+
+
+def tree_with_clock(value):
+    return SimpleNamespace(
+        GetBranch=lambda name: name == "MCEventHeader",
+        MCEventHeader=SimpleNamespace(GetT=lambda: value),
+    )
+
+
+def test_native_clock_preserves_zero_without_assuming_nanoseconds():
+    row = event_clock(tree_with_clock(0), {})
+    assert row["EventTimeRaw"] == 0
+    assert row["EventTime_ns"] is None
+    assert row["EventTimeStatus"] == "unit_unverified"
+
+
+def test_clock_with_documented_units_and_missing_source():
+    config = {"event_time": {"branch": "MCEventHeader", "getter": "GetT",
+                             "unit": "us", "evidence": "test clock definition"}}
+    row = event_clock(tree_with_clock(0.125), config)
+    assert (row["EventTimeRaw"], row["EventTime_ns"]) == (0.125, 125)
+    assert row["EventTimeSource"] == "MCEventHeader.GetT"
+    absent = SimpleNamespace(GetBranch=lambda _: False)
+    assert event_clock(absent, {})["EventTimeStatus"] == "unavailable"
+    with pytest.raises(ValueError, match="unavailable"):
+        event_clock(absent, config)
+    with pytest.raises(ValueError, match="Nonfinite"):
+        event_clock(tree_with_clock(float("nan")), config)
+
+
+def cell(signal, time=5.0, x=1.0):
+    return SimpleNamespace(GetSignal=lambda: signal, GetTime=lambda: time,
+                           GetX=lambda: x, GetY=lambda: 2., GetZ=lambda: 3.,
+                           GetArmId=lambda: 0, GetLayerId=lambda: 2,
+                           GetRowId=lambda: 4, GetColumnId=lambda: 6)
+
+
+@pytest.mark.parametrize("signal,time,x", [(float("nan"), 1, 0), (float("inf"), 1, 0),
+                                          (1, float("nan"), 0), (1, 1, float("-inf"))])
+def test_invalid_hit_identifies_event_and_cell(signal, time, x):
+    with pytest.raises(ValueError, match="sample, Row=4, cell=19: Nonfinite"):
+        positive_cell(cell(signal, time, x), {"content": "sample", "Row": 4}, 19, 1)
+
+
+def test_positive_and_inactive_cells():
+    key = {"content": "sample", "Row": 4}
+    assert positive_cell(cell(0), key, 19, 1) is None
+    assert positive_cell(cell(-1), key, 19, 1) is None
+    assert positive_cell(cell(0.2), key, 19, 1) == dict(
+        key, Instance=1, fX=1., fY=2., fZ=3., DetectorId=0,
+        LayerId=2, RowId=4, ColumnId=6, fTime=5., fELoss=0.2)
+
+
+@pytest.mark.parametrize("signal", [0.2, float("nan")], ids=["valid", "nonfinite"])
+def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal):
+    source = tmp_path / "input.root"
+    source.write_bytes(b"fixture")
+    destination = tmp_path / "converted"
+    args = SimpleNamespace(input=source, output=destination, config=None, content="run",
+                           load_lib=[], root_init=None, inspect=False, processed_span=None,
+                           max_events=0)
+    sample = cell(signal)
+    sample.GetNLinks = lambda: 1
+    sample.GetLink = lambda _: SimpleNamespace(GetType=lambda: 1, GetIndex=lambda: 0,
+                                                GetWeight=lambda: 1.)
+    getters = {"GetMotherId": -1, "GetPdgCode": 2112, "GetEnergy": 1.5, "GetMass": .939,
+               "GetPx": 0., "GetPy": 0., "GetPz": 1., "GetStartX": 0., "GetStartY": 0., "GetStartZ": 0.}
+    track = SimpleNamespace(**{key: (lambda v=value: v) for key, value in getters.items()})
+    point = SimpleNamespace(GetTrackID=lambda: 0, GetX=lambda: 0., GetY=lambda: 0.,
+                            GetZ=lambda: 100., GetPx=lambda: 0., GetPy=lambda: 0.,
+                            GetPz=lambda: 1., GetTime=lambda: 5.)
+    tree = SimpleNamespace(
+        GetListOfBranches=lambda: [], GetName=lambda: "cbmsim", GetEntries=lambda: 1,
+        GetBranch=lambda name: name in {"MCEventHeader", "NdetEvent", "MCTrack", "NdetSurfacePoint"},
+        GetEntry=lambda row: 1, MCTrack=SimpleNamespace(GetEntriesFast=lambda: 1, At=lambda _: track),
+        NdetSurfacePoint=SimpleNamespace(GetEntriesFast=lambda: 1, At=lambda _: point),
+        MCEventHeader=SimpleNamespace(GetT=lambda: 0),
+        NdetEvent=SimpleNamespace(GetTotalCells=lambda: 1,
+                                  GetCells=lambda: SimpleNamespace(At=lambda idx: sample)))
+    root = SimpleNamespace(gROOT=SimpleNamespace(GetVersion=lambda: "fixture"),
+                           BmnNdetCell=SimpleNamespace(LinkType=SimpleNamespace(SurfaceMCPointCrossThr=1)))
+    monkeypatch.setattr(exporter, "open_input", lambda _: (root, SimpleNamespace(Close=lambda: None), tree))
+    if signal != signal:
+        with pytest.raises(ValueError, match="run, Row=0, cell=0: Nonfinite GetSignal"):
+            exporter.export(args)
+        failure = json.loads((destination / "failure.json").read_bytes())
+        assert (failure["content"], failure["Row"], failure["cell_index"]) == ("run", 0, 0)
+        assert failure["state"] == "invalid_cell"
+        assert not (destination / "manifest.json").exists()
+        assert not (destination / "hits.csv.gz").exists()
+        return
+    exporter.export(args)
+    manifest = json.loads((destination / "manifest.json").read_bytes())
+    assert manifest["counts"]["hits"] == 1
+    assert manifest["event_clock_counts"] == {"unit_unverified": 1}
+    assert not manifest["entrance_definition_resolved"]
+    with gzip.open(destination / "events.csv.gz", "rt") as stream:
+        row, = csv.DictReader(stream)
+    assert row["EventTimeRaw"] == "0.0" and row["EventTime_ns"] == ""
+
+    receipt = verify(destination)
+    assert receipt["export_integrity"] == "passed"
+    assert receipt["first_entry"] == "pending_production_check"
+    assert receipt["prompt_timing"] == "pending_production_check"
+    assert receipt["generator_independence"] == "pending_provenance_check"
+
+    link_path = destination / "links.csv.gz"
+    original = link_path.read_bytes()
+    with gzip.open(link_path, "rt") as stream:
+        link, = csv.DictReader(stream)
+    link["Id"] = "9"
+    with gzip.open(link_path, "wt", newline="") as stream:
+        writer = csv.DictWriter(stream, exporter.LINK_FIELDS)
+        writer.writeheader()
+        writer.writerow(link)
+    manifest_path = destination / "manifest.json"
+    original_manifest = manifest_path.read_bytes()
+    manifest["files"][link_path.name] = {"bytes": link_path.stat().st_size,
+                                         "sha256": exporter.sha(link_path)}
+    manifest_path.write_text(json.dumps(manifest))
+    with pytest.raises(ValueError, match="links: unresolved surface target"):
+        verify(destination)
+    link_path.write_bytes(original)
+    manifest_path.write_bytes(original_manifest)
+    manifest = json.loads(original_manifest)
+
+    row["NHits"] = "0"
+    event_path = destination / "events.csv.gz"
+    with gzip.open(event_path, "wt", newline="") as stream:
+        writer = csv.DictWriter(stream, exporter.EVENT_FIELDS)
+        writer.writeheader()
+        writer.writerow(row)
+    with pytest.raises(ValueError, match="events: file identity differs"):
+        verify(destination)
+    # Even consistent file checksums cannot hide a mismatch between tables.
+    manifest["files"][event_path.name] = {"bytes": event_path.stat().st_size,
+                                         "sha256": exporter.sha(event_path)}
+    (destination / "manifest.json").write_text(json.dumps(manifest))
+    with pytest.raises(ValueError, match="Row 0: hit count differs"):
+        verify(destination)

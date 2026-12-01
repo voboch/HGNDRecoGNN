@@ -1,0 +1,34 @@
+{
+  "state": "complete_local_diagnostic",
+  "final_elapsed_seconds": 46.66970008285716,
+  "source_sha256": "199716a0d1ba2f4ba059c84d71531b2186f58e2d714e01df488606668127c9dc",
+  "verification": "passed",
+  "attempts": [
+    {
+      "log": "import_attempt.log",
+      "state": "import_failed_before_data"
+    },
+    {
+      "log": "roundoff_attempt.log",
+      "state": "stopped_first_file_float_ULP_equality"
+    },
+    {
+      "log": "schema_attempt.log",
+      "state": "stopped_first_file_ledger_key"
+    },
+    {
+      "log": "completed_attempt_1.log",
+      "state": "complete",
+      "elapsed_seconds_approx": 44.6
+    },
+    {
+      "log": "run.log",
+      "state": "complete_current_source",
+      "elapsed_seconds": 46.66970008285716,
+      "reason": "verify raw-cache recovery path and explicit ULP closure wording"
+    }
+  ],
+  "no_commits": true,
+  "raw_ignored": true,
+  "science_scope": "exploratory development control, not new full-signal acceptance"
+}

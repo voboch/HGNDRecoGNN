@@ -1,0 +1,18 @@
+{
+  "tar": "HGNDRecoGNN/reports/response_export_20261118/response_export_smash_all_dirs_20261201.tar.gz",
+  "archive_sha256": "81d653ecd35517246e56b244a18500f6199b118f14ceb0383f93b05653f4f186",
+  "size_bytes": 232684,
+  "files": 22,
+  "checksum_manifest_sha256": "ce53c418c83e75421f93c72581af79a0398a8f6dce7a6e7a80ffe6c2b702fd32",
+  "base_archive_sha256": "1449fa79ac9ed67a7e987e5f69b1427c1c8ea2145d2fc1cbebd3a7257e6a70a9",
+  "date": "2026-12-01",
+  "state": "local_archive_and_clean_fixture_verified",
+  "scope": "All direct .root files regardless of case, prefix, run and ordinal in 0_1000 for Spot0, Spot18, Spot90, plus 500_1000 for Spot90. Pilot examples do not filter full enumeration.",
+  "operator_path_examples": "input_bmnsim_pilot_ncx.json",
+  "operator_listed_sizes_record": "staging_bmnsim_20261201.json",
+  "test": "Clean extracted kit: local ROOT fixture with 4 included directories, 11 matching paths, 9 distinct files and 18 entries exported, distinct same-name files preserved, verified copies merged. Deliberate invalid input returned nonzero with the following file exported.",
+  "ncx_deployed": false,
+  "ncx_inputs_enumerated": false,
+  "ncx_conversion_launched": false,
+  "blocker": "MacFUSE Device not configured; direct SSH to ncx102 timed out. Physical production counts and ROOT schemas pending."
+}

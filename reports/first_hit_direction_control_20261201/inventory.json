@@ -1,0 +1,2877 @@
+{
+  "data/smash_xecs_2.87gev_hardSkyrme_defaultSpot.tar.gz": {
+    "members": 4783,
+    "matched_raw": {
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0049_hits.csv": {
+        "bytes": 1498890,
+        "cid": "defaultSpot/10943245/0049",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0109_hits.csv": {
+        "bytes": 1443272,
+        "cid": "defaultSpot/10943245/0109",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0026_vacs.csv": {
+        "bytes": 3073916,
+        "cid": "defaultSpot/10943245/0026",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0094_vacs.csv": {
+        "bytes": 3167680,
+        "cid": "defaultSpot/10943245/0094",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0071_vacs.csv": {
+        "bytes": 3052035,
+        "cid": "defaultSpot/10943245/0071",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0098_hits.csv": {
+        "bytes": 1494132,
+        "cid": "defaultSpot/10943245/0098",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0083_vacs.csv": {
+        "bytes": 3198423,
+        "cid": "defaultSpot/10943245/0083",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0121_hits.csv": {
+        "bytes": 1530260,
+        "cid": "defaultSpot/10943245/0121",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0062_hits.csv": {
+        "bytes": 1446740,
+        "cid": "defaultSpot/10943245/0062",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0137_vacs.csv": {
+        "bytes": 3049956,
+        "cid": "defaultSpot/10943245/0137",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0151_vacs.csv": {
+        "bytes": 3190514,
+        "cid": "defaultSpot/10943245/0151",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0052_vacs.csv": {
+        "bytes": 3138414,
+        "cid": "defaultSpot/10943245/0052",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0486_vacs.csv": {
+        "bytes": 3093768,
+        "cid": "defaultSpot/10943245/0486",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0142_hits.csv": {
+        "bytes": 1526367,
+        "cid": "defaultSpot/10943245/0142",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0042_vacs.csv": {
+        "bytes": 3018381,
+        "cid": "defaultSpot/10943245/0042",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0075_hits.csv": {
+        "bytes": 1471251,
+        "cid": "defaultSpot/10943245/0075",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0399_vacs.csv": {
+        "bytes": 3106764,
+        "cid": "defaultSpot/10943245/0399",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0037_hits.csv": {
+        "bytes": 1515715,
+        "cid": "defaultSpot/10943245/0037",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0066_vacs.csv": {
+        "bytes": 3113830,
+        "cid": "defaultSpot/10943245/0066",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0084_vacs.csv": {
+        "bytes": 2953159,
+        "cid": "defaultSpot/10943245/0084",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0147_vacs.csv": {
+        "bytes": 3018264,
+        "cid": "defaultSpot/10943245/0147",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0486_hits.csv": {
+        "bytes": 1471168,
+        "cid": "defaultSpot/10943245/0486",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0036_vacs.csv": {
+        "bytes": 3163729,
+        "cid": "defaultSpot/10943245/0036",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0171_vacs.csv": {
+        "bytes": 3051242,
+        "cid": "defaultSpot/10943245/0171",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0145_hits.csv": {
+        "bytes": 1450177,
+        "cid": "defaultSpot/10943245/0145",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0091_hits.csv": {
+        "bytes": 1492891,
+        "cid": "defaultSpot/10943245/0091",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0014_vacs.csv": {
+        "bytes": 3112114,
+        "cid": "defaultSpot/10943245/0014",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0032_vacs.csv": {
+        "bytes": 3148909,
+        "cid": "defaultSpot/10943245/0032",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0633_hits.csv": {
+        "bytes": 1416559,
+        "cid": "defaultSpot/10943245/0633",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0044_hits.csv": {
+        "bytes": 1394082,
+        "cid": "defaultSpot/10943245/0044",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0081_hits.csv": {
+        "bytes": 1355862,
+        "cid": "defaultSpot/10943245/0081",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0024_vacs.csv": {
+        "bytes": 3061392,
+        "cid": "defaultSpot/10943245/0024",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0149_hits.csv": {
+        "bytes": 1479977,
+        "cid": "defaultSpot/10943245/0149",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0036_hits.csv": {
+        "bytes": 1504657,
+        "cid": "defaultSpot/10943245/0036",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0004_vacs.csv": {
+        "bytes": 3012314,
+        "cid": "defaultSpot/10943245/0004",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0108_hits.csv": {
+        "bytes": 1448703,
+        "cid": "defaultSpot/10943245/0108",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0159_vacs.csv": {
+        "bytes": 3025280,
+        "cid": "defaultSpot/10943245/0159",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0116_vacs.csv": {
+        "bytes": 3264103,
+        "cid": "defaultSpot/10943245/0116",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0027_vacs.csv": {
+        "bytes": 3185839,
+        "cid": "defaultSpot/10943245/0027",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0387_hits.csv": {
+        "bytes": 1503753,
+        "cid": "defaultSpot/10943245/0387",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0040_hits.csv": {
+        "bytes": 1470773,
+        "cid": "defaultSpot/10943245/0040",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0039_vacs.csv": {
+        "bytes": 3020840,
+        "cid": "defaultSpot/10943245/0039",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0046_vacs.csv": {
+        "bytes": 3027131,
+        "cid": "defaultSpot/10943245/0046",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0118_vacs.csv": {
+        "bytes": 3054680,
+        "cid": "defaultSpot/10943245/0118",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0083_hits.csv": {
+        "bytes": 1521409,
+        "cid": "defaultSpot/10943245/0083",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0111_vacs.csv": {
+        "bytes": 3133075,
+        "cid": "defaultSpot/10943245/0111",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0387_vacs.csv": {
+        "bytes": 3163724,
+        "cid": "defaultSpot/10943245/0387",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0181_vacs.csv": {
+        "bytes": 3104891,
+        "cid": "defaultSpot/10943245/0181",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0106_hits.csv": {
+        "bytes": 1487369,
+        "cid": "defaultSpot/10943245/0106",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0126_vacs.csv": {
+        "bytes": 3131854,
+        "cid": "defaultSpot/10943245/0126",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0176_hits.csv": {
+        "bytes": 1428348,
+        "cid": "defaultSpot/10943245/0176",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0068_hits.csv": {
+        "bytes": 1489414,
+        "cid": "defaultSpot/10943245/0068",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0066_hits.csv": {
+        "bytes": 1479753,
+        "cid": "defaultSpot/10943245/0066",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0090_vacs.csv": {
+        "bytes": 2950231,
+        "cid": "defaultSpot/10943245/0090",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0017_hits.csv": {
+        "bytes": 1528090,
+        "cid": "defaultSpot/10943245/0017",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0142_vacs.csv": {
+        "bytes": 3208656,
+        "cid": "defaultSpot/10943245/0142",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0102_hits.csv": {
+        "bytes": 1533430,
+        "cid": "defaultSpot/10943245/0102",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0010_vacs.csv": {
+        "bytes": 3108210,
+        "cid": "defaultSpot/10943245/0010",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0044_vacs.csv": {
+        "bytes": 2933156,
+        "cid": "defaultSpot/10943245/0044",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0091_vacs.csv": {
+        "bytes": 3143342,
+        "cid": "defaultSpot/10943245/0091",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0185_hits.csv": {
+        "bytes": 1397095,
+        "cid": "defaultSpot/10943245/0185",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0046_hits.csv": {
+        "bytes": 1437849,
+        "cid": "defaultSpot/10943245/0046",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0621_vacs.csv": {
+        "bytes": 2940982,
+        "cid": "defaultSpot/10943245/0621",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0133_vacs.csv": {
+        "bytes": 3016830,
+        "cid": "defaultSpot/10943245/0133",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0159_hits.csv": {
+        "bytes": 1438126,
+        "cid": "defaultSpot/10943245/0159",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0181_hits.csv": {
+        "bytes": 1476342,
+        "cid": "defaultSpot/10943245/0181",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0146_vacs.csv": {
+        "bytes": 2911977,
+        "cid": "defaultSpot/10943245/0146",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0070_vacs.csv": {
+        "bytes": 3110495,
+        "cid": "defaultSpot/10943245/0070",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0068_vacs.csv": {
+        "bytes": 3132175,
+        "cid": "defaultSpot/10943245/0068",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0053_vacs.csv": {
+        "bytes": 2993574,
+        "cid": "defaultSpot/10943245/0053",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0123_hits.csv": {
+        "bytes": 1397957,
+        "cid": "defaultSpot/10943245/0123",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0081_vacs.csv": {
+        "bytes": 2855223,
+        "cid": "defaultSpot/10943245/0081",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0171_hits.csv": {
+        "bytes": 1450415,
+        "cid": "defaultSpot/10943245/0171",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0063_vacs.csv": {
+        "bytes": 3107949,
+        "cid": "defaultSpot/10943245/0063",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0109_vacs.csv": {
+        "bytes": 3037957,
+        "cid": "defaultSpot/10943245/0109",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0175_hits.csv": {
+        "bytes": 1476512,
+        "cid": "defaultSpot/10943245/0175",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0029_hits.csv": {
+        "bytes": 1449192,
+        "cid": "defaultSpot/10943245/0029",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0148_hits.csv": {
+        "bytes": 1522258,
+        "cid": "defaultSpot/10943245/0148",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0147_hits.csv": {
+        "bytes": 1435170,
+        "cid": "defaultSpot/10943245/0147",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0145_vacs.csv": {
+        "bytes": 3051462,
+        "cid": "defaultSpot/10943245/0145",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0100_vacs.csv": {
+        "bytes": 2991971,
+        "cid": "defaultSpot/10943245/0100",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0133_hits.csv": {
+        "bytes": 1433495,
+        "cid": "defaultSpot/10943245/0133",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0020_vacs.csv": {
+        "bytes": 3056873,
+        "cid": "defaultSpot/10943245/0020",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0118_hits.csv": {
+        "bytes": 1452729,
+        "cid": "defaultSpot/10943245/0118",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0183_vacs.csv": {
+        "bytes": 2965271,
+        "cid": "defaultSpot/10943245/0183",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0125_vacs.csv": {
+        "bytes": 3130007,
+        "cid": "defaultSpot/10943245/0125",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0053_hits.csv": {
+        "bytes": 1422425,
+        "cid": "defaultSpot/10943245/0053",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0163_vacs.csv": {
+        "bytes": 2923385,
+        "cid": "defaultSpot/10943245/0163",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0051_vacs.csv": {
+        "bytes": 3038313,
+        "cid": "defaultSpot/10943245/0051",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0009_hits.csv": {
+        "bytes": 1481479,
+        "cid": "defaultSpot/10943245/0009",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0018_vacs.csv": {
+        "bytes": 2954309,
+        "cid": "defaultSpot/10943245/0018",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0014_hits.csv": {
+        "bytes": 1481261,
+        "cid": "defaultSpot/10943245/0014",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0063_hits.csv": {
+        "bytes": 1477090,
+        "cid": "defaultSpot/10943245/0063",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0166_hits.csv": {
+        "bytes": 1447652,
+        "cid": "defaultSpot/10943245/0166",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0130_hits.csv": {
+        "bytes": 1548687,
+        "cid": "defaultSpot/10943245/0130",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0539_hits.csv": {
+        "bytes": 1431411,
+        "cid": "defaultSpot/10943245/0539",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0116_hits.csv": {
+        "bytes": 1552564,
+        "cid": "defaultSpot/10943245/0116",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0098_vacs.csv": {
+        "bytes": 3142932,
+        "cid": "defaultSpot/10943245/0098",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0129_hits.csv": {
+        "bytes": 1372003,
+        "cid": "defaultSpot/10943245/0129",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0125_hits.csv": {
+        "bytes": 1488331,
+        "cid": "defaultSpot/10943245/0125",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0185_vacs.csv": {
+        "bytes": 2940874,
+        "cid": "defaultSpot/10943245/0185",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0165_vacs.csv": {
+        "bytes": 3152872,
+        "cid": "defaultSpot/10943245/0165",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0183_hits.csv": {
+        "bytes": 1407841,
+        "cid": "defaultSpot/10943245/0183",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0042_hits.csv": {
+        "bytes": 1434907,
+        "cid": "defaultSpot/10943245/0042",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0059_vacs.csv": {
+        "bytes": 2955761,
+        "cid": "defaultSpot/10943245/0059",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0082_vacs.csv": {
+        "bytes": 3146034,
+        "cid": "defaultSpot/10943245/0082",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0128_vacs.csv": {
+        "bytes": 3055093,
+        "cid": "defaultSpot/10943245/0128",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0115_hits.csv": {
+        "bytes": 1481630,
+        "cid": "defaultSpot/10943245/0115",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0040_vacs.csv": {
+        "bytes": 3093229,
+        "cid": "defaultSpot/10943245/0040",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0010_hits.csv": {
+        "bytes": 1476859,
+        "cid": "defaultSpot/10943245/0010",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0017_vacs.csv": {
+        "bytes": 3211730,
+        "cid": "defaultSpot/10943245/0017",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0176_vacs.csv": {
+        "bytes": 3006839,
+        "cid": "defaultSpot/10943245/0176",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0177_vacs.csv": {
+        "bytes": 3111702,
+        "cid": "defaultSpot/10943245/0177",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0128_hits.csv": {
+        "bytes": 1451834,
+        "cid": "defaultSpot/10943245/0128",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0082_hits.csv": {
+        "bytes": 1496990,
+        "cid": "defaultSpot/10943245/0082",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0119_hits.csv": {
+        "bytes": 1470835,
+        "cid": "defaultSpot/10943245/0119",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0812_vacs.csv": {
+        "bytes": 3099674,
+        "cid": "defaultSpot/10943245/0812",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0002_hits.csv": {
+        "bytes": 1545022,
+        "cid": "defaultSpot/10943245/0002",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0075_vacs.csv": {
+        "bytes": 3094559,
+        "cid": "defaultSpot/10943245/0075",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0071_hits.csv": {
+        "bytes": 1451224,
+        "cid": "defaultSpot/10943245/0071",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0119_vacs.csv": {
+        "bytes": 3093890,
+        "cid": "defaultSpot/10943245/0119",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0180_vacs.csv": {
+        "bytes": 3191623,
+        "cid": "defaultSpot/10943245/0180",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0065_hits.csv": {
+        "bytes": 1298641,
+        "cid": "defaultSpot/10943245/0065",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0079_hits.csv": {
+        "bytes": 1450475,
+        "cid": "defaultSpot/10943245/0079",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0093_hits.csv": {
+        "bytes": 1476044,
+        "cid": "defaultSpot/10943245/0093",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0039_hits.csv": {
+        "bytes": 1435962,
+        "cid": "defaultSpot/10943245/0039",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0018_hits.csv": {
+        "bytes": 1403848,
+        "cid": "defaultSpot/10943245/0018",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0049_vacs.csv": {
+        "bytes": 3152399,
+        "cid": "defaultSpot/10943245/0049",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0149_vacs.csv": {
+        "bytes": 3112809,
+        "cid": "defaultSpot/10943245/0149",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0539_vacs.csv": {
+        "bytes": 3010806,
+        "cid": "defaultSpot/10943245/0539",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0169_hits.csv": {
+        "bytes": 1501730,
+        "cid": "defaultSpot/10943245/0169",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0099_hits.csv": {
+        "bytes": 1475031,
+        "cid": "defaultSpot/10943245/0099",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0115_vacs.csv": {
+        "bytes": 3119344,
+        "cid": "defaultSpot/10943245/0115",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0025_vacs.csv": {
+        "bytes": 3094363,
+        "cid": "defaultSpot/10943245/0025",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0048_vacs.csv": {
+        "bytes": 3170958,
+        "cid": "defaultSpot/10943245/0048",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0002_vacs.csv": {
+        "bytes": 3249608,
+        "cid": "defaultSpot/10943245/0002",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0025_hits.csv": {
+        "bytes": 1470795,
+        "cid": "defaultSpot/10943245/0025",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0102_vacs.csv": {
+        "bytes": 3221981,
+        "cid": "defaultSpot/10943245/0102",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0175_vacs.csv": {
+        "bytes": 3106458,
+        "cid": "defaultSpot/10943245/0175",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0087_vacs.csv": {
+        "bytes": 3033535,
+        "cid": "defaultSpot/10943245/0087",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0812_hits.csv": {
+        "bytes": 1473938,
+        "cid": "defaultSpot/10943245/0812",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0059_hits.csv": {
+        "bytes": 1403464,
+        "cid": "defaultSpot/10943245/0059",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0005_hits.csv": {
+        "bytes": 1552070,
+        "cid": "defaultSpot/10943245/0005",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0032_hits.csv": {
+        "bytes": 1495454,
+        "cid": "defaultSpot/10943245/0032",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0005_vacs.csv": {
+        "bytes": 3259783,
+        "cid": "defaultSpot/10943245/0005",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0026_hits.csv": {
+        "bytes": 1461807,
+        "cid": "defaultSpot/10943245/0026",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0174_hits.csv": {
+        "bytes": 1505778,
+        "cid": "defaultSpot/10943245/0174",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0029_vacs.csv": {
+        "bytes": 3049462,
+        "cid": "defaultSpot/10943245/0029",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0024_hits.csv": {
+        "bytes": 1454036,
+        "cid": "defaultSpot/10943245/0024",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0078_vacs.csv": {
+        "bytes": 3121432,
+        "cid": "defaultSpot/10943245/0078",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0126_hits.csv": {
+        "bytes": 1489824,
+        "cid": "defaultSpot/10943245/0126",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0146_hits.csv": {
+        "bytes": 1383912,
+        "cid": "defaultSpot/10943245/0146",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0052_hits.csv": {
+        "bytes": 1491991,
+        "cid": "defaultSpot/10943245/0052",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0078_hits.csv": {
+        "bytes": 1483741,
+        "cid": "defaultSpot/10943245/0078",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0151_hits.csv": {
+        "bytes": 1519093,
+        "cid": "defaultSpot/10943245/0151",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0037_vacs.csv": {
+        "bytes": 3187048,
+        "cid": "defaultSpot/10943245/0037",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0166_vacs.csv": {
+        "bytes": 3045698,
+        "cid": "defaultSpot/10943245/0166",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0016_vacs.csv": {
+        "bytes": 3042057,
+        "cid": "defaultSpot/10943245/0016",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0016_hits.csv": {
+        "bytes": 1445900,
+        "cid": "defaultSpot/10943245/0016",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0094_hits.csv": {
+        "bytes": 1506487,
+        "cid": "defaultSpot/10943245/0094",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0041_vacs.csv": {
+        "bytes": 2970506,
+        "cid": "defaultSpot/10943245/0041",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0129_vacs.csv": {
+        "bytes": 2888729,
+        "cid": "defaultSpot/10943245/0129",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0100_hits.csv": {
+        "bytes": 1421809,
+        "cid": "defaultSpot/10943245/0100",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0163_hits.csv": {
+        "bytes": 1389216,
+        "cid": "defaultSpot/10943245/0163",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0099_vacs.csv": {
+        "bytes": 3104013,
+        "cid": "defaultSpot/10943245/0099",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0148_vacs.csv": {
+        "bytes": 3199510,
+        "cid": "defaultSpot/10943245/0148",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0051_hits.csv": {
+        "bytes": 1444508,
+        "cid": "defaultSpot/10943245/0051",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0169_vacs.csv": {
+        "bytes": 3159007,
+        "cid": "defaultSpot/10943245/0169",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0130_vacs.csv": {
+        "bytes": 3254631,
+        "cid": "defaultSpot/10943245/0130",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0048_hits.csv": {
+        "bytes": 1507326,
+        "cid": "defaultSpot/10943245/0048",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0174_vacs.csv": {
+        "bytes": 3166732,
+        "cid": "defaultSpot/10943245/0174",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0633_vacs.csv": {
+        "bytes": 2979652,
+        "cid": "defaultSpot/10943245/0633",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0121_vacs.csv": {
+        "bytes": 3218636,
+        "cid": "defaultSpot/10943245/0121",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0041_hits.csv": {
+        "bytes": 1410886,
+        "cid": "defaultSpot/10943245/0041",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0165_hits.csv": {
+        "bytes": 1498820,
+        "cid": "defaultSpot/10943245/0165",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0027_hits.csv": {
+        "bytes": 1515176,
+        "cid": "defaultSpot/10943245/0027",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0399_hits.csv": {
+        "bytes": 1476666,
+        "cid": "defaultSpot/10943245/0399",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0111_hits.csv": {
+        "bytes": 1489239,
+        "cid": "defaultSpot/10943245/0111",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0621_hits.csv": {
+        "bytes": 1396796,
+        "cid": "defaultSpot/10943245/0621",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0065_vacs.csv": {
+        "bytes": 2732915,
+        "cid": "defaultSpot/10943245/0065",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0090_hits.csv": {
+        "bytes": 1402946,
+        "cid": "defaultSpot/10943245/0090",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0020_hits.csv": {
+        "bytes": 1453241,
+        "cid": "defaultSpot/10943245/0020",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0108_vacs.csv": {
+        "bytes": 3048026,
+        "cid": "defaultSpot/10943245/0108",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0177_hits.csv": {
+        "bytes": 1480477,
+        "cid": "defaultSpot/10943245/0177",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0062_vacs.csv": {
+        "bytes": 3046299,
+        "cid": "defaultSpot/10943245/0062",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0084_hits.csv": {
+        "bytes": 1403527,
+        "cid": "defaultSpot/10943245/0084",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0136_hits.csv": {
+        "bytes": 1480763,
+        "cid": "defaultSpot/10943245/0136",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0136_vacs.csv": {
+        "bytes": 3112998,
+        "cid": "defaultSpot/10943245/0136",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0123_vacs.csv": {
+        "bytes": 2941714,
+        "cid": "defaultSpot/10943245/0123",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0004_hits.csv": {
+        "bytes": 1431841,
+        "cid": "defaultSpot/10943245/0004",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0009_vacs.csv": {
+        "bytes": 3116254,
+        "cid": "defaultSpot/10943245/0009",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0072_hits.csv": {
+        "bytes": 1480942,
+        "cid": "defaultSpot/10943245/0072",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0070_hits.csv": {
+        "bytes": 1479472,
+        "cid": "defaultSpot/10943245/0070",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0093_vacs.csv": {
+        "bytes": 3103380,
+        "cid": "defaultSpot/10943245/0093",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0180_hits.csv": {
+        "bytes": 1517479,
+        "cid": "defaultSpot/10943245/0180",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0079_vacs.csv": {
+        "bytes": 3050868,
+        "cid": "defaultSpot/10943245/0079",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0072_vacs.csv": {
+        "bytes": 3114187,
+        "cid": "defaultSpot/10943245/0072",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0087_hits.csv": {
+        "bytes": 1441700,
+        "cid": "defaultSpot/10943245/0087",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0106_vacs.csv": {
+        "bytes": 3129368,
+        "cid": "defaultSpot/10943245/0106",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_defaultSpot/10943245/0137_hits.csv": {
+        "bytes": 1449444,
+        "cid": "defaultSpot/10943245/0137",
+        "kind": "hits"
+      }
+    }
+  },
+  "data/smash_xecs_2.87gev_hardSkyrme_zeroSpot.tar.gz": {
+    "members": 6248,
+    "matched_raw": {
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0114_vacs.csv": {
+        "bytes": 3050392,
+        "cid": "zeroSpot/10943245/0114",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0049_hits.csv": {
+        "bytes": 1395400,
+        "cid": "zeroSpot/10943245/0049",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0109_hits.csv": {
+        "bytes": 1476180,
+        "cid": "zeroSpot/10943245/0109",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0026_vacs.csv": {
+        "bytes": 3019497,
+        "cid": "zeroSpot/10943245/0026",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0124_vacs.csv": {
+        "bytes": 3028406,
+        "cid": "zeroSpot/10943245/0124",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0157_vacs.csv": {
+        "bytes": 3035838,
+        "cid": "zeroSpot/10943245/0157",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0114_hits.csv": {
+        "bytes": 1450575,
+        "cid": "zeroSpot/10943245/0114",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0083_vacs.csv": {
+        "bytes": 2990087,
+        "cid": "zeroSpot/10943245/0083",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0190_vacs.csv": {
+        "bytes": 2970913,
+        "cid": "zeroSpot/10943245/0190",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0173_hits.csv": {
+        "bytes": 1401610,
+        "cid": "zeroSpot/10943245/0173",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0019_vacs.csv": {
+        "bytes": 3249040,
+        "cid": "zeroSpot/10943245/0019",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0143_vacs.csv": {
+        "bytes": 3086734,
+        "cid": "zeroSpot/10943245/0143",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0062_hits.csv": {
+        "bytes": 1442116,
+        "cid": "zeroSpot/10943245/0062",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0064_vacs.csv": {
+        "bytes": 2981020,
+        "cid": "zeroSpot/10943245/0064",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0088_vacs.csv": {
+        "bytes": 3006031,
+        "cid": "zeroSpot/10943245/0088",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0137_vacs.csv": {
+        "bytes": 3233665,
+        "cid": "zeroSpot/10943245/0137",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0052_vacs.csv": {
+        "bytes": 2990779,
+        "cid": "zeroSpot/10943245/0052",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0127_vacs.csv": {
+        "bytes": 3167194,
+        "cid": "zeroSpot/10943245/0127",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0134_hits.csv": {
+        "bytes": 1508823,
+        "cid": "zeroSpot/10943245/0134",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0080_hits.csv": {
+        "bytes": 1494736,
+        "cid": "zeroSpot/10943245/0080",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0085_hits.csv": {
+        "bytes": 1463969,
+        "cid": "zeroSpot/10943245/0085",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0117_hits.csv": {
+        "bytes": 1503945,
+        "cid": "zeroSpot/10943245/0117",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0075_hits.csv": {
+        "bytes": 1557010,
+        "cid": "zeroSpot/10943245/0075",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0132_vacs.csv": {
+        "bytes": 3106143,
+        "cid": "zeroSpot/10943245/0132",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0073_vacs.csv": {
+        "bytes": 2873653,
+        "cid": "zeroSpot/10943245/0073",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0187_vacs.csv": {
+        "bytes": 2934916,
+        "cid": "zeroSpot/10943245/0187",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0147_vacs.csv": {
+        "bytes": 3167285,
+        "cid": "zeroSpot/10943245/0147",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0179_vacs.csv": {
+        "bytes": 3043034,
+        "cid": "zeroSpot/10943245/0179",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0022_vacs.csv": {
+        "bytes": 3137580,
+        "cid": "zeroSpot/10943245/0022",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0076_vacs.csv": {
+        "bytes": 3074718,
+        "cid": "zeroSpot/10943245/0076",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0145_hits.csv": {
+        "bytes": 1453731,
+        "cid": "zeroSpot/10943245/0145",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0190_hits.csv": {
+        "bytes": 1410731,
+        "cid": "zeroSpot/10943245/0190",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0064_hits.csv": {
+        "bytes": 1415711,
+        "cid": "zeroSpot/10943245/0064",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0091_hits.csv": {
+        "bytes": 1465861,
+        "cid": "zeroSpot/10943245/0091",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0014_vacs.csv": {
+        "bytes": 2958716,
+        "cid": "zeroSpot/10943245/0014",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0058_hits.csv": {
+        "bytes": 1435225,
+        "cid": "zeroSpot/10943245/0058",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0138_vacs.csv": {
+        "bytes": 2894460,
+        "cid": "zeroSpot/10943245/0138",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0044_hits.csv": {
+        "bytes": 1419427,
+        "cid": "zeroSpot/10943245/0044",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0149_hits.csv": {
+        "bytes": 1540671,
+        "cid": "zeroSpot/10943245/0149",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0108_hits.csv": {
+        "bytes": 1492907,
+        "cid": "zeroSpot/10943245/0108",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0085_vacs.csv": {
+        "bytes": 3078115,
+        "cid": "zeroSpot/10943245/0085",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0040_hits.csv": {
+        "bytes": 1442787,
+        "cid": "zeroSpot/10943245/0040",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0083_hits.csv": {
+        "bytes": 1421150,
+        "cid": "zeroSpot/10943245/0083",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0181_vacs.csv": {
+        "bytes": 3079629,
+        "cid": "zeroSpot/10943245/0181",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0153_vacs.csv": {
+        "bytes": 3058323,
+        "cid": "zeroSpot/10943245/0153",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0160_vacs.csv": {
+        "bytes": 2960160,
+        "cid": "zeroSpot/10943245/0160",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0144_hits.csv": {
+        "bytes": 1391488,
+        "cid": "zeroSpot/10943245/0144",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0106_hits.csv": {
+        "bytes": 1497156,
+        "cid": "zeroSpot/10943245/0106",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0060_hits.csv": {
+        "bytes": 1562931,
+        "cid": "zeroSpot/10943245/0060",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0104_hits.csv": {
+        "bytes": 1424097,
+        "cid": "zeroSpot/10943245/0104",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0095_vacs.csv": {
+        "bytes": 3123423,
+        "cid": "zeroSpot/10943245/0095",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0090_vacs.csv": {
+        "bytes": 3116290,
+        "cid": "zeroSpot/10943245/0090",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0017_hits.csv": {
+        "bytes": 1387229,
+        "cid": "zeroSpot/10943245/0017",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0010_vacs.csv": {
+        "bytes": 3122008,
+        "cid": "zeroSpot/10943245/0010",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0044_vacs.csv": {
+        "bytes": 2986280,
+        "cid": "zeroSpot/10943245/0044",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0091_vacs.csv": {
+        "bytes": 3083628,
+        "cid": "zeroSpot/10943245/0091",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0185_hits.csv": {
+        "bytes": 1426666,
+        "cid": "zeroSpot/10943245/0185",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0097_hits.csv": {
+        "bytes": 1462836,
+        "cid": "zeroSpot/10943245/0097",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0103_hits.csv": {
+        "bytes": 1445775,
+        "cid": "zeroSpot/10943245/0103",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0178_vacs.csv": {
+        "bytes": 3132002,
+        "cid": "zeroSpot/10943245/0178",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0060_vacs.csv": {
+        "bytes": 3285600,
+        "cid": "zeroSpot/10943245/0060",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0181_hits.csv": {
+        "bytes": 1464665,
+        "cid": "zeroSpot/10943245/0181",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0053_vacs.csv": {
+        "bytes": 3033121,
+        "cid": "zeroSpot/10943245/0053",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0150_vacs.csv": {
+        "bytes": 3363257,
+        "cid": "zeroSpot/10943245/0150",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0109_vacs.csv": {
+        "bytes": 3103535,
+        "cid": "zeroSpot/10943245/0109",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0021_vacs.csv": {
+        "bytes": 3074208,
+        "cid": "zeroSpot/10943245/0021",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0175_hits.csv": {
+        "bytes": 1432282,
+        "cid": "zeroSpot/10943245/0175",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0029_hits.csv": {
+        "bytes": 1516022,
+        "cid": "zeroSpot/10943245/0029",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0092_hits.csv": {
+        "bytes": 1470171,
+        "cid": "zeroSpot/10943245/0092",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0187_hits.csv": {
+        "bytes": 1395186,
+        "cid": "zeroSpot/10943245/0187",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0148_hits.csv": {
+        "bytes": 1490468,
+        "cid": "zeroSpot/10943245/0148",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0147_hits.csv": {
+        "bytes": 1506516,
+        "cid": "zeroSpot/10943245/0147",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0145_vacs.csv": {
+        "bytes": 3059957,
+        "cid": "zeroSpot/10943245/0145",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0100_vacs.csv": {
+        "bytes": 3075443,
+        "cid": "zeroSpot/10943245/0100",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0179_hits.csv": {
+        "bytes": 1447882,
+        "cid": "zeroSpot/10943245/0179",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0020_vacs.csv": {
+        "bytes": 3039332,
+        "cid": "zeroSpot/10943245/0020",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0019_hits.csv": {
+        "bytes": 1544335,
+        "cid": "zeroSpot/10943245/0019",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0183_vacs.csv": {
+        "bytes": 3135865,
+        "cid": "zeroSpot/10943245/0183",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0125_vacs.csv": {
+        "bytes": 2970656,
+        "cid": "zeroSpot/10943245/0125",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0015_hits.csv": {
+        "bytes": 1429771,
+        "cid": "zeroSpot/10943245/0015",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0053_hits.csv": {
+        "bytes": 1440986,
+        "cid": "zeroSpot/10943245/0053",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0191_vacs.csv": {
+        "bytes": 3054346,
+        "cid": "zeroSpot/10943245/0191",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0127_hits.csv": {
+        "bytes": 1506679,
+        "cid": "zeroSpot/10943245/0127",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0101_hits.csv": {
+        "bytes": 1449207,
+        "cid": "zeroSpot/10943245/0101",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0092_vacs.csv": {
+        "bytes": 3092509,
+        "cid": "zeroSpot/10943245/0092",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0172_hits.csv": {
+        "bytes": 1588640,
+        "cid": "zeroSpot/10943245/0172",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0112_hits.csv": {
+        "bytes": 1462579,
+        "cid": "zeroSpot/10943245/0112",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0056_vacs.csv": {
+        "bytes": 3070345,
+        "cid": "zeroSpot/10943245/0056",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0009_hits.csv": {
+        "bytes": 1411811,
+        "cid": "zeroSpot/10943245/0009",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0112_vacs.csv": {
+        "bytes": 3075850,
+        "cid": "zeroSpot/10943245/0112",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0018_vacs.csv": {
+        "bytes": 3156471,
+        "cid": "zeroSpot/10943245/0018",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0014_hits.csv": {
+        "bytes": 1405813,
+        "cid": "zeroSpot/10943245/0014",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0056_hits.csv": {
+        "bytes": 1459947,
+        "cid": "zeroSpot/10943245/0056",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0110_vacs.csv": {
+        "bytes": 3032332,
+        "cid": "zeroSpot/10943245/0110",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0182_hits.csv": {
+        "bytes": 1464837,
+        "cid": "zeroSpot/10943245/0182",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0173_vacs.csv": {
+        "bytes": 2952960,
+        "cid": "zeroSpot/10943245/0173",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0155_vacs.csv": {
+        "bytes": 3169908,
+        "cid": "zeroSpot/10943245/0155",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0074_hits.csv": {
+        "bytes": 1519327,
+        "cid": "zeroSpot/10943245/0074",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0172_vacs.csv": {
+        "bytes": 3341057,
+        "cid": "zeroSpot/10943245/0172",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0130_hits.csv": {
+        "bytes": 1490798,
+        "cid": "zeroSpot/10943245/0130",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0192_vacs.csv": {
+        "bytes": 3061941,
+        "cid": "zeroSpot/10943245/0192",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0129_hits.csv": {
+        "bytes": 1437297,
+        "cid": "zeroSpot/10943245/0129",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0125_hits.csv": {
+        "bytes": 1411680,
+        "cid": "zeroSpot/10943245/0125",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0185_vacs.csv": {
+        "bytes": 3001399,
+        "cid": "zeroSpot/10943245/0185",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0183_hits.csv": {
+        "bytes": 1491599,
+        "cid": "zeroSpot/10943245/0183",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0031_vacs.csv": {
+        "bytes": 2952158,
+        "cid": "zeroSpot/10943245/0031",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0088_hits.csv": {
+        "bytes": 1428320,
+        "cid": "zeroSpot/10943245/0088",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0082_vacs.csv": {
+        "bytes": 3086278,
+        "cid": "zeroSpot/10943245/0082",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0153_hits.csv": {
+        "bytes": 1453060,
+        "cid": "zeroSpot/10943245/0153",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0115_hits.csv": {
+        "bytes": 1450986,
+        "cid": "zeroSpot/10943245/0115",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0040_vacs.csv": {
+        "bytes": 3037552,
+        "cid": "zeroSpot/10943245/0040",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0010_hits.csv": {
+        "bytes": 1483899,
+        "cid": "zeroSpot/10943245/0010",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0017_vacs.csv": {
+        "bytes": 2922183,
+        "cid": "zeroSpot/10943245/0017",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0161_vacs.csv": {
+        "bytes": 2918176,
+        "cid": "zeroSpot/10943245/0161",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0124_hits.csv": {
+        "bytes": 1439222,
+        "cid": "zeroSpot/10943245/0124",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0082_hits.csv": {
+        "bytes": 1466572,
+        "cid": "zeroSpot/10943245/0082",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0160_hits.csv": {
+        "bytes": 1406277,
+        "cid": "zeroSpot/10943245/0160",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0002_hits.csv": {
+        "bytes": 1416247,
+        "cid": "zeroSpot/10943245/0002",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0075_vacs.csv": {
+        "bytes": 3272653,
+        "cid": "zeroSpot/10943245/0075",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0065_hits.csv": {
+        "bytes": 1435890,
+        "cid": "zeroSpot/10943245/0065",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0079_hits.csv": {
+        "bytes": 1493377,
+        "cid": "zeroSpot/10943245/0079",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0132_hits.csv": {
+        "bytes": 1476884,
+        "cid": "zeroSpot/10943245/0132",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0141_hits.csv": {
+        "bytes": 1465221,
+        "cid": "zeroSpot/10943245/0141",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0035_hits.csv": {
+        "bytes": 1470073,
+        "cid": "zeroSpot/10943245/0035",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0018_hits.csv": {
+        "bytes": 1501051,
+        "cid": "zeroSpot/10943245/0018",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0103_vacs.csv": {
+        "bytes": 3043183,
+        "cid": "zeroSpot/10943245/0103",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0191_hits.csv": {
+        "bytes": 1451364,
+        "cid": "zeroSpot/10943245/0191",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0157_hits.csv": {
+        "bytes": 1442911,
+        "cid": "zeroSpot/10943245/0157",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0143_hits.csv": {
+        "bytes": 1467567,
+        "cid": "zeroSpot/10943245/0143",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0031_hits.csv": {
+        "bytes": 1402655,
+        "cid": "zeroSpot/10943245/0031",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0049_vacs.csv": {
+        "bytes": 2936086,
+        "cid": "zeroSpot/10943245/0049",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0149_vacs.csv": {
+        "bytes": 3236482,
+        "cid": "zeroSpot/10943245/0149",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0110_hits.csv": {
+        "bytes": 1441911,
+        "cid": "zeroSpot/10943245/0110",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0169_hits.csv": {
+        "bytes": 1475130,
+        "cid": "zeroSpot/10943245/0169",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0022_hits.csv": {
+        "bytes": 1492371,
+        "cid": "zeroSpot/10943245/0022",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0099_hits.csv": {
+        "bytes": 1521658,
+        "cid": "zeroSpot/10943245/0099",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0115_vacs.csv": {
+        "bytes": 3050290,
+        "cid": "zeroSpot/10943245/0115",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0025_vacs.csv": {
+        "bytes": 2913029,
+        "cid": "zeroSpot/10943245/0025",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0195_vacs.csv": {
+        "bytes": 3020618,
+        "cid": "zeroSpot/10943245/0195",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0002_vacs.csv": {
+        "bytes": 2979214,
+        "cid": "zeroSpot/10943245/0002",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0150_hits.csv": {
+        "bytes": 1599247,
+        "cid": "zeroSpot/10943245/0150",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0025_hits.csv": {
+        "bytes": 1383728,
+        "cid": "zeroSpot/10943245/0025",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0182_vacs.csv": {
+        "bytes": 3082516,
+        "cid": "zeroSpot/10943245/0182",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0175_vacs.csv": {
+        "bytes": 3012774,
+        "cid": "zeroSpot/10943245/0175",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0087_vacs.csv": {
+        "bytes": 2962639,
+        "cid": "zeroSpot/10943245/0087",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0005_hits.csv": {
+        "bytes": 1473012,
+        "cid": "zeroSpot/10943245/0005",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0005_vacs.csv": {
+        "bytes": 3099171,
+        "cid": "zeroSpot/10943245/0005",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0026_hits.csv": {
+        "bytes": 1435358,
+        "cid": "zeroSpot/10943245/0026",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0029_vacs.csv": {
+        "bytes": 3188027,
+        "cid": "zeroSpot/10943245/0029",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0155_hits.csv": {
+        "bytes": 1507236,
+        "cid": "zeroSpot/10943245/0155",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0078_vacs.csv": {
+        "bytes": 3159158,
+        "cid": "zeroSpot/10943245/0078",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0076_hits.csv": {
+        "bytes": 1462318,
+        "cid": "zeroSpot/10943245/0076",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0052_hits.csv": {
+        "bytes": 1421054,
+        "cid": "zeroSpot/10943245/0052",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0078_hits.csv": {
+        "bytes": 1501969,
+        "cid": "zeroSpot/10943245/0078",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0117_vacs.csv": {
+        "bytes": 3162444,
+        "cid": "zeroSpot/10943245/0117",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0113_vacs.csv": {
+        "bytes": 3212893,
+        "cid": "zeroSpot/10943245/0113",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0080_vacs.csv": {
+        "bytes": 3142152,
+        "cid": "zeroSpot/10943245/0080",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0021_hits.csv": {
+        "bytes": 1460018,
+        "cid": "zeroSpot/10943245/0021",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0095_hits.csv": {
+        "bytes": 1485366,
+        "cid": "zeroSpot/10943245/0095",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0129_vacs.csv": {
+        "bytes": 3023449,
+        "cid": "zeroSpot/10943245/0129",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0100_hits.csv": {
+        "bytes": 1461844,
+        "cid": "zeroSpot/10943245/0100",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0099_vacs.csv": {
+        "bytes": 3202832,
+        "cid": "zeroSpot/10943245/0099",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0007_vacs.csv": {
+        "bytes": 3092672,
+        "cid": "zeroSpot/10943245/0007",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0148_vacs.csv": {
+        "bytes": 3136401,
+        "cid": "zeroSpot/10943245/0148",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0169_vacs.csv": {
+        "bytes": 3104561,
+        "cid": "zeroSpot/10943245/0169",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0073_hits.csv": {
+        "bytes": 1366484,
+        "cid": "zeroSpot/10943245/0073",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0130_vacs.csv": {
+        "bytes": 3134955,
+        "cid": "zeroSpot/10943245/0130",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0178_hits.csv": {
+        "bytes": 1489292,
+        "cid": "zeroSpot/10943245/0178",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0058_vacs.csv": {
+        "bytes": 3019916,
+        "cid": "zeroSpot/10943245/0058",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0141_vacs.csv": {
+        "bytes": 3082140,
+        "cid": "zeroSpot/10943245/0141",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0138_hits.csv": {
+        "bytes": 1375445,
+        "cid": "zeroSpot/10943245/0138",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0144_vacs.csv": {
+        "bytes": 2928032,
+        "cid": "zeroSpot/10943245/0144",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0195_hits.csv": {
+        "bytes": 1435228,
+        "cid": "zeroSpot/10943245/0195",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0007_hits.csv": {
+        "bytes": 1470489,
+        "cid": "zeroSpot/10943245/0007",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0097_vacs.csv": {
+        "bytes": 3077797,
+        "cid": "zeroSpot/10943245/0097",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0065_vacs.csv": {
+        "bytes": 3020782,
+        "cid": "zeroSpot/10943245/0065",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0090_hits.csv": {
+        "bytes": 1481145,
+        "cid": "zeroSpot/10943245/0090",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0035_vacs.csv": {
+        "bytes": 3093505,
+        "cid": "zeroSpot/10943245/0035",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0192_hits.csv": {
+        "bytes": 1455303,
+        "cid": "zeroSpot/10943245/0192",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0101_vacs.csv": {
+        "bytes": 3049725,
+        "cid": "zeroSpot/10943245/0101",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0020_hits.csv": {
+        "bytes": 1444892,
+        "cid": "zeroSpot/10943245/0020",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0108_vacs.csv": {
+        "bytes": 3138897,
+        "cid": "zeroSpot/10943245/0108",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0134_vacs.csv": {
+        "bytes": 3172745,
+        "cid": "zeroSpot/10943245/0134",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0062_vacs.csv": {
+        "bytes": 3035898,
+        "cid": "zeroSpot/10943245/0062",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0074_vacs.csv": {
+        "bytes": 3196258,
+        "cid": "zeroSpot/10943245/0074",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0161_hits.csv": {
+        "bytes": 1385613,
+        "cid": "zeroSpot/10943245/0161",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0009_vacs.csv": {
+        "bytes": 2971049,
+        "cid": "zeroSpot/10943245/0009",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0072_hits.csv": {
+        "bytes": 1487000,
+        "cid": "zeroSpot/10943245/0072",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0113_hits.csv": {
+        "bytes": 1527465,
+        "cid": "zeroSpot/10943245/0113",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0079_vacs.csv": {
+        "bytes": 3138283,
+        "cid": "zeroSpot/10943245/0079",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0072_vacs.csv": {
+        "bytes": 3128458,
+        "cid": "zeroSpot/10943245/0072",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0104_vacs.csv": {
+        "bytes": 2996766,
+        "cid": "zeroSpot/10943245/0104",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0015_vacs.csv": {
+        "bytes": 3010341,
+        "cid": "zeroSpot/10943245/0015",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0087_hits.csv": {
+        "bytes": 1407357,
+        "cid": "zeroSpot/10943245/0087",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0106_vacs.csv": {
+        "bytes": 3148064,
+        "cid": "zeroSpot/10943245/0106",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_zeroSpot/10943245/0137_hits.csv": {
+        "bytes": 1537332,
+        "cid": "zeroSpot/10943245/0137",
+        "kind": "hits"
+      }
+    }
+  },
+  "data/smash_xecs_2.87gev_hardSkyrme_bigSpot.tar.gz": {
+    "members": 3733,
+    "matched_raw": {
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0256_hits.csv": {
+        "bytes": 1426551,
+        "cid": "bigSpot/10943245/0256",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0356_hits.csv": {
+        "bytes": 1447783,
+        "cid": "bigSpot/10943245/0356",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0254_hits.csv": {
+        "bytes": 1503778,
+        "cid": "bigSpot/10943245/0254",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0237_hits.csv": {
+        "bytes": 1442035,
+        "cid": "bigSpot/10943245/0237",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0055_hits.csv": {
+        "bytes": 1514214,
+        "cid": "bigSpot/10943245/0055",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0251_vacs.csv": {
+        "bytes": 3045714,
+        "cid": "bigSpot/10943245/0251",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0346_vacs.csv": {
+        "bytes": 3092790,
+        "cid": "bigSpot/10943245/0346",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0304_hits.csv": {
+        "bytes": 1469600,
+        "cid": "bigSpot/10943245/0304",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0295_vacs.csv": {
+        "bytes": 3042415,
+        "cid": "bigSpot/10943245/0295",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0281_hits.csv": {
+        "bytes": 1441949,
+        "cid": "bigSpot/10943245/0281",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0317_vacs.csv": {
+        "bytes": 3079946,
+        "cid": "bigSpot/10943245/0317",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0304_vacs.csv": {
+        "bytes": 3091255,
+        "cid": "bigSpot/10943245/0304",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0336_hits.csv": {
+        "bytes": 1433733,
+        "cid": "bigSpot/10943245/0336",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0290_vacs.csv": {
+        "bytes": 3009432,
+        "cid": "bigSpot/10943245/0290",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0062_hits.csv": {
+        "bytes": 1490810,
+        "cid": "bigSpot/10943245/0062",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0151_vacs.csv": {
+        "bytes": 3083285,
+        "cid": "bigSpot/10943245/0151",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0052_vacs.csv": {
+        "bytes": 3169902,
+        "cid": "bigSpot/10943245/0052",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0263_hits.csv": {
+        "bytes": 1470225,
+        "cid": "bigSpot/10943245/0263",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0061_vacs.csv": {
+        "bytes": 2886852,
+        "cid": "bigSpot/10943245/0061",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0297_vacs.csv": {
+        "bytes": 3226564,
+        "cid": "bigSpot/10943245/0297",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0274_vacs.csv": {
+        "bytes": 3185068,
+        "cid": "bigSpot/10943245/0274",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0327_hits.csv": {
+        "bytes": 1402601,
+        "cid": "bigSpot/10943245/0327",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0345_vacs.csv": {
+        "bytes": 3161046,
+        "cid": "bigSpot/10943245/0345",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0338_vacs.csv": {
+        "bytes": 3059245,
+        "cid": "bigSpot/10943245/0338",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0349_hits.csv": {
+        "bytes": 1460302,
+        "cid": "bigSpot/10943245/0349",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0333_hits.csv": {
+        "bytes": 1494659,
+        "cid": "bigSpot/10943245/0333",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0001_hits.csv": {
+        "bytes": 1469611,
+        "cid": "bigSpot/10943245/0001",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0345_hits.csv": {
+        "bytes": 1502037,
+        "cid": "bigSpot/10943245/0345",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0258_hits.csv": {
+        "bytes": 1560389,
+        "cid": "bigSpot/10943245/0258",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0058_hits.csv": {
+        "bytes": 1492960,
+        "cid": "bigSpot/10943245/0058",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0152_vacs.csv": {
+        "bytes": 3153176,
+        "cid": "bigSpot/10943245/0152",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0286_hits.csv": {
+        "bytes": 1519691,
+        "cid": "bigSpot/10943245/0286",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0305_vacs.csv": {
+        "bytes": 3122866,
+        "cid": "bigSpot/10943245/0305",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0250_vacs.csv": {
+        "bytes": 3179994,
+        "cid": "bigSpot/10943245/0250",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0286_vacs.csv": {
+        "bytes": 3194669,
+        "cid": "bigSpot/10943245/0286",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0149_hits.csv": {
+        "bytes": 1411040,
+        "cid": "bigSpot/10943245/0149",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0301_hits.csv": {
+        "bytes": 1466158,
+        "cid": "bigSpot/10943245/0301",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0246_hits.csv": {
+        "bytes": 1491088,
+        "cid": "bigSpot/10943245/0246",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0352_vacs.csv": {
+        "bytes": 3239476,
+        "cid": "bigSpot/10943245/0352",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0281_vacs.csv": {
+        "bytes": 3033636,
+        "cid": "bigSpot/10943245/0281",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0280_hits.csv": {
+        "bytes": 1413856,
+        "cid": "bigSpot/10943245/0280",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0257_vacs.csv": {
+        "bytes": 3173868,
+        "cid": "bigSpot/10943245/0257",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0263_vacs.csv": {
+        "bytes": 3093761,
+        "cid": "bigSpot/10943245/0263",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0271_hits.csv": {
+        "bytes": 1506956,
+        "cid": "bigSpot/10943245/0271",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0012_vacs.csv": {
+        "bytes": 3118312,
+        "cid": "bigSpot/10943245/0012",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0296_vacs.csv": {
+        "bytes": 2963264,
+        "cid": "bigSpot/10943245/0296",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0106_hits.csv": {
+        "bytes": 1416006,
+        "cid": "bigSpot/10943245/0106",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0060_hits.csv": {
+        "bytes": 1468092,
+        "cid": "bigSpot/10943245/0060",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0104_hits.csv": {
+        "bytes": 1544884,
+        "cid": "bigSpot/10943245/0104",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0320_vacs.csv": {
+        "bytes": 3258091,
+        "cid": "bigSpot/10943245/0320",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0346_hits.csv": {
+        "bytes": 1470043,
+        "cid": "bigSpot/10943245/0346",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0316_hits.csv": {
+        "bytes": 1439256,
+        "cid": "bigSpot/10943245/0316",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0333_vacs.csv": {
+        "bytes": 3144233,
+        "cid": "bigSpot/10943245/0333",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0102_hits.csv": {
+        "bytes": 1405951,
+        "cid": "bigSpot/10943245/0102",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0010_vacs.csv": {
+        "bytes": 3156454,
+        "cid": "bigSpot/10943245/0010",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0251_hits.csv": {
+        "bytes": 1447036,
+        "cid": "bigSpot/10943245/0251",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0103_hits.csv": {
+        "bytes": 1419854,
+        "cid": "bigSpot/10943245/0103",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0001_vacs.csv": {
+        "bytes": 3091328,
+        "cid": "bigSpot/10943245/0001",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0060_vacs.csv": {
+        "bytes": 3087841,
+        "cid": "bigSpot/10943245/0060",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0330_vacs.csv": {
+        "bytes": 3242706,
+        "cid": "bigSpot/10943245/0330",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0352_hits.csv": {
+        "bytes": 1540851,
+        "cid": "bigSpot/10943245/0352",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0322_vacs.csv": {
+        "bytes": 3013066,
+        "cid": "bigSpot/10943245/0322",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0150_vacs.csv": {
+        "bytes": 3126828,
+        "cid": "bigSpot/10943245/0150",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0318_vacs.csv": {
+        "bytes": 3279464,
+        "cid": "bigSpot/10943245/0318",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0302_hits.csv": {
+        "bytes": 1479911,
+        "cid": "bigSpot/10943245/0302",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0248_hits.csv": {
+        "bytes": 1600683,
+        "cid": "bigSpot/10943245/0248",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0318_hits.csv": {
+        "bytes": 1560382,
+        "cid": "bigSpot/10943245/0318",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0290_hits.csv": {
+        "bytes": 1429645,
+        "cid": "bigSpot/10943245/0290",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0309_vacs.csv": {
+        "bytes": 2965738,
+        "cid": "bigSpot/10943245/0309",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0271_vacs.csv": {
+        "bytes": 3170622,
+        "cid": "bigSpot/10943245/0271",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0243_hits.csv": {
+        "bytes": 1464414,
+        "cid": "bigSpot/10943245/0243",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0249_vacs.csv": {
+        "bytes": 3071092,
+        "cid": "bigSpot/10943245/0249",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0329_hits.csv": {
+        "bytes": 1489908,
+        "cid": "bigSpot/10943245/0329",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0349_vacs.csv": {
+        "bytes": 3071450,
+        "cid": "bigSpot/10943245/0349",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0317_hits.csv": {
+        "bytes": 1464409,
+        "cid": "bigSpot/10943245/0317",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0101_hits.csv": {
+        "bytes": 1513665,
+        "cid": "bigSpot/10943245/0101",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0331_hits.csv": {
+        "bytes": 1431943,
+        "cid": "bigSpot/10943245/0331",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0256_vacs.csv": {
+        "bytes": 3001388,
+        "cid": "bigSpot/10943245/0256",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0309_hits.csv": {
+        "bytes": 1409090,
+        "cid": "bigSpot/10943245/0309",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0280_vacs.csv": {
+        "bytes": 2973827,
+        "cid": "bigSpot/10943245/0280",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0269_hits.csv": {
+        "bytes": 1483356,
+        "cid": "bigSpot/10943245/0269",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0018_vacs.csv": {
+        "bytes": 3043100,
+        "cid": "bigSpot/10943245/0018",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0303_hits.csv": {
+        "bytes": 1456701,
+        "cid": "bigSpot/10943245/0303",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0300_hits.csv": {
+        "bytes": 1432781,
+        "cid": "bigSpot/10943245/0300",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0262_hits.csv": {
+        "bytes": 1459516,
+        "cid": "bigSpot/10943245/0262",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0311_vacs.csv": {
+        "bytes": 3280137,
+        "cid": "bigSpot/10943245/0311",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0301_vacs.csv": {
+        "bytes": 3083602,
+        "cid": "bigSpot/10943245/0301",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0258_vacs.csv": {
+        "bytes": 3281774,
+        "cid": "bigSpot/10943245/0258",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0152_hits.csv": {
+        "bytes": 1498841,
+        "cid": "bigSpot/10943245/0152",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0334_vacs.csv": {
+        "bytes": 2944045,
+        "cid": "bigSpot/10943245/0334",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0302_vacs.csv": {
+        "bytes": 3112849,
+        "cid": "bigSpot/10943245/0302",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0055_vacs.csv": {
+        "bytes": 3185744,
+        "cid": "bigSpot/10943245/0055",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0059_vacs.csv": {
+        "bytes": 3086591,
+        "cid": "bigSpot/10943245/0059",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0310_vacs.csv": {
+        "bytes": 3038657,
+        "cid": "bigSpot/10943245/0310",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0285_vacs.csv": {
+        "bytes": 3005438,
+        "cid": "bigSpot/10943245/0285",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0327_vacs.csv": {
+        "bytes": 2953776,
+        "cid": "bigSpot/10943245/0327",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0289_hits.csv": {
+        "bytes": 1486971,
+        "cid": "bigSpot/10943245/0289",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0010_hits.csv": {
+        "bytes": 1500003,
+        "cid": "bigSpot/10943245/0010",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0242_vacs.csv": {
+        "bytes": 3120345,
+        "cid": "bigSpot/10943245/0242",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0338_hits.csv": {
+        "bytes": 1454076,
+        "cid": "bigSpot/10943245/0338",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0334_hits.csv": {
+        "bytes": 1398538,
+        "cid": "bigSpot/10943245/0334",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0244_hits.csv": {
+        "bytes": 1445335,
+        "cid": "bigSpot/10943245/0244",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0262_vacs.csv": {
+        "bytes": 3071550,
+        "cid": "bigSpot/10943245/0262",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0310_hits.csv": {
+        "bytes": 1443805,
+        "cid": "bigSpot/10943245/0310",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0315_hits.csv": {
+        "bytes": 1590887,
+        "cid": "bigSpot/10943245/0315",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0343_vacs.csv": {
+        "bytes": 3316299,
+        "cid": "bigSpot/10943245/0343",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0249_hits.csv": {
+        "bytes": 1460124,
+        "cid": "bigSpot/10943245/0249",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0018_hits.csv": {
+        "bytes": 1447088,
+        "cid": "bigSpot/10943245/0018",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0103_vacs.csv": {
+        "bytes": 2988754,
+        "cid": "bigSpot/10943245/0103",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0250_hits.csv": {
+        "bytes": 1512772,
+        "cid": "bigSpot/10943245/0250",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0149_vacs.csv": {
+        "bytes": 2970633,
+        "cid": "bigSpot/10943245/0149",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0329_vacs.csv": {
+        "bytes": 3134806,
+        "cid": "bigSpot/10943245/0329",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0328_hits.csv": {
+        "bytes": 1462416,
+        "cid": "bigSpot/10943245/0328",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0099_hits.csv": {
+        "bytes": 1520697,
+        "cid": "bigSpot/10943245/0099",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0354_hits.csv": {
+        "bytes": 1448119,
+        "cid": "bigSpot/10943245/0354",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0150_hits.csv": {
+        "bytes": 1486128,
+        "cid": "bigSpot/10943245/0150",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0061_hits.csv": {
+        "bytes": 1371873,
+        "cid": "bigSpot/10943245/0061",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0303_vacs.csv": {
+        "bytes": 3065563,
+        "cid": "bigSpot/10943245/0303",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0102_vacs.csv": {
+        "bytes": 2959123,
+        "cid": "bigSpot/10943245/0102",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0268_hits.csv": {
+        "bytes": 1528561,
+        "cid": "bigSpot/10943245/0268",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0305_hits.csv": {
+        "bytes": 1484695,
+        "cid": "bigSpot/10943245/0305",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0328_vacs.csv": {
+        "bytes": 3076741,
+        "cid": "bigSpot/10943245/0328",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0246_vacs.csv": {
+        "bytes": 3136908,
+        "cid": "bigSpot/10943245/0246",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0322_hits.csv": {
+        "bytes": 1432891,
+        "cid": "bigSpot/10943245/0322",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0059_hits.csv": {
+        "bytes": 1466230,
+        "cid": "bigSpot/10943245/0059",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0324_vacs.csv": {
+        "bytes": 3129848,
+        "cid": "bigSpot/10943245/0324",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0270_hits.csv": {
+        "bytes": 1474898,
+        "cid": "bigSpot/10943245/0270",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0343_hits.csv": {
+        "bytes": 1577171,
+        "cid": "bigSpot/10943245/0343",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0274_hits.csv": {
+        "bytes": 1513750,
+        "cid": "bigSpot/10943245/0274",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0316_vacs.csv": {
+        "bytes": 3028754,
+        "cid": "bigSpot/10943245/0316",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0052_hits.csv": {
+        "bytes": 1506993,
+        "cid": "bigSpot/10943245/0052",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0257_hits.csv": {
+        "bytes": 1509250,
+        "cid": "bigSpot/10943245/0257",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0151_hits.csv": {
+        "bytes": 1464996,
+        "cid": "bigSpot/10943245/0151",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0326_vacs.csv": {
+        "bytes": 3126879,
+        "cid": "bigSpot/10943245/0326",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0336_vacs.csv": {
+        "bytes": 3016243,
+        "cid": "bigSpot/10943245/0336",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0354_vacs.csv": {
+        "bytes": 3046923,
+        "cid": "bigSpot/10943245/0354",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0016_vacs.csv": {
+        "bytes": 3201575,
+        "cid": "bigSpot/10943245/0016",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0284_hits.csv": {
+        "bytes": 1494432,
+        "cid": "bigSpot/10943245/0284",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0016_hits.csv": {
+        "bytes": 1521209,
+        "cid": "bigSpot/10943245/0016",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0289_vacs.csv": {
+        "bytes": 3129909,
+        "cid": "bigSpot/10943245/0289",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0268_vacs.csv": {
+        "bytes": 3214279,
+        "cid": "bigSpot/10943245/0268",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0326_hits.csv": {
+        "bytes": 1486642,
+        "cid": "bigSpot/10943245/0326",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0099_vacs.csv": {
+        "bytes": 3197913,
+        "cid": "bigSpot/10943245/0099",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0295_hits.csv": {
+        "bytes": 1445254,
+        "cid": "bigSpot/10943245/0295",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0269_vacs.csv": {
+        "bytes": 3119475,
+        "cid": "bigSpot/10943245/0269",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0320_hits.csv": {
+        "bytes": 1549934,
+        "cid": "bigSpot/10943245/0320",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0330_hits.csv": {
+        "bytes": 1542276,
+        "cid": "bigSpot/10943245/0330",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0353_hits.csv": {
+        "bytes": 1407241,
+        "cid": "bigSpot/10943245/0353",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0058_vacs.csv": {
+        "bytes": 3138406,
+        "cid": "bigSpot/10943245/0058",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0244_vacs.csv": {
+        "bytes": 3042055,
+        "cid": "bigSpot/10943245/0244",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0342_hits.csv": {
+        "bytes": 1542460,
+        "cid": "bigSpot/10943245/0342",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0315_vacs.csv": {
+        "bytes": 3344023,
+        "cid": "bigSpot/10943245/0315",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0285_hits.csv": {
+        "bytes": 1427982,
+        "cid": "bigSpot/10943245/0285",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0300_vacs.csv": {
+        "bytes": 3014079,
+        "cid": "bigSpot/10943245/0300",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0324_hits.csv": {
+        "bytes": 1488802,
+        "cid": "bigSpot/10943245/0324",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0260_vacs.csv": {
+        "bytes": 3034383,
+        "cid": "bigSpot/10943245/0260",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0270_vacs.csv": {
+        "bytes": 3101434,
+        "cid": "bigSpot/10943245/0270",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0254_vacs.csv": {
+        "bytes": 3162615,
+        "cid": "bigSpot/10943245/0254",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0243_vacs.csv": {
+        "bytes": 3079989,
+        "cid": "bigSpot/10943245/0243",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0242_hits.csv": {
+        "bytes": 1483659,
+        "cid": "bigSpot/10943245/0242",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0101_vacs.csv": {
+        "bytes": 3185672,
+        "cid": "bigSpot/10943245/0101",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0297_hits.csv": {
+        "bytes": 1535115,
+        "cid": "bigSpot/10943245/0297",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0012_hits.csv": {
+        "bytes": 1482568,
+        "cid": "bigSpot/10943245/0012",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0248_vacs.csv": {
+        "bytes": 3363373,
+        "cid": "bigSpot/10943245/0248",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0311_hits.csv": {
+        "bytes": 1560219,
+        "cid": "bigSpot/10943245/0311",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0284_vacs.csv": {
+        "bytes": 3143207,
+        "cid": "bigSpot/10943245/0284",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0356_vacs.csv": {
+        "bytes": 3045212,
+        "cid": "bigSpot/10943245/0356",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0062_vacs.csv": {
+        "bytes": 3135071,
+        "cid": "bigSpot/10943245/0062",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0296_hits.csv": {
+        "bytes": 1408204,
+        "cid": "bigSpot/10943245/0296",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0260_hits.csv": {
+        "bytes": 1441991,
+        "cid": "bigSpot/10943245/0260",
+        "kind": "hits"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0353_vacs.csv": {
+        "bytes": 2956856,
+        "cid": "bigSpot/10943245/0353",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0331_vacs.csv": {
+        "bytes": 3014698,
+        "cid": "bigSpot/10943245/0331",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0237_vacs.csv": {
+        "bytes": 3037082,
+        "cid": "bigSpot/10943245/0237",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0342_vacs.csv": {
+        "bytes": 3244500,
+        "cid": "bigSpot/10943245/0342",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0104_vacs.csv": {
+        "bytes": 3248946,
+        "cid": "bigSpot/10943245/0104",
+        "kind": "vacs"
+      },
+      "smash_xecs_2.87gev_hardSkyrme_bigSpot/10943245/0106_vacs.csv": {
+        "bytes": 2980792,
+        "cid": "bigSpot/10943245/0106",
+        "kind": "vacs"
+      }
+    }
+  }
+}

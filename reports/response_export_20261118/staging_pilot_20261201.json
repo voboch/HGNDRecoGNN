@@ -1,0 +1,27 @@
+{
+  "archive_sha256": "eb79277706f174205f7a5a19ddb1521e95bd30e06b8360d54802ab19d1ccde5c",
+  "parent_sha256": "ddd3752f85f73e4e6ee4d59dbcda5720f541f6c70fe8925d58920c2582d17cc6",
+  "files": 23,
+  "checksum_manifest_sha256": "87a3a1bd22183f3b783ab30c8075bed02aa8951cc45faef335eae5f7678cdbbc",
+  "date": "2026-12-01",
+  "archive": "response_export_smash_pilot_20261201.tar.gz",
+  "ncx_deployed": false,
+  "production_conversion_launched": false,
+  "clean_fixture": {
+    "listed_paths": 11,
+    "distinct_root_files": 9,
+    "entries_verified": 18,
+    "submitted": false
+  },
+  "code_tests": {
+    "targeted_passed": 49,
+    "rejected_invalid_surface_link_after_rehash": true,
+    "rejected_inconsistent_hit_count_after_rehash": true
+  },
+  "pending": [
+    "production schema",
+    "first entry",
+    "event and cell clock origin",
+    "generator-event provenance"
+  ]
+}
