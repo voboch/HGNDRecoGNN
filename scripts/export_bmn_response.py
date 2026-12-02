@@ -50,6 +50,7 @@ POINT_FIELDS = KEY + [
     "StationId",
     "ArmId",
     "PlaneId",
+    "DirectionId",
     "X_cm",
     "Y_cm",
     "Z_cm",
@@ -206,6 +207,7 @@ def point_row(point, identity, collection, index, entrance):
         ("StationId", ("GetStationId", "GetStationID")),
         ("ArmId", ("GetArmID", "GetArmId")),
         ("PlaneId", ("GetPlaneID", "GetPlaneId")),
+        ("DirectionId", ("GetDirectionID", "GetDirectionId")),
         ("Length_cm", ("GetLength",)),
         ("ELoss_GeV", ("GetEnergyLoss",)),
     ):
@@ -405,6 +407,9 @@ def export(args):
     if config.get("surface_link_schema") is not None:
         if not available["surface"] or not surface_types:
             raise ValueError("A DST surface link schema requires NdetEvent and its surface-point collection")
+    if config.get("require_surface_point_dictionary") or config.get("surface_link_schema") is not None:
+        if not available["surface"]:
+            raise ValueError("Required HGND surface-point collection is missing")
         info["surface_point_dictionary"] = checked_surface_dictionary(root, source)
     n_events = min(n_entries, args.max_events) if args.max_events > 0 else n_entries
     analysis_span = (

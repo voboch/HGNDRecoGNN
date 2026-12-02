@@ -35,7 +35,11 @@ def read_table(path, table, content, expected_count):
         reader = csv.DictReader(stream)
         fields = reader.fieldnames or []
         expected = set(TABLES[table])
-        allowed = [expected, expected - CLOCK] if table == "events" else [expected]
+        allowed = [expected]
+        if table == "events":
+            allowed.append(expected - CLOCK)
+        if table == "points":
+            allowed.append(expected - {"DirectionId"})
         if set(fields) not in allowed or len(fields) != len(set(fields)):
             raise ValueError(f"{table}: unexpected header")
         rows = list(reader)

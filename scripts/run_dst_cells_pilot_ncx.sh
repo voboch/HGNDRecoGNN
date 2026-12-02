@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the four-file DST pilot with the experiment and BmnRoot environments.
+# Export the four DST files or their matching transport sample.
 
 set -e
 
@@ -8,6 +8,24 @@ bmn_env=${BMN_ENV_SH:-/scratch2/vboch/env.sh}
 export BMNROOT_CONFIG=${BMNROOT_CONFIG:-/scratch2/vboch/bmnroot/build/config.sh}
 ndet_build=${BMN_NDET_BUILD:-/scratch2/vboch/HGND/build_copy}
 ndet_library="$ndet_build/lib/libNdet.so"
+reports=reports/response_export_20261118
+output_root=/scratch2/vboch/data/response_bmnsim_20261201
+case "${1:-dst}" in
+    dst)
+        manifest="$reports/input_bmndst_response_pilot_20261202.json"
+        branch_map="$reports/branch_map_dst_pilot_20261202.json"
+        output="$output_root/dst_cells_pilot_v2_20261202"
+        ;;
+    transport)
+        manifest="$reports/input_bmnsim_pilot_ncx.json"
+        branch_map="$reports/branch_map_transport_pilot_20261202.json"
+        output="$output_root/transport_pilot_20261203"
+        ;;
+    *)
+        echo "Usage: $0 [dst|transport]" >&2
+        exit 2
+        ;;
+esac
 
 source "$bmn_env"
 source "$BMNROOT_CONFIG"
@@ -31,8 +49,8 @@ PYTHON
 
 cd "$kit_dir"
 exec "$python" -B scripts/run_bmn_response_export.py \
-  --manifest reports/response_export_20261118/input_bmndst_response_pilot_20261202.json \
-  --config reports/response_export_20261118/branch_map_dst_pilot_20261202.json \
+  --manifest "$manifest" \
+  --config "$branch_map" \
   --load-lib "$ndet_library" \
   --max-events 100 --keep-going \
-  --output /scratch2/vboch/data/response_bmnsim_20261201/dst_cells_pilot_v2_20261202
+  --output "$output"

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "state": "delivered_and_verified",
+  "directory": "/scratch2/vboch/HGND/response_export_transport_pilot_20261203",
+  "checksum_manifest_sha256": "1d9b4a25bfd99885c881f03d7d2ecf3315c365e508e75df7ac5510ef450a4761",
+  "payload_files_verified": 10,
+  "mode": "transport",
+  "max_events_per_input": 100,
+  "expected_inputs": 4,
+  "output": "/scratch2/vboch/data/response_bmnsim_20261201/transport_pilot_20261203",
+  "tests_passed": 14,
+  "additional_check": "Launcher selects paired bmnsim manifest and the new transport output in a local shell fixture.",
+  "status": "awaiting operator launch on NCX"
+}

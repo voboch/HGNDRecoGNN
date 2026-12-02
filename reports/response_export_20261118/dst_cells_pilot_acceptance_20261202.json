@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-02",
+  "state": "all_four_dst_exports_integrity_passed",
+  "directory": "/scratch2/vboch/data/response_bmnsim_20261201/dst_cells_pilot_v2_20261202",
+  "tables_sha_verified": 20,
+  "totals": {
+    "events": 400,
+    "tracks": 662925,
+    "points": 4683,
+    "hits": 2099,
+    "links": 17684
+  },
+  "links_by_type": {
+    "0": 9111,
+    "1": 4365,
+    "5": 2109,
+    "6": 2099
+  },
+  "exports": [
+    {
+      "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "export_integrity": "passed",
+      "manifest_sha256": "47e01a9d8ad111336a8998b87b9252d833a09d2ff5c9ea702a583c6661ac7ac5",
+      "events": 100,
+      "counts": {
+        "events": 100,
+        "tracks": 166247,
+        "points": 1351,
+        "hits": 642,
+        "links": 5474
+      },
+      "events_without_bound_hgnd": 0,
+      "event_clock_counts": {
+        "unavailable": 100
+      },
+      "non_surface_links_by_type": {
+        "0": 2840,
+        "1": 1350
+      },
+      "first_entry": "pending_production_check",
+      "prompt_timing": "pending_production_check",
+      "generator_independence": "pending_provenance_check",
+      "surface_audit": {
+        "all_links_by_type": {
+          "0": 2840,
+          "1": 1350,
+          "5": 642,
+          "6": 642
+        },
+        "hits_with_type5": 642,
+        "hits_with_type6": 642,
+        "hits_with_multiple_type6_rows": 0,
+        "type6_points_missing_from_type5_on_same_cell": 0,
+        "surface_points_by_arm_plane": {
+          "1/1": 75,
+          "1/2": 166,
+          "1/3": 93,
+          "1/4": 62,
+          "1/5": 147,
+          "1/6": 128,
+          "2/1": 96,
+          "2/2": 175,
+          "2/3": 54,
+          "2/4": 111,
+          "2/5": 122,
+          "2/6": 122
+        },
+        "hit_time_range_native": [
+          24.450643058594594,
+          99.78685995570052
+        ],
+        "cell_minus_linked_point_time_range_native": [
+          0.005468641615536285,
+          23.46864691424455
+        ],
+        "hit_arm_matches_linked_point_arm": 642,
+        "linked_point_has_earlier_same_track_same_arm_crossing": 0,
+        "recorded_cell_time_before_linked_point": 0,
+        "negative_recorded_time_differences": []
+      }
+    },
+    {
+      "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "export_integrity": "passed",
+      "manifest_sha256": "a84c6b7b7b48851396df1ac7be7b7280237108d7f72bedaacc019c4770f63a4f",
+      "events": 100,
+      "counts": {
+        "events": 100,
+        "tracks": 167401,
+        "points": 1159,
+        "hits": 559,
+        "links": 4521
+      },
+      "events_without_bound_hgnd": 0,
+      "event_clock_counts": {
+        "unavailable": 100
+      },
+      "non_surface_links_by_type": {
+        "0": 2299,
+        "1": 1099
+      },
+      "first_entry": "pending_production_check",
+      "prompt_timing": "pending_production_check",
+      "generator_independence": "pending_provenance_check",
+      "surface_audit": {
+        "all_links_by_type": {
+          "0": 2299,
+          "1": 1099,
+          "5": 564,
+          "6": 559
+        },
+        "hits_with_type5": 559,
+        "hits_with_type6": 559,
+        "hits_with_multiple_type6_rows": 0,
+        "type6_points_missing_from_type5_on_same_cell": 0,
+        "surface_points_by_arm_plane": {
+          "1/1": 47,
+          "1/2": 152,
+          "1/3": 80,
+          "1/4": 39,
+          "1/5": 140,
+          "1/6": 74,
+          "2/1": 65,
+          "2/2": 136,
+          "2/3": 62,
+          "2/4": 84,
+          "2/5": 152,
+          "2/6": 128
+        },
+        "hit_time_range_native": [
+          24.445098908992932,
+          99.68877396144747
+        ],
+        "cell_minus_linked_point_time_range_native": [
+          0.01456693463556391,
+          19.913740301735032
+        ],
+        "hit_arm_matches_linked_point_arm": 559,
+        "linked_point_has_earlier_same_track_same_arm_crossing": 0,
+        "recorded_cell_time_before_linked_point": 0,
+        "negative_recorded_time_differences": []
+      }
+    },
+    {
+      "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "export_integrity": "passed",
+      "manifest_sha256": "6fd0394dbf511c7883cd1c42088080497b2e3955b41b65b9f0bca70b751dd365",
+      "events": 100,
+      "counts": {
+        "events": 100,
+        "tracks": 163511,
+        "points": 1118,
+        "hits": 447,
+        "links": 3806
+      },
+      "events_without_bound_hgnd": 0,
+      "event_clock_counts": {
+        "unavailable": 100
+      },
+      "non_surface_links_by_type": {
+        "0": 1961,
+        "1": 946
+      },
+      "first_entry": "pending_production_check",
+      "prompt_timing": "pending_production_check",
+      "generator_independence": "pending_provenance_check",
+      "surface_audit": {
+        "all_links_by_type": {
+          "0": 1961,
+          "1": 946,
+          "5": 452,
+          "6": 447
+        },
+        "hits_with_type5": 447,
+        "hits_with_type6": 447,
+        "hits_with_multiple_type6_rows": 0,
+        "type6_points_missing_from_type5_on_same_cell": 0,
+        "surface_points_by_arm_plane": {
+          "1/1": 53,
+          "1/2": 153,
+          "1/3": 67,
+          "1/4": 53,
+          "1/5": 113,
+          "1/6": 120,
+          "2/1": 69,
+          "2/2": 148,
+          "2/3": 38,
+          "2/4": 63,
+          "2/5": 116,
+          "2/6": 125
+        },
+        "hit_time_range_native": [
+          24.454729092207916,
+          88.23834543960317
+        ],
+        "cell_minus_linked_point_time_range_native": [
+          0.011268763743387922,
+          22.8340701875072
+        ],
+        "hit_arm_matches_linked_point_arm": 447,
+        "linked_point_has_earlier_same_track_same_arm_crossing": 0,
+        "recorded_cell_time_before_linked_point": 0,
+        "negative_recorded_time_differences": []
+      }
+    },
+    {
+      "content": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "export_integrity": "passed",
+      "manifest_sha256": "b1a00140e94b28fbfff6e10c1e25e3963b2c2f092ec3e7c2b3201f256294b272",
+      "events": 100,
+      "counts": {
+        "events": 100,
+        "tracks": 165766,
+        "points": 1055,
+        "hits": 451,
+        "links": 3883
+      },
+      "events_without_bound_hgnd": 0,
+      "event_clock_counts": {
+        "unavailable": 100
+      },
+      "non_surface_links_by_type": {
+        "0": 2011,
+        "1": 970
+      },
+      "first_entry": "pending_production_check",
+      "prompt_timing": "pending_production_check",
+      "generator_independence": "pending_provenance_check",
+      "surface_audit": {
+        "all_links_by_type": {
+          "0": 2011,
+          "1": 970,
+          "5": 451,
+          "6": 451
+        },
+        "hits_with_type5": 451,
+        "hits_with_type6": 451,
+        "hits_with_multiple_type6_rows": 0,
+        "type6_points_missing_from_type5_on_same_cell": 0,
+        "surface_points_by_arm_plane": {
+          "1/1": 46,
+          "1/2": 129,
+          "1/3": 101,
+          "1/4": 33,
+          "1/5": 124,
+          "1/6": 93,
+          "2/1": 40,
+          "2/2": 119,
+          "2/3": 63,
+          "2/4": 110,
+          "2/5": 117,
+          "2/6": 80
+        },
+        "hit_time_range_native": [
+          24.445500793497768,
+          98.76125427007251
+        ],
+        "cell_minus_linked_point_time_range_native": [
+          -2.6832272024279327,
+          19.281523186633656
+        ],
+        "hit_arm_matches_linked_point_arm": 450,
+        "linked_point_has_earlier_same_track_same_arm_crossing": 0,
+        "recorded_cell_time_before_linked_point": 1,
+        "negative_recorded_time_differences": [
+          {
+            "row": 22,
+            "cell_instance": 9,
+            "track": 1069,
+            "arm": 2,
+            "hit_time": 29.094700196253708,
+            "linked_point": 7,
+            "linked_plane": 4,
+            "linked_time": 31.77792739868164,
+            "same_track_same_arm_points": [
+              {
+                "point": 7,
+                "plane": 4,
+                "time": 31.77792739868164
+              }
+            ],
+            "hit_arm": 1,
+            "track_pdg": 22,
+            "same_track_points_all_arms": [
+              {
+                "point": 6,
+                "arm": 1,
+                "plane": 3,
+                "time": 29.31498146057129
+              },
+              {
+                "point": 7,
+                "arm": 2,
+                "plane": 4,
+                "time": 31.77792739868164
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Decoded link indexes and track keys tested within DST. Timing differences use raw recorded clocks and do not determine prompt selection. First crossing, transport alignment and generator provenance are separate."
+}

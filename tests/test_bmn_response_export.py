@@ -119,7 +119,7 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal, sto
     track = SimpleNamespace(**{key: (lambda v=value: v) for key, value in getters.items()})
     point = SimpleNamespace(GetTrackID=lambda: 0, GetX=lambda: 0., GetY=lambda: 0.,
                             GetZ=lambda: 100., GetPx=lambda: 0., GetPy=lambda: 0.,
-                            GetPz=lambda: 1., GetTime=lambda: 5.)
+                            GetPz=lambda: 1., GetTime=lambda: 5., GetDirectionID=lambda: 2)
     tree = SimpleNamespace(
         GetListOfBranches=lambda: [], GetName=lambda: "cbmsim", GetEntries=lambda: 1,
         GetBranch=lambda name: name in {"MCEventHeader", "NdetEvent", "MCTrack", "NdetSurfacePoint"},
@@ -157,6 +157,10 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal, sto
     with gzip.open(destination / "events.csv.gz", "rt") as stream:
         row, = csv.DictReader(stream)
     assert row["EventTimeRaw"] == "0.0" and row["EventTime_ns"] == ""
+    with gzip.open(destination / "points.csv.gz", "rt") as stream:
+        crossing, = csv.DictReader(stream)
+    assert crossing["DirectionId"] == "2"
+    assert crossing["Inward"] == "-1"
 
     receipt = verify(destination)
     assert receipt["export_integrity"] == "passed"
