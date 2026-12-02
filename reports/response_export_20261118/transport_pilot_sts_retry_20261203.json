@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "attempt": {
+    "output": "/scratch2/vboch/data/response_bmnsim_20261201/transport_pilot_20261203",
+    "log_sha256": "55646a80b8dba89d75fef89b9167e9efacf81a8e7bb01818d25ae499faee2888",
+    "failed_inputs": 4,
+    "error": "Called CbmStsPoint::GetX(double z) with no argument",
+    "retained_partial_csvs": 20,
+    "complete_manifests": 0
+  },
+  "correction": {
+    "source_commit": "8a35175ddcbdac61254efa15bad596c4b1f3298a",
+    "source_header": "base/cbm/CbmStsPoint.h",
+    "position": "Use stored GetXIn/GetYIn/GetZIn where available and retain zero-argument getters for other point classes.",
+    "local_tests_passed": 15,
+    "pyroot_fixture": "Original C++ binding call raised TypeError. Stored entrance position was recovered with the corrected exporter."
+  },
+  "delivery": {
+    "directory": "/scratch2/vboch/HGND/response_export_transport_pilot_v2_20261203",
+    "checksum_manifest_sha256": "08b9783c24ac9fb658eac2aff733f32cec31defea9baa30a29a14b206c47512a",
+    "payload_files_verified": 10,
+    "output": "/scratch2/vboch/data/response_bmnsim_20261201/transport_pilot_v2_20261203",
+    "state": "awaiting operator launch"
+  }
+}

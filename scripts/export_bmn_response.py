@@ -212,16 +212,18 @@ def point_row(point, identity, collection, index, entrance):
         ("ELoss_GeV", ("GetEnergyLoss",)),
     ):
         row[field] = member(point, getters)
-    for field, getter in (
-        ("X_cm", "GetX"),
-        ("Y_cm", "GetY"),
-        ("Z_cm", "GetZ"),
-        ("Px_GeV", "GetPx"),
-        ("Py_GeV", "GetPy"),
-        ("Pz_GeV", "GetPz"),
-        ("Time_ns", "GetTime"),
+    # Tracking points such as CbmStsPoint hide GetX/GetY behind extrapolators.
+    # Use their stored entrance position so coordinates and momentum refer to the same point.
+    for field, getters in (
+        ("X_cm", ("GetXIn", "GetX")),
+        ("Y_cm", ("GetYIn", "GetY")),
+        ("Z_cm", ("GetZIn", "GetZ")),
+        ("Px_GeV", ("GetPx",)),
+        ("Py_GeV", ("GetPy",)),
+        ("Pz_GeV", ("GetPz",)),
+        ("Time_ns", ("GetTime",)),
     ):
-        row[field] = float(need(point, (getter,)))
+        row[field] = float(need(point, getters))
     # Normals are outward and must come from the actual production geometry.
     # All crossings are exported; unresolved surface roles remain explicit.
     normal = (
@@ -528,9 +530,10 @@ def export(args):
                     if family == "surface":
                         surfaces = points
                     for index in range(points.GetEntriesFast()):
-                        point = point_row(
-                            points.At(index), identity, family, index, entrance
-                        )
+                        try:
+                            point = point_row(points.At(index), identity, family, index, entrance)
+                        except (AttributeError, TypeError, ValueError) as exc:
+                            raise ValueError(f"{args.content}, Row={row_index}, {name}[{index}]: {exc}") from exc
                         point["collection"] = family + ":" + name
                         entrance_points += point["EntranceSurface"] == 1
                         inward_points += point["Inward"] == 1

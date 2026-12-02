@@ -65,6 +65,17 @@ def test_positive_and_inactive_cells():
     assert positive_cell(renamed, key, 19, 1)["DetectorId"] == 1
 
 
+def test_sts_point_keeps_stored_entrance_position():
+    point = SimpleNamespace(
+        GetTrackID=lambda: 4, GetX=lambda z: 90. + z, GetY=lambda z: 80. + z,
+        GetXIn=lambda: 1.25, GetYIn=lambda: -2.5, GetZIn=lambda: 9., GetZ=lambda: 99.,
+        GetPx=lambda: .1, GetPy=lambda: .2, GetPz=lambda: .3, GetTime=lambda: 5.,
+    )
+    row = exporter.point_row(point, {"content": "run", "Row": 3}, "tracking", 7, {})
+    assert tuple(row[name] for name in ("X_cm", "Y_cm", "Z_cm")) == (1.25, -2.5, 9.)
+    assert tuple(row[name] for name in ("Px_GeV", "Py_GeV", "Pz_GeV")) == (.1, .2, .3)
+
+
 @pytest.mark.parametrize(("loaded", "checksum"), [(True, 123), (False, 123), (True, 124)])
 def test_surface_point_requires_exact_loaded_dictionary(loaded, checksum):
     stored = SimpleNamespace(GetName=lambda: "BmnNdetSurfacePoint", GetClassVersion=lambda: 3,

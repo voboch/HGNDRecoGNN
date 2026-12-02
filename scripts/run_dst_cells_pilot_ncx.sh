@@ -19,7 +19,7 @@ case "${1:-dst}" in
     transport)
         manifest="$reports/input_bmnsim_pilot_ncx.json"
         branch_map="$reports/branch_map_transport_pilot_20261202.json"
-        output="$output_root/transport_pilot_20261203"
+        output="$output_root/transport_pilot_v2_20261203"
         ;;
     *)
         echo "Usage: $0 [dst|transport]" >&2
