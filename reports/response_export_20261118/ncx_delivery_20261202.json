@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "state": "delivered_and_verified",
+  "archive": "/scratch2/vboch/HGND/response_export_smash_pilot_20261201.tar.gz",
+  "directory": "/scratch2/vboch/HGND/response_export_smash_pilot_20261201",
+  "archive_sha256": "eb79277706f174205f7a5a19ddb1521e95bd30e06b8360d54802ab19d1ccde5c",
+  "checksum_manifest_sha256": "87a3a1bd22183f3b783ab30c8075bed02aa8951cc45faef335eae5f7678cdbbc",
+  "payload_files_verified_after_copy": 23,
+  "mounted_source": "boch@ncx104.jinr.ru:/scratch2/vboch/",
+  "bmnroot_config_present": true,
+  "expected_inspection": "/scratch2/vboch/data/response_bmnsim_20261201/inventory_four_dirs",
+  "inspection_available_at_delivery": false,
+  "production_conversion_launched_by_codex": false
+}
