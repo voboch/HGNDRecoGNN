@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-02",
+  "state": "all_four_schema_inspections_accepted",
+  "inventory_directory": "/scratch2/vboch/data/response_bmnsim_20261201/inventory_four_dirs",
+  "tool_identity": {
+    "source_sha256": "00e95b53922a9a0fa2eb238d3cdb4a242f5b192349f5d8a3cc068ffe8afca103",
+    "root_io_sha256": "66140463ea5de8ff596d773360ec31ce00934f5c2a779f24ad53ace453446eae"
+  },
+  "trees": 4,
+  "total_entries": 16445,
+  "files": [
+    {
+      "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "inventory_sha256": "026c70d35ae17c311e08d0a7376d80ff1db85954edd180abc9bb1467159f0bfc",
+      "events": 4007,
+      "root_version": "6.30/08",
+      "selected_collections": {
+        "surface": [
+          "NdetSurfacePoint"
+        ],
+        "tof400": [
+          "TOF400Point"
+        ],
+        "tof700": [
+          "TOF700Point"
+        ],
+        "tracking": [
+          "SiliconPoint",
+          "StsPoint"
+        ]
+      },
+      "mc_tracks_available": true,
+      "has_ndet_digit": true,
+      "has_ndet_point": true,
+      "has_ndet_event": false,
+      "has_ndet_cells": false,
+      "first_event_clock": {
+        "EventTimeRaw": 0.0,
+        "EventTimeUnit": "native",
+        "EventTimeSource": "MCEventHeader.GetT",
+        "EventTimeStatus": "unit_unverified",
+        "EventTime_ns": null
+      }
+    },
+    {
+      "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "inventory_sha256": "67fb72093b58d20fc0029ff098defc4df038d9ad04284cedfeb4f8e52f6be4c5",
+      "events": 4085,
+      "root_version": "6.30/08",
+      "selected_collections": {
+        "surface": [
+          "NdetSurfacePoint"
+        ],
+        "tof400": [
+          "TOF400Point"
+        ],
+        "tof700": [
+          "TOF700Point"
+        ],
+        "tracking": [
+          "SiliconPoint",
+          "StsPoint"
+        ]
+      },
+      "mc_tracks_available": true,
+      "has_ndet_digit": true,
+      "has_ndet_point": true,
+      "has_ndet_event": false,
+      "has_ndet_cells": false,
+      "first_event_clock": {
+        "EventTimeRaw": 0.0,
+        "EventTimeUnit": "native",
+        "EventTimeSource": "MCEventHeader.GetT",
+        "EventTimeStatus": "unit_unverified",
+        "EventTime_ns": null
+      }
+    },
+    {
+      "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "inventory_sha256": "e4d035552b3fb01bbb7aec21e873ffcbea445fe81b7023816fd48d4e4aa5bd49",
+      "events": 4162,
+      "root_version": "6.30/08",
+      "selected_collections": {
+        "surface": [
+          "NdetSurfacePoint"
+        ],
+        "tof400": [
+          "TOF400Point"
+        ],
+        "tof700": [
+          "TOF700Point"
+        ],
+        "tracking": [
+          "SiliconPoint",
+          "StsPoint"
+        ]
+      },
+      "mc_tracks_available": true,
+      "has_ndet_digit": true,
+      "has_ndet_point": true,
+      "has_ndet_event": false,
+      "has_ndet_cells": false,
+      "first_event_clock": {
+        "EventTimeRaw": 0.0,
+        "EventTimeUnit": "native",
+        "EventTimeSource": "MCEventHeader.GetT",
+        "EventTimeStatus": "unit_unverified",
+        "EventTime_ns": null
+      }
+    },
+    {
+      "content": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "inventory_sha256": "a86ade9a3a0a2871a6b59700a3f070d82a2213fc3aa429a077be04311469cfa5",
+      "events": 4191,
+      "root_version": "6.30/08",
+      "selected_collections": {
+        "surface": [
+          "NdetSurfacePoint"
+        ],
+        "tof400": [
+          "TOF400Point"
+        ],
+        "tof700": [
+          "TOF700Point"
+        ],
+        "tracking": [
+          "SiliconPoint",
+          "StsPoint"
+        ]
+      },
+      "mc_tracks_available": true,
+      "has_ndet_digit": true,
+      "has_ndet_point": true,
+      "has_ndet_event": false,
+      "has_ndet_cells": false,
+      "first_event_clock": {
+        "EventTimeRaw": 0.0,
+        "EventTimeUnit": "native",
+        "EventTimeSource": "MCEventHeader.GetT",
+        "EventTimeStatus": "unit_unverified",
+        "EventTime_ns": null
+      }
+    }
+  ],
+  "mounted_bmnroot_sources": {
+    "detectors/ndet/BmnNdetCell.h": "ce2ac21ed69642d05cddaeff19fb81704bd471a67472da23a5d409be7427629d",
+    "reconstruction/ndet/BmnNdetReconstructor.cxx": "92acee552a43f153f7618d6b00e84d24faedbf37f6023d23195c131f8c07ce2a"
+  },
+  "scope": "Branch inventory and first-entry dictionary binding. Per-event collection counts, reconstructed cells, physical time origin and generator overlap remain unverified.",
+  "response_status": "NdetDigit available. Locate matching DST or reconstruct the cells, then verify the source and index type of links under the producing BmnRoot version."
+}
