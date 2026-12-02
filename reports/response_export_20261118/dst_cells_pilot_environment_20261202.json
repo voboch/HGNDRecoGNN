@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "observed_failure": "ModuleNotFoundError: No module named 'ROOT'",
+  "reported_failed_inputs": 4,
+  "failed_before": "ROOT file opening and output creation",
+  "output_exists_after_failure": false,
+  "operator_environment_requirement": "Source /scratch2/vboch/env.sh before the BmnRoot build config.",
+  "mounted_env_link_target": "/cvmfs/nica.jinr.ru/centos7/bmn/env.sh",
+  "launcher": "/scratch2/vboch/HGND/response_export_dst_cells_pilot_20261202/scripts/run_dst_cells_pilot_ncx.sh",
+  "launcher_sha256": "2b6feab17e5a935f348387913b68a947334a549180f335d88512d37eeb1922ad",
+  "launcher_state": "delivered_and_verified",
+  "local_check": "Mock environment verifies source order, abort on import failure, and reuse of the checked Python for export.",
+  "ncx_retry": "awaiting_operator"
+}
