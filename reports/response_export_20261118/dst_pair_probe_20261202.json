@@ -1,0 +1,629 @@
+{
+  "state": "inspected",
+  "pairs_sha256": "95308e2c58653c8621c621abf98ce5a840f89c8d6eec7c20bf1c4ede5284b803",
+  "probe_sha256": "ec8d06923a227e5e6ba247669ac3f9ec5ac0247f5ab772c116445c2a46e4ea7a",
+  "bmnroot_config": "/scratch2/vboch/bmnroot/build/config.sh",
+  "scope": "Schema and sampled row comparison. Full event alignment and link semantics require separate verification.",
+  "pairs": [
+    {
+      "key": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "transport_size_bytes": 803140104,
+      "dst_size_bytes": 858671713,
+      "trees": {
+        "transport": "bmndata",
+        "dst": "bmndata"
+      },
+      "branches": {
+        "transport": {
+          "MCTrack": "TClonesArray",
+          "SiBTPoint": "TClonesArray",
+          "BdPoint": "TClonesArray",
+          "BdDigit": "TClonesArray",
+          "FDPoint": "TClonesArray",
+          "SiliconPoint": "TClonesArray",
+          "StsPoint": "TClonesArray",
+          "CSCPoint": "TClonesArray",
+          "TOF400Point": "TClonesArray",
+          "TOF700Point": "TClonesArray",
+          "ScWallPoint": "TClonesArray",
+          "ScWallDigit": "TClonesArray",
+          "HodoPoint": "TClonesArray",
+          "HodoDigit": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "NdetPoint": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "NdetDigit": "TClonesArray",
+          "FHCalPoint": "TClonesArray",
+          "FHCalDigit": "TClonesArray",
+          "SiProfPoint": "TClonesArray",
+          "VSPPoint": "TClonesArray",
+          "BmnVSPDigit": "TClonesArray",
+          "BmnVSPDigitMatch": "TClonesArray",
+          "BmnSiBTDigit": "TClonesArray",
+          "BmnSiBTDigitMatch": "TClonesArray",
+          "BmnSiProfDigit": "TClonesArray",
+          "BmnSiProfDigitMatch": "TClonesArray",
+          "BmnSiliconDigit": "TClonesArray",
+          "BmnSiliconDigitMatch": "TClonesArray",
+          "BmnGemStripDigit": "TClonesArray",
+          "BmnGemStripDigitMatch": "TClonesArray",
+          "BmnCSCDigit": "TClonesArray",
+          "BmnCSCDigitMatch": "TClonesArray",
+          "MCEventHeader.": "FairMCEventHeader"
+        },
+        "dst": {
+          "DstEventHeader.": "DstEventHeader",
+          "BmnTrigInfo.": "BmnTrigInfoDst",
+          "BmnVSPHit": "TClonesArray",
+          "BmnVSPUpperCluster": "TClonesArray",
+          "BmnVSPLowerCluster": "TClonesArray",
+          "BmnSiliconHit": "TClonesArray",
+          "BmnSiliconUpperCluster": "TClonesArray",
+          "BmnSiliconLowerCluster": "TClonesArray",
+          "BmnGemStripHit": "TClonesArray",
+          "BmnGemUpperCluster": "TClonesArray",
+          "BmnGemLowerCluster": "TClonesArray",
+          "BmnCSCHit": "TClonesArray",
+          "BmnCSCUpperCluster": "TClonesArray",
+          "BmnCSCLowerCluster": "TClonesArray",
+          "BmnTof400Hit": "TClonesArray",
+          "BmnTof700Hit": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "StsHit": "TClonesArray",
+          "StsVector": "TClonesArray",
+          "StsTrackMatch": "TClonesArray",
+          "PrimaryVertex.": "CbmVertex",
+          "MpdVertex.": "CbmVertex",
+          "BmnGlobalTrack": "TClonesArray",
+          "BmnGlobalTrackMatch": "TClonesArray",
+          "BmnMCInfo.": "BmnMCInfoDst",
+          "EventCentrality": "BmnEventCentrality",
+          "FHCalEvent": "BmnFHCalEvent",
+          "HodoEvent": "BmnHodoEvent",
+          "NdetEvent": "BmnNdetEvent",
+          "ScWallEvent": "BmnScWallEvent"
+        }
+      },
+      "entries": {
+        "transport": 4007,
+        "dst": 4007
+      },
+      "sampled_rows": [
+        0,
+        210,
+        421,
+        632,
+        843,
+        1054,
+        1265,
+        1475,
+        1686,
+        1897,
+        2108,
+        2319,
+        2530,
+        2740,
+        2951,
+        3162,
+        3373,
+        3584,
+        3795,
+        4006
+      ],
+      "primary_comparison": {
+        "exact_match": 20
+      },
+      "dst_cells": {
+        "events_with_bound_cells": 20,
+        "cells": 118,
+        "positive_cells": 118
+      },
+      "dst_link_type_counts": {
+        "0": 518,
+        "1": 271,
+        "5": 119,
+        "6": 118
+      },
+      "dst_link_index_ranges": {
+        "0": [
+          77,
+          2103
+        ],
+        "1": [
+          0,
+          63
+        ],
+        "5": [
+          0,
+          15
+        ],
+        "6": [
+          0,
+          15
+        ]
+      },
+      "runtime_cell_link_enum": {
+        "SurfaceMCTrack": 0,
+        "SurfaceMCTrackV2": 4,
+        "MCPoint": 1,
+        "MCTrack": 2,
+        "VacWallPoint": 3
+      },
+      "dst_cell_streamer_checksums": {
+        "5": 1909683200
+      },
+      "sampled_surface_points": {
+        "transport": 247,
+        "dst": 247
+      }
+    },
+    {
+      "key": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "transport_size_bytes": 822247305,
+      "dst_size_bytes": 876633633,
+      "trees": {
+        "transport": "bmndata",
+        "dst": "bmndata"
+      },
+      "branches": {
+        "transport": {
+          "MCTrack": "TClonesArray",
+          "SiBTPoint": "TClonesArray",
+          "BdPoint": "TClonesArray",
+          "BdDigit": "TClonesArray",
+          "FDPoint": "TClonesArray",
+          "SiliconPoint": "TClonesArray",
+          "StsPoint": "TClonesArray",
+          "CSCPoint": "TClonesArray",
+          "TOF400Point": "TClonesArray",
+          "TOF700Point": "TClonesArray",
+          "ScWallPoint": "TClonesArray",
+          "ScWallDigit": "TClonesArray",
+          "HodoPoint": "TClonesArray",
+          "HodoDigit": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "NdetPoint": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "NdetDigit": "TClonesArray",
+          "FHCalPoint": "TClonesArray",
+          "FHCalDigit": "TClonesArray",
+          "SiProfPoint": "TClonesArray",
+          "VSPPoint": "TClonesArray",
+          "BmnVSPDigit": "TClonesArray",
+          "BmnVSPDigitMatch": "TClonesArray",
+          "BmnSiBTDigit": "TClonesArray",
+          "BmnSiBTDigitMatch": "TClonesArray",
+          "BmnSiProfDigit": "TClonesArray",
+          "BmnSiProfDigitMatch": "TClonesArray",
+          "BmnSiliconDigit": "TClonesArray",
+          "BmnSiliconDigitMatch": "TClonesArray",
+          "BmnGemStripDigit": "TClonesArray",
+          "BmnGemStripDigitMatch": "TClonesArray",
+          "BmnCSCDigit": "TClonesArray",
+          "BmnCSCDigitMatch": "TClonesArray",
+          "MCEventHeader.": "FairMCEventHeader"
+        },
+        "dst": {
+          "DstEventHeader.": "DstEventHeader",
+          "BmnTrigInfo.": "BmnTrigInfoDst",
+          "BmnVSPHit": "TClonesArray",
+          "BmnVSPUpperCluster": "TClonesArray",
+          "BmnVSPLowerCluster": "TClonesArray",
+          "BmnSiliconHit": "TClonesArray",
+          "BmnSiliconUpperCluster": "TClonesArray",
+          "BmnSiliconLowerCluster": "TClonesArray",
+          "BmnGemStripHit": "TClonesArray",
+          "BmnGemUpperCluster": "TClonesArray",
+          "BmnGemLowerCluster": "TClonesArray",
+          "BmnCSCHit": "TClonesArray",
+          "BmnCSCUpperCluster": "TClonesArray",
+          "BmnCSCLowerCluster": "TClonesArray",
+          "BmnTof400Hit": "TClonesArray",
+          "BmnTof700Hit": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "StsHit": "TClonesArray",
+          "StsVector": "TClonesArray",
+          "StsTrackMatch": "TClonesArray",
+          "PrimaryVertex.": "CbmVertex",
+          "MpdVertex.": "CbmVertex",
+          "BmnGlobalTrack": "TClonesArray",
+          "BmnGlobalTrackMatch": "TClonesArray",
+          "BmnMCInfo.": "BmnMCInfoDst",
+          "EventCentrality": "BmnEventCentrality",
+          "FHCalEvent": "BmnFHCalEvent",
+          "HodoEvent": "BmnHodoEvent",
+          "NdetEvent": "BmnNdetEvent",
+          "ScWallEvent": "BmnScWallEvent"
+        }
+      },
+      "entries": {
+        "transport": 4085,
+        "dst": 4085
+      },
+      "sampled_rows": [
+        0,
+        214,
+        429,
+        644,
+        859,
+        1074,
+        1289,
+        1504,
+        1719,
+        1934,
+        2149,
+        2364,
+        2579,
+        2794,
+        3009,
+        3224,
+        3439,
+        3654,
+        3869,
+        4084
+      ],
+      "primary_comparison": {
+        "exact_match": 20
+      },
+      "dst_cells": {
+        "events_with_bound_cells": 20,
+        "cells": 126,
+        "positive_cells": 126
+      },
+      "dst_link_type_counts": {
+        "0": 527,
+        "1": 224,
+        "5": 126,
+        "6": 126
+      },
+      "dst_link_index_ranges": {
+        "0": [
+          21,
+          1735
+        ],
+        "1": [
+          0,
+          73
+        ],
+        "5": [
+          0,
+          12
+        ],
+        "6": [
+          0,
+          12
+        ]
+      },
+      "runtime_cell_link_enum": {
+        "SurfaceMCTrack": 0,
+        "SurfaceMCTrackV2": 4,
+        "MCPoint": 1,
+        "MCTrack": 2,
+        "VacWallPoint": 3
+      },
+      "dst_cell_streamer_checksums": {
+        "5": 1909683200
+      },
+      "sampled_surface_points": {
+        "transport": 256,
+        "dst": 256
+      }
+    },
+    {
+      "key": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "transport_size_bytes": 845584150,
+      "dst_size_bytes": 913537644,
+      "trees": {
+        "transport": "bmndata",
+        "dst": "bmndata"
+      },
+      "branches": {
+        "transport": {
+          "MCTrack": "TClonesArray",
+          "SiBTPoint": "TClonesArray",
+          "BdPoint": "TClonesArray",
+          "BdDigit": "TClonesArray",
+          "FDPoint": "TClonesArray",
+          "SiliconPoint": "TClonesArray",
+          "StsPoint": "TClonesArray",
+          "CSCPoint": "TClonesArray",
+          "TOF400Point": "TClonesArray",
+          "TOF700Point": "TClonesArray",
+          "ScWallPoint": "TClonesArray",
+          "ScWallDigit": "TClonesArray",
+          "HodoPoint": "TClonesArray",
+          "HodoDigit": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "NdetPoint": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "NdetDigit": "TClonesArray",
+          "FHCalPoint": "TClonesArray",
+          "FHCalDigit": "TClonesArray",
+          "SiProfPoint": "TClonesArray",
+          "VSPPoint": "TClonesArray",
+          "BmnVSPDigit": "TClonesArray",
+          "BmnVSPDigitMatch": "TClonesArray",
+          "BmnSiBTDigit": "TClonesArray",
+          "BmnSiBTDigitMatch": "TClonesArray",
+          "BmnSiProfDigit": "TClonesArray",
+          "BmnSiProfDigitMatch": "TClonesArray",
+          "BmnSiliconDigit": "TClonesArray",
+          "BmnSiliconDigitMatch": "TClonesArray",
+          "BmnGemStripDigit": "TClonesArray",
+          "BmnGemStripDigitMatch": "TClonesArray",
+          "BmnCSCDigit": "TClonesArray",
+          "BmnCSCDigitMatch": "TClonesArray",
+          "MCEventHeader.": "FairMCEventHeader"
+        },
+        "dst": {
+          "DstEventHeader.": "DstEventHeader",
+          "BmnTrigInfo.": "BmnTrigInfoDst",
+          "BmnVSPHit": "TClonesArray",
+          "BmnVSPUpperCluster": "TClonesArray",
+          "BmnVSPLowerCluster": "TClonesArray",
+          "BmnSiliconHit": "TClonesArray",
+          "BmnSiliconUpperCluster": "TClonesArray",
+          "BmnSiliconLowerCluster": "TClonesArray",
+          "BmnGemStripHit": "TClonesArray",
+          "BmnGemUpperCluster": "TClonesArray",
+          "BmnGemLowerCluster": "TClonesArray",
+          "BmnCSCHit": "TClonesArray",
+          "BmnCSCUpperCluster": "TClonesArray",
+          "BmnCSCLowerCluster": "TClonesArray",
+          "BmnTof400Hit": "TClonesArray",
+          "BmnTof700Hit": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "StsHit": "TClonesArray",
+          "StsVector": "TClonesArray",
+          "StsTrackMatch": "TClonesArray",
+          "PrimaryVertex.": "CbmVertex",
+          "MpdVertex.": "CbmVertex",
+          "BmnGlobalTrack": "TClonesArray",
+          "BmnGlobalTrackMatch": "TClonesArray",
+          "BmnMCInfo.": "BmnMCInfoDst",
+          "EventCentrality": "BmnEventCentrality",
+          "FHCalEvent": "BmnFHCalEvent",
+          "HodoEvent": "BmnHodoEvent",
+          "NdetEvent": "BmnNdetEvent",
+          "ScWallEvent": "BmnScWallEvent"
+        }
+      },
+      "entries": {
+        "transport": 4162,
+        "dst": 4162
+      },
+      "sampled_rows": [
+        0,
+        219,
+        438,
+        657,
+        876,
+        1095,
+        1314,
+        1533,
+        1752,
+        1971,
+        2190,
+        2409,
+        2628,
+        2847,
+        3066,
+        3285,
+        3504,
+        3723,
+        3942,
+        4161
+      ],
+      "primary_comparison": {
+        "exact_match": 20
+      },
+      "dst_cells": {
+        "events_with_bound_cells": 20,
+        "cells": 128,
+        "positive_cells": 128
+      },
+      "dst_link_type_counts": {
+        "0": 614,
+        "1": 296,
+        "5": 131,
+        "6": 128
+      },
+      "dst_link_index_ranges": {
+        "0": [
+          100,
+          2564
+        ],
+        "1": [
+          0,
+          75
+        ],
+        "5": [
+          0,
+          52
+        ],
+        "6": [
+          0,
+          52
+        ]
+      },
+      "runtime_cell_link_enum": {
+        "SurfaceMCTrack": 0,
+        "SurfaceMCTrackV2": 4,
+        "MCPoint": 1,
+        "MCTrack": 2,
+        "VacWallPoint": 3
+      },
+      "dst_cell_streamer_checksums": {
+        "5": 1909683200
+      },
+      "sampled_surface_points": {
+        "transport": 268,
+        "dst": 268
+      }
+    },
+    {
+      "key": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+      "transport_size_bytes": 855016239,
+      "dst_size_bytes": 923528185,
+      "trees": {
+        "transport": "bmndata",
+        "dst": "bmndata"
+      },
+      "branches": {
+        "transport": {
+          "MCTrack": "TClonesArray",
+          "SiBTPoint": "TClonesArray",
+          "BdPoint": "TClonesArray",
+          "BdDigit": "TClonesArray",
+          "FDPoint": "TClonesArray",
+          "SiliconPoint": "TClonesArray",
+          "StsPoint": "TClonesArray",
+          "CSCPoint": "TClonesArray",
+          "TOF400Point": "TClonesArray",
+          "TOF700Point": "TClonesArray",
+          "ScWallPoint": "TClonesArray",
+          "ScWallDigit": "TClonesArray",
+          "HodoPoint": "TClonesArray",
+          "HodoDigit": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "NdetPoint": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "NdetDigit": "TClonesArray",
+          "FHCalPoint": "TClonesArray",
+          "FHCalDigit": "TClonesArray",
+          "SiProfPoint": "TClonesArray",
+          "VSPPoint": "TClonesArray",
+          "BmnVSPDigit": "TClonesArray",
+          "BmnVSPDigitMatch": "TClonesArray",
+          "BmnSiBTDigit": "TClonesArray",
+          "BmnSiBTDigitMatch": "TClonesArray",
+          "BmnSiProfDigit": "TClonesArray",
+          "BmnSiProfDigitMatch": "TClonesArray",
+          "BmnSiliconDigit": "TClonesArray",
+          "BmnSiliconDigitMatch": "TClonesArray",
+          "BmnGemStripDigit": "TClonesArray",
+          "BmnGemStripDigitMatch": "TClonesArray",
+          "BmnCSCDigit": "TClonesArray",
+          "BmnCSCDigitMatch": "TClonesArray",
+          "MCEventHeader.": "FairMCEventHeader"
+        },
+        "dst": {
+          "DstEventHeader.": "DstEventHeader",
+          "BmnTrigInfo.": "BmnTrigInfoDst",
+          "BmnVSPHit": "TClonesArray",
+          "BmnVSPUpperCluster": "TClonesArray",
+          "BmnVSPLowerCluster": "TClonesArray",
+          "BmnSiliconHit": "TClonesArray",
+          "BmnSiliconUpperCluster": "TClonesArray",
+          "BmnSiliconLowerCluster": "TClonesArray",
+          "BmnGemStripHit": "TClonesArray",
+          "BmnGemUpperCluster": "TClonesArray",
+          "BmnGemLowerCluster": "TClonesArray",
+          "BmnCSCHit": "TClonesArray",
+          "BmnCSCUpperCluster": "TClonesArray",
+          "BmnCSCLowerCluster": "TClonesArray",
+          "BmnTof400Hit": "TClonesArray",
+          "BmnTof700Hit": "TClonesArray",
+          "NdetSurfacePoint": "TClonesArray",
+          "VacWallPoint": "TClonesArray",
+          "StsHit": "TClonesArray",
+          "StsVector": "TClonesArray",
+          "StsTrackMatch": "TClonesArray",
+          "PrimaryVertex.": "CbmVertex",
+          "MpdVertex.": "CbmVertex",
+          "BmnGlobalTrack": "TClonesArray",
+          "BmnGlobalTrackMatch": "TClonesArray",
+          "BmnMCInfo.": "BmnMCInfoDst",
+          "EventCentrality": "BmnEventCentrality",
+          "FHCalEvent": "BmnFHCalEvent",
+          "HodoEvent": "BmnHodoEvent",
+          "NdetEvent": "BmnNdetEvent",
+          "ScWallEvent": "BmnScWallEvent"
+        }
+      },
+      "entries": {
+        "transport": 4191,
+        "dst": 4191
+      },
+      "sampled_rows": [
+        0,
+        220,
+        441,
+        661,
+        882,
+        1102,
+        1323,
+        1543,
+        1764,
+        1984,
+        2205,
+        2425,
+        2646,
+        2866,
+        3087,
+        3307,
+        3528,
+        3748,
+        3969,
+        4190
+      ],
+      "primary_comparison": {
+        "exact_match": 20
+      },
+      "dst_cells": {
+        "events_with_bound_cells": 20,
+        "cells": 123,
+        "positive_cells": 123
+      },
+      "dst_link_type_counts": {
+        "0": 475,
+        "1": 199,
+        "5": 123,
+        "6": 123
+      },
+      "dst_link_index_ranges": {
+        "0": [
+          118,
+          1973
+        ],
+        "1": [
+          0,
+          75
+        ],
+        "5": [
+          0,
+          22
+        ],
+        "6": [
+          0,
+          22
+        ]
+      },
+      "runtime_cell_link_enum": {
+        "SurfaceMCTrack": 0,
+        "SurfaceMCTrackV2": 4,
+        "MCPoint": 1,
+        "MCTrack": 2,
+        "VacWallPoint": 3
+      },
+      "dst_cell_streamer_checksums": {
+        "5": 1909683200
+      },
+      "sampled_surface_points": {
+        "transport": 180,
+        "dst": 180
+      }
+    }
+  ]
+}

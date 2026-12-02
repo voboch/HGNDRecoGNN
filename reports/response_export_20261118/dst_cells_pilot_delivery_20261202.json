@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "state": "delivered_and_verified",
+  "directory": "/scratch2/vboch/HGND/response_export_dst_cells_pilot_20261202",
+  "files_sha256": {
+    "proton_pid/__init__.py": "d413ab0dc880be0a635aacec9fa3ba465b3e6719b50fba36c18f08fd796895c3",
+    "proton_pid/root_io.py": "66140463ea5de8ff596d773360ec31ce00934f5c2a779f24ad53ace453446eae",
+    "reports/response_export_20261118/branch_map_dst_pilot_20261202.json": "4111bfa1bfa6a172f4a4ca13f6a7c7efeaeff4c2c3c13b9b34c28bcb0a864be0",
+    "reports/response_export_20261118/input_bmndst_response_pilot_20261202.json": "8afb538e20423ca1b99b68608e7d0bae998fbeeb87660a93da1f2fdb99bdd179",
+    "scripts/export_bmn_response.py": "abad502077c8fcf67cb1096a4ca7266a3904afe9456dda573b598633b7c27897",
+    "scripts/run_bmn_response_export.py": "78f1d01ef812ad6c8e08225fab49dad1f3b491d01ba4650a0b67b7d4ff74feed",
+    "scripts/verify_bmn_response_export.py": "9f3c7aae59d86a6323798861c0e01baee960b88961f9c819154e66c17beb5154"
+  },
+  "probe_sha256": "99c56ca5abe95b92c87812115b219249eaa7660872e82d81e09aeb21fde3927f",
+  "max_events_per_input": 100,
+  "input_count": 4,
+  "tests_passed": 11,
+  "reserved_output": "/scratch2/vboch/data/response_bmnsim_20261201/dst_cells_pilot_20261202",
+  "scope": "DST cell and link export with guarded stored types. Full transport join, start time, front entry, and production extrapolation pending."
+}

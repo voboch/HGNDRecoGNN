@@ -275,6 +275,31 @@ def open_input(args):
     return ROOT, source, tree
 
 
+def surface_link_types(root, source, config):
+    schema = config.get("surface_link_schema")
+    if schema is None:
+        enum = getattr(getattr(root, "BmnNdetCell", None), "LinkType", None)
+        threshold = getattr(enum, "SurfaceMCPointCrossThr", None)
+        if threshold is None:
+            raise ValueError("SurfaceMCPointCrossThr unavailable in runtime dictionary; a verified stored link schema is required")
+        return {int(threshold): "SurfaceMCPointCrossThr"}
+
+    version = schema["cell_class_version"]
+    checksum = schema["cell_streamer_checksum"]
+    streamers = {(int(info.GetClassVersion()), int(info.GetCheckSum()))
+                 for info in source.GetStreamerInfoList() if info.GetName() == "BmnNdetCell"}
+    if streamers != {(version, checksum)}:
+        raise ValueError(f"DST BmnNdetCell streamer differs from the configured link schema: {sorted(streamers)}")
+    types = {int(code): name for code, name in schema["types"].items()}
+    if (len(types) != len(schema["types"]) or min(types, default=-1) < 0
+            or list(types.values()).count("SurfaceMCPointCrossThr") != 1
+            or set(types.values()) - {"SurfaceMCPoint", "SurfaceMCPointCrossThr"}
+            or len(types) != len(set(types.values()))
+            or not schema.get("source_commit")):
+        raise ValueError("Invalid stored surface link schema")
+    return types
+
+
 def schema_presence(tree, choices):
     candidates = dict(choices)
     candidates.update(
@@ -359,6 +384,11 @@ def export(args):
         return
     if args.output is None or not args.content:
         raise ValueError("Export requires --output and stable --content")
+    if any(tree.GetBranch(name) for name in ("NdetEvent", "NdetEvent.")):
+        surface_types = surface_link_types(root, source, config)
+        info["resolved_surface_link_types"] = surface_types
+    else:
+        surface_types = {}
     n_events = min(n_entries, args.max_events) if args.max_events > 0 else n_entries
     analysis_span = (
         args.processed_span if args.processed_span is not None else n_entries
@@ -490,7 +520,6 @@ def export(args):
             event = tree_object(tree, ("NdetEvent", "NdetEvent."))
             n_hits = 0 if event is not None else -1
             if event is not None:
-                surface_type = int(root.BmnNdetCell.LinkType.SurfaceMCPointCrossThr)
                 for index in range(event.GetTotalCells()):
                     cell = event.GetCells().At(index)
                     try:
@@ -510,12 +539,13 @@ def export(args):
                         kind = int(link.GetType())
                         target = int(link.GetIndex())
                         pid = -1
-                        if kind == surface_type:
+                        if kind in surface_types:
                             if (
                                 surfaces is None
                                 or not 0 <= target < surfaces.GetEntriesFast()
                             ):
-                                raise ValueError("HGND surface link is unresolved")
+                                raise ValueError(f"{args.content}, Row={row_index}, cell={index}: "
+                                                 f"unresolved HGND surface link type {kind}, index {target}")
                             pid = int(surfaces.At(target).GetTrackID())
                         writers["links"].writerow(
                             dict(
@@ -525,7 +555,7 @@ def export(args):
                                 Type=kind,
                                 Index=target,
                                 Weight=link.GetWeight(),
-                                SurfacePointId=target if kind == surface_type else -1,
+                                SurfacePointId=target if kind in surface_types else -1,
                                 Id=pid,
                             )
                         )

@@ -1,0 +1,12 @@
+{
+  "surface_link_schema": {
+    "cell_class_version": 5,
+    "cell_streamer_checksum": 1909683200,
+    "types": {
+      "5": "SurfaceMCPoint",
+      "6": "SurfaceMCPointCrossThr"
+    },
+    "source_commit": "52615613203c008a0d758f107ab2b0f62f3dbd4f"
+  },
+  "entrance_surfaces": []
+}

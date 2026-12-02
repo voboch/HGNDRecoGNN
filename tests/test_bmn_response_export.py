@@ -61,8 +61,10 @@ def test_positive_and_inactive_cells():
         LayerId=2, RowId=4, ColumnId=6, fTime=5., fELoss=0.2)
 
 
-@pytest.mark.parametrize("signal", [0.2, float("nan")], ids=["valid", "nonfinite"])
-def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal):
+@pytest.mark.parametrize(("signal", "stored_checksum"),
+                         [(0.2, None), (float("nan"), None), (0.2, 1909683200), (0.2, 2)],
+                         ids=["valid", "nonfinite", "stored-schema", "invalid-streamer"])
+def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal, stored_checksum):
     source = tmp_path / "input.root"
     source.write_bytes(b"fixture")
     destination = tmp_path / "converted"
@@ -73,6 +75,19 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal):
     sample.GetNLinks = lambda: 1
     sample.GetLink = lambda _: SimpleNamespace(GetType=lambda: 1, GetIndex=lambda: 0,
                                                 GetWeight=lambda: 1.)
+    streamers = []
+    if stored_checksum is not None:
+        args.config = tmp_path / "branch_map.json"
+        args.config.write_text(json.dumps({"surface_link_schema": {
+            "cell_class_version": 5, "cell_streamer_checksum": 1909683200,
+            "types": {"5": "SurfaceMCPoint", "6": "SurfaceMCPointCrossThr"},
+            "source_commit": "fixture",
+        }}))
+        streamers = [SimpleNamespace(GetName=lambda: "BmnNdetCell", GetClassVersion=lambda: 5,
+                                     GetCheckSum=lambda: stored_checksum)]
+        sample.GetNLinks = lambda: 2
+        sample.GetLink = lambda ordinal: SimpleNamespace(GetType=lambda: 5 + ordinal, GetIndex=lambda: 0,
+                                                        GetWeight=lambda: 1.)
     getters = {"GetMotherId": -1, "GetPdgCode": 2112, "GetEnergy": 1.5, "GetMass": .939,
                "GetPx": 0., "GetPy": 0., "GetPz": 1., "GetStartX": 0., "GetStartY": 0., "GetStartZ": 0.}
     track = SimpleNamespace(**{key: (lambda v=value: v) for key, value in getters.items()})
@@ -89,7 +104,13 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal):
                                   GetCells=lambda: SimpleNamespace(At=lambda idx: sample)))
     root = SimpleNamespace(gROOT=SimpleNamespace(GetVersion=lambda: "fixture"),
                            BmnNdetCell=SimpleNamespace(LinkType=SimpleNamespace(SurfaceMCPointCrossThr=1)))
-    monkeypatch.setattr(exporter, "open_input", lambda _: (root, SimpleNamespace(Close=lambda: None), tree))
+    file = SimpleNamespace(Close=lambda: None, GetStreamerInfoList=lambda: streamers)
+    monkeypatch.setattr(exporter, "open_input", lambda _: (root, file, tree))
+    if stored_checksum == 2:
+        with pytest.raises(ValueError, match="streamer differs"):
+            exporter.export(args)
+        assert not destination.exists()
+        return
     if signal != signal:
         with pytest.raises(ValueError, match="run, Row=0, cell=0: Nonfinite GetSignal"):
             exporter.export(args)
@@ -113,6 +134,13 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal):
     assert receipt["first_entry"] == "pending_production_check"
     assert receipt["prompt_timing"] == "pending_production_check"
     assert receipt["generator_independence"] == "pending_provenance_check"
+    if stored_checksum is not None:
+        assert manifest["resolved_surface_link_types"] == {"5": "SurfaceMCPoint", "6": "SurfaceMCPointCrossThr"}
+        with gzip.open(destination / "links.csv.gz", "rt") as stream:
+            assert [(r["Type"], r["SurfacePointId"], r["Id"]) for r in csv.DictReader(stream)] == [
+                ("5", "0", "0"), ("6", "0", "0"),
+            ]
+        return
 
     link_path = destination / "links.csv.gz"
     original = link_path.read_bytes()
