@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "attempt": {
+    "output": "/scratch2/vboch/data/response_bmnsim_20261201/dst_cells_pilot_20261202",
+    "root_version": "6.30/08",
+    "python_version_from_cvmfs_path": "3.9.12",
+    "failed_inputs": 4,
+    "failure": "BmnNdetCell missing GetArmId",
+    "additional_warning": "BmnNdetSurfacePoint dictionary unavailable",
+    "retained_partial_csvs": 20,
+    "complete_manifests": 0
+  },
+  "correction": {
+    "cell_address": "GetArmId or GetDetectorId; bits 5–6 match in checked BmnRoot refs 8a35175 and cb63d3bc.",
+    "library": "/scratch2/vboch/HGND/build_copy/lib/libNdet.so",
+    "evidence": "The copied build rootmap registers BmnNdetSurfacePoint. Export requires the loaded class version and checksum to match the DST streamer before publishing any CSV.",
+    "tests_passed": 14
+  },
+  "delivery": {
+    "directory": "/scratch2/vboch/HGND/response_export_dst_cells_pilot_v2_20261202",
+    "payload_files_verified": 8,
+    "checksum_manifest_sha256": "ebfdc48bd8345592839e3551a63c3c1cda6fb6bb6faedd143925ae3808ce25c9",
+    "output": "/scratch2/vboch/data/response_bmnsim_20261201/dst_cells_pilot_v2_20261202",
+    "validation_state": "local tests passed; runtime DST check awaits NCX launch"
+  }
+}

@@ -187,7 +187,7 @@ def positive_cell(cell, identity, index, instance):
             return None
         return dict(identity, Instance=instance, fX=need(cell, ("GetX",)),
                     fY=need(cell, ("GetY",)), fZ=need(cell, ("GetZ",)),
-                    DetectorId=cell.GetArmId(), LayerId=cell.GetLayerId(),
+                    DetectorId=need(cell, ("GetArmId", "GetDetectorId")), LayerId=cell.GetLayerId(),
                     RowId=cell.GetRowId(), ColumnId=cell.GetColumnId(),
                     fTime=need(cell, ("GetTime",)), fELoss=signal)
     except ValueError as exc:
@@ -300,6 +300,19 @@ def surface_link_types(root, source, config):
     return types
 
 
+def checked_surface_dictionary(root, source):
+    name = "BmnNdetSurfacePoint"
+    dictionary = root.TClass.GetClass(name)
+    if not dictionary or not dictionary.IsLoaded():
+        raise ValueError(f"{name} dictionary is unavailable; load the HGND build that contains it")
+    stored = {(int(info.GetClassVersion()), int(info.GetCheckSum()))
+              for info in source.GetStreamerInfoList() if info.GetName() == name}
+    loaded = (int(dictionary.GetClassVersion()), int(dictionary.GetCheckSum()))
+    if stored != {loaded}:
+        raise ValueError(f"{name} streamer mismatch: stored {sorted(stored)}, loaded {loaded}")
+    return {"class": name, "version": loaded[0], "checksum": loaded[1]}
+
+
 def schema_presence(tree, choices):
     candidates = dict(choices)
     candidates.update(
@@ -389,6 +402,10 @@ def export(args):
         info["resolved_surface_link_types"] = surface_types
     else:
         surface_types = {}
+    if config.get("surface_link_schema") is not None:
+        if not available["surface"] or not surface_types:
+            raise ValueError("A DST surface link schema requires NdetEvent and its surface-point collection")
+        info["surface_point_dictionary"] = checked_surface_dictionary(root, source)
     n_events = min(n_entries, args.max_events) if args.max_events > 0 else n_entries
     analysis_span = (
         args.processed_span if args.processed_span is not None else n_entries

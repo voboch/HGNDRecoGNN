@@ -59,6 +59,30 @@ def test_positive_and_inactive_cells():
     assert positive_cell(cell(0.2), key, 19, 1) == dict(
         key, Instance=1, fX=1., fY=2., fZ=3., DetectorId=0,
         LayerId=2, RowId=4, ColumnId=6, fTime=5., fELoss=0.2)
+    renamed = cell(0.2)
+    del renamed.GetArmId
+    renamed.GetDetectorId = lambda: 1
+    assert positive_cell(renamed, key, 19, 1)["DetectorId"] == 1
+
+
+@pytest.mark.parametrize(("loaded", "checksum"), [(True, 123), (False, 123), (True, 124)])
+def test_surface_point_requires_exact_loaded_dictionary(loaded, checksum):
+    stored = SimpleNamespace(GetName=lambda: "BmnNdetSurfacePoint", GetClassVersion=lambda: 3,
+                             GetCheckSum=lambda: 123)
+    source = SimpleNamespace(GetStreamerInfoList=lambda: [stored])
+    dictionary = SimpleNamespace(IsLoaded=lambda: loaded, GetClassVersion=lambda: 3,
+                                 GetCheckSum=lambda: checksum)
+    root = SimpleNamespace(TClass=SimpleNamespace(GetClass=lambda _: dictionary))
+    if not loaded:
+        with pytest.raises(ValueError, match="dictionary is unavailable"):
+            exporter.checked_surface_dictionary(root, source)
+    elif checksum != 123:
+        with pytest.raises(ValueError, match="streamer mismatch"):
+            exporter.checked_surface_dictionary(root, source)
+    else:
+        assert exporter.checked_surface_dictionary(root, source) == {
+            "class": "BmnNdetSurfacePoint", "version": 3, "checksum": 123,
+        }
 
 
 @pytest.mark.parametrize(("signal", "stored_checksum"),
@@ -85,6 +109,8 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal, sto
         }}))
         streamers = [SimpleNamespace(GetName=lambda: "BmnNdetCell", GetClassVersion=lambda: 5,
                                      GetCheckSum=lambda: stored_checksum)]
+        streamers.append(SimpleNamespace(GetName=lambda: "BmnNdetSurfacePoint", GetClassVersion=lambda: 3,
+                                         GetCheckSum=lambda: 123))
         sample.GetNLinks = lambda: 2
         sample.GetLink = lambda ordinal: SimpleNamespace(GetType=lambda: 5 + ordinal, GetIndex=lambda: 0,
                                                         GetWeight=lambda: 1.)
@@ -104,6 +130,9 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal, sto
                                   GetCells=lambda: SimpleNamespace(At=lambda idx: sample)))
     root = SimpleNamespace(gROOT=SimpleNamespace(GetVersion=lambda: "fixture"),
                            BmnNdetCell=SimpleNamespace(LinkType=SimpleNamespace(SurfaceMCPointCrossThr=1)))
+    root.TClass = SimpleNamespace(GetClass=lambda _: SimpleNamespace(IsLoaded=lambda: True,
+                                                                     GetClassVersion=lambda: 3,
+                                                                     GetCheckSum=lambda: 123))
     file = SimpleNamespace(Close=lambda: None, GetStreamerInfoList=lambda: streamers)
     monkeypatch.setattr(exporter, "open_input", lambda _: (root, file, tree))
     if stored_checksum == 2:
@@ -136,6 +165,7 @@ def test_complete_export_requires_valid_cells(monkeypatch, tmp_path, signal, sto
     assert receipt["generator_independence"] == "pending_provenance_check"
     if stored_checksum is not None:
         assert manifest["resolved_surface_link_types"] == {"5": "SurfaceMCPoint", "6": "SurfaceMCPointCrossThr"}
+        assert manifest["surface_point_dictionary"]["checksum"] == 123
         with gzip.open(destination / "links.csv.gz", "rt") as stream:
             assert [(r["Type"], r["SurfacePointId"], r["Id"]) for r in csv.DictReader(stream)] == [
                 ("5", "0", "0"), ("6", "0", "0"),
