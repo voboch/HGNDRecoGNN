@@ -1,0 +1,30 @@
+[
+  {
+    "key": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+    "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+    "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+    "transport_size_bytes": 803140104,
+    "dst_size_bytes": 858671713
+  },
+  {
+    "key": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+    "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+    "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+    "transport_size_bytes": 822247305,
+    "dst_size_bytes": 876633633
+  },
+  {
+    "key": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+    "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+    "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+    "transport_size_bytes": 845584150,
+    "dst_size_bytes": 913537644
+  },
+  {
+    "key": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "transport": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "dst": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "transport_size_bytes": 855016239,
+    "dst_size_bytes": 923528185
+  }
+]

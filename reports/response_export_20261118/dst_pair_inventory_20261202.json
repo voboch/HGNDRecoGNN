@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "state": "filename_pairs_verified",
+  "source_inventory": "/scratch2/vboch/data/response_bmnsim_20261201/dst_inventory_20261202.json",
+  "inventory_sha256": "b38849da755370c0978b928b63e7856122b9c952882c4dea368ec9f61effc94e",
+  "by_directory": [
+    {
+      "setting": "Spot0MeV",
+      "directory": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000",
+      "filename_pairs": 496,
+      "unpaired": 0
+    },
+    {
+      "setting": "Spot18MeV",
+      "directory": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000",
+      "filename_pairs": 993,
+      "unpaired": 0
+    },
+    {
+      "setting": "Spot90MeV",
+      "directory": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000",
+      "filename_pairs": 387,
+      "unpaired": 0
+    },
+    {
+      "setting": "Spot90MeV",
+      "directory": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000",
+      "filename_pairs": 497,
+      "unpaired": 0
+    }
+  ],
+  "total_filename_pairs": 2373,
+  "spot90_same_basenames_across_directories": 0,
+  "pilot_manifest": "input_dst_pairs_ncx_20261202.json",
+  "pilot_manifest_sha256": "95308e2c58653c8621c621abf98ce5a840f89c8d6eec7c20bf1c4ede5284b803",
+  "scope": "Readable nonempty paired paths within each directory. Full event alignment and generator independence remain unverified.",
+  "probe": {
+    "directory": "/scratch2/vboch/HGND/response_export_dst_probe_20261202",
+    "source_sha256": "ec8d06923a227e5e6ba247669ac3f9ec5ac0247f5ab772c116445c2a46e4ea7a",
+    "output": "/scratch2/vboch/data/response_bmnsim_20261201/dst_pair_probe_20261202.json",
+    "local_verification": [
+      "PyROOT CLI with unequal entry counts and empty MC arrays",
+      "existing output preserved",
+      "sample exact and changed primaries",
+      "collect cell link kinds and index ranges"
+    ],
+    "state": "delivered_and_verified"
+  }
+}
