@@ -1,0 +1,133 @@
+{
+  "state": "verified_three_available_pairs",
+  "checked_on": "2026-12-03",
+  "scope": "Primary MC protons in the shared rapidity range with at least one reconstructed hit whose stored reference identifies the proton transport point. Join by production content, row, wall and MC point index. Count each proton once across walls.",
+  "root_on_ncx": "6.30/08",
+  "dataset_ncx": "/scratch2/vboch/data/response_bmnsim_20261201",
+  "v3_kit_manifest_sha256": "eb75e63fd06e8d977c5442f7064a629de2ef5ce8bf243bfc83472f7089f96778",
+  "dst_export_root": "dst_cells_pilot_v2_20261202",
+  "transport_export_root": "transport_pilot_available_20261203",
+  "pilot_scripts_revision": "3a35a6a",
+  "validation_scripts": [
+    "scripts/compare_bmn_pilot_pairs.py",
+    "scripts/select_bmn_proton_reach.py"
+  ],
+  "rapidity_grid_sha256": "d040a67239f39b8035d463a9408e1a91b0c21431ab72d55760e1fed5cc8d4e98",
+  "beam_kinetic_GeV_per_nucleon": 2.87,
+  "rapidity_convention": "Shared signed rapidity bins shifted by the fixed-target NN center-of-mass rapidity. Acceptance count uses the full shared interval [-1.1, 1.4) in those coordinates.",
+  "reference_evidence": {
+    "bmnroot_source_checked": "cb63d3bc2080aad7c89e915fb2a7644a98109d09",
+    "file": "detectors/tof1/BmnTof1HitProducer.cxx",
+    "crosscheck": "Both walls map reconstructed hits to their respective MC point arrays. Time offsets support the reference join and do not enter the selection."
+  },
+  "merged_contributions": null,
+  "tracking_matching_pid_applied": false,
+  "limits": [
+    "The surviving point reference does not identify additional contributors to a merged hit.",
+    "Pilot MC truth association does not measure experimental proton identification or n/p closure."
+  ],
+  "totals": {
+    "events": 300,
+    "primary_protons_in_shared_y": 21059,
+    "primary_protons_with_transport_point": 9554,
+    "primary_protons_with_stored_hit_reference": 9063,
+    "primary_protons_with_stored_hit_reference_in_both_walls": 1702,
+    "hit_rows": 26652,
+    "unresolved_hit_rows": 0
+  },
+  "pairs": [
+    {
+      "spot_mev": 0,
+      "events": 100,
+      "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "tof_part": "dst_tof_hits_pilot_v3_20261203.parts/01.json",
+      "tof_part_sha256": "dafec9ab69f25f49d564e7393ebbd1c7c45696ea850f54e3c4cfe2dfd823e26e",
+      "dst_manifest_sha256": "47e01a9d8ad111336a8998b87b9252d833a09d2ff5c9ea702a583c6661ac7ac5",
+      "transport_manifest_sha256": "3d243c99312f2ef41b045936f97713982421a541fed48e21704177ed583cac96",
+      "primary_protons_in_shared_y": 6933,
+      "primary_protons_with_transport_point": 3273,
+      "primary_protons_with_stored_hit_reference": 3098,
+      "primary_protons_with_stored_hit_reference_in_both_walls": 567,
+      "by_wall": {
+        "tof400": {
+          "hit_rows": 2791,
+          "unresolved": 0,
+          "primary_protons_in_shared_y_with_stored_hit_reference": 899,
+          "median_abs_hit_timestamp_minus_point_time_ns": 0.0712340252420347,
+          "max_abs_hit_timestamp_minus_point_time_ns": 0.44519167244579805
+        },
+        "tof700": {
+          "hit_rows": 6262,
+          "unresolved": 0,
+          "primary_protons_in_shared_y_with_stored_hit_reference": 2766,
+          "median_abs_hit_timestamp_minus_point_time_ns": 0.06738752713113882,
+          "max_abs_hit_timestamp_minus_point_time_ns": 0.4874618087916609
+        }
+      }
+    },
+    {
+      "spot_mev": 18,
+      "events": 100,
+      "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "tof_part": "dst_tof_hits_pilot_v3_20261203.parts/02.json",
+      "tof_part_sha256": "e878453c84b69d5907c4e1517b0e1710c670ddcebb7c449c829b7ee3a2b62706",
+      "dst_manifest_sha256": "a84c6b7b7b48851396df1ac7be7b7280237108d7f72bedaacc019c4770f63a4f",
+      "transport_manifest_sha256": "6b9441fe0cefae49eb17df03283cc38d48ad7990067f22b295d0969afce6641e",
+      "primary_protons_in_shared_y": 7206,
+      "primary_protons_with_transport_point": 3045,
+      "primary_protons_with_stored_hit_reference": 2880,
+      "primary_protons_with_stored_hit_reference_in_both_walls": 572,
+      "by_wall": {
+        "tof400": {
+          "hit_rows": 2958,
+          "unresolved": 0,
+          "primary_protons_in_shared_y_with_stored_hit_reference": 952,
+          "median_abs_hit_timestamp_minus_point_time_ns": 0.06755708604144495,
+          "max_abs_hit_timestamp_minus_point_time_ns": 0.37137319279141323
+        },
+        "tof700": {
+          "hit_rows": 5619,
+          "unresolved": 0,
+          "primary_protons_in_shared_y_with_stored_hit_reference": 2500,
+          "median_abs_hit_timestamp_minus_point_time_ns": 0.06861075676922113,
+          "max_abs_hit_timestamp_minus_point_time_ns": 0.4007513485802363
+        }
+      }
+    },
+    {
+      "spot_mev": 90,
+      "events": 100,
+      "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "tof_part": "dst_tof_hits_pilot_v3_20261203.parts/03.json",
+      "tof_part_sha256": "8bbaf1779bf3dbbe86dce9cf7141f183c8bf818d55bf29a4278d7feea95a2435",
+      "dst_manifest_sha256": "6fd0394dbf511c7883cd1c42088080497b2e3955b41b65b9f0bca70b751dd365",
+      "transport_manifest_sha256": "5b25fedb5b2345221e9b5355eaf15ce0af85483076d093513751aa79fae11a77",
+      "primary_protons_in_shared_y": 6920,
+      "primary_protons_with_transport_point": 3236,
+      "primary_protons_with_stored_hit_reference": 3085,
+      "primary_protons_with_stored_hit_reference_in_both_walls": 563,
+      "by_wall": {
+        "tof400": {
+          "hit_rows": 2879,
+          "unresolved": 0,
+          "primary_protons_in_shared_y_with_stored_hit_reference": 923,
+          "median_abs_hit_timestamp_minus_point_time_ns": 0.0675531645903007,
+          "max_abs_hit_timestamp_minus_point_time_ns": 0.515650558237148
+        },
+        "tof700": {
+          "hit_rows": 6143,
+          "unresolved": 0,
+          "primary_protons_in_shared_y_with_stored_hit_reference": 2725,
+          "median_abs_hit_timestamp_minus_point_time_ns": 0.07174102323804021,
+          "max_abs_hit_timestamp_minus_point_time_ns": 0.37605842915169774
+        }
+      }
+    }
+  ],
+  "unresolved_fourth_pair": {
+    "expected_content": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "dst_path": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmndst_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "transport_path": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "status": "NCX operator reported FileNotFoundError for the DST during pre-open stat. Its exact paired transport path already failed input discovery. Complete four-pair TOF output and the cross-arm transport check are pending."
+  }
+}
