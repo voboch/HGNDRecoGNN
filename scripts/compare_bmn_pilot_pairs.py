@@ -37,8 +37,8 @@ def wall_protons(points, hits, proton_ids):
     unresolved = 0
     for hit in hits:
         owner = points.get(hit["point"])
-        refs = set(hit["linked_points"])
-        linked = set(hit["linked_tracks"])
+        refs = set(hit["linked_points"] or ())
+        linked = set(hit["linked_tracks"] or ())
         if (owner is None or hit["time"] is None or (refs and hit["point"] not in refs)
                 or (linked and owner not in linked)):
             unresolved += 1
@@ -145,6 +145,10 @@ def compare_pair(dst, transport, tof):
                       "primary_protons_with_any_verified_tof_hit": len(selected),
                       "selected_row_track_keys": selected,
                       "unresolved_hits_remain_unknown": True}
+        if not tof.get("merged_contributions_inspected", True):
+            acceptance["merged_contributions"] = None
+            for counts in totals.values():
+                counts.pop("additional_merged_primary_protons", None)
 
     events = load_rows(transport, "events")
     clocks = Counter((r["EventTimeStatus"], r["EventTimeRaw"], r["EventTimeUnit"]) for r in events)

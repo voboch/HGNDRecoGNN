@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 import math
 from pathlib import Path
+import sys
 from types import SimpleNamespace
 
 from export_bmn_response import open_input, tree_object
@@ -15,17 +16,13 @@ WALLS = {"tof400": "BmnTof400Hit", "tof700": "BmnTof700Hit"}
 
 
 def hit_reference(hit):
-    refs = {1: set(), 2: set()}
-    for ordinal in range(hit.GetNLinks()):
-        link = hit.GetLink(ordinal)
-        kind = int(link.GetType())
-        if kind in refs:
-            refs[kind].add(int(link.GetIndex()))
+    if not hit:
+        return {"point": -1, "linked_points": None, "linked_tracks": None, "time": None}
     time = float(hit.GetTimeStamp())
     return {
         "point": int(hit.GetRefIndex()),
-        "linked_points": sorted(refs[1]),
-        "linked_tracks": sorted(refs[2]),
+        "linked_points": None,
+        "linked_tracks": None,
         "time": time if math.isfinite(time) else None,
     }
 
@@ -39,19 +36,31 @@ def export_hits(manifest_path, library):
     info = path.stat()
     if (info.st_size, info.st_mtime_ns) != (manifest["input_bytes"], manifest["input_mtime_ns"]):
         raise ValueError(f"{path}: input differs from the accepted DST")
-    _, source, tree = open_input(SimpleNamespace(
-        input=path, tree=manifest["tree"], load_lib=[library], root_init=None,
+    print(f"Opening accepted DST: {path.name}", file=sys.stderr, flush=True)
+    tof_library = str(Path(library).with_name("libTOF1.so"))
+    root, source, tree = open_input(SimpleNamespace(
+        input=path, tree=manifest["tree"], load_lib=[library, tof_library], root_init=None,
     ))
     try:
         if tree.GetEntries() != manifest["entries_in_file"]:
             raise ValueError(f"{path}: original tree count differs")
+        hit_class = root.TClass.GetClass("BmnTofHit")
+        if not hit_class or not hit_class.IsLoaded():
+            raise ValueError(f"{tof_library} did not provide the BmnTofHit dictionary")
+        active = {wall: branch for wall, branch in WALLS.items() if tree.GetBranch(branch)}
+        if not active:
+            raise ValueError(f"{path}: no reconstructed TOF hit branches")
+        tree.SetBranchStatus("*", 0)
+        for branch in active.values():
+            tree.SetBranchStatus(f"{branch}*", 1)
+        print(f"Reading only these TOF branches: {list(active.values())}", file=sys.stderr, flush=True)
         rows = []
         for row in range(manifest["entries_processed"]):
             if tree.GetEntry(row) <= 0:
                 raise ValueError(f"{path}: could not read row {row}")
             entry = {"Row": row}
             for wall, branch in WALLS.items():
-                hits = tree_object(tree, (branch,))
+                hits = tree_object(tree, (branch,)) if wall in active else None
                 if hits is None:
                     entry[wall] = None
                 else:
@@ -65,6 +74,7 @@ def export_hits(manifest_path, library):
     return {
         "content": manifest["content"],
         "dst_manifest_sha256": sha256(raw).hexdigest(),
+        "merged_contributions_inspected": False,
         "rows": rows,
     }
 
@@ -81,7 +91,7 @@ def main():
     inputs = json.loads(args.inputs.read_bytes())
     result = {
         "state": "complete",
-        "scope": "Stored DST hits only. Point and track references require validation against paired transport.",
+        "scope": "The stored TOF hit reference identifies its primary MC point after joining to paired transport. FairLink contributors of merged hits were not read.",
         "exports": [export_hits(args.dst_export_root / item["content"] / "manifest.json", args.load_lib)
                     for item in inputs],
     }

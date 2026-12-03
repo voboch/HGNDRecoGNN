@@ -1,0 +1,277 @@
+{
+  "state": "verified_three_available_pairs",
+  "pairs": [
+    {
+      "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "events_with_exact_exported_tracks": 100,
+      "tracks": 166247,
+      "matched_surface_points": 1351,
+      "direction_counts": {
+        "2": 504,
+        "1": 847
+      },
+      "type6_direction_counts": {
+        "2": 642
+      },
+      "type6_crossing_order": {
+        "first_recorded_outside_to_inside": 642
+      },
+      "exceptional_type6_links": [],
+      "event_clock_counts": [
+        {
+          "status": "unit_unverified",
+          "raw": "0.0",
+          "unit": "native",
+          "count": 100
+        }
+      ],
+      "dst": {
+        "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+        "export_integrity": "passed",
+        "manifest_sha256": "47e01a9d8ad111336a8998b87b9252d833a09d2ff5c9ea702a583c6661ac7ac5",
+        "events": 100,
+        "counts": {
+          "events": 100,
+          "tracks": 166247,
+          "points": 1351,
+          "hits": 642,
+          "links": 5474
+        },
+        "events_without_bound_hgnd": 0,
+        "event_clock_counts": {
+          "unavailable": 100
+        },
+        "non_surface_links_by_type": {
+          "0": 2840,
+          "1": 1350
+        },
+        "first_entry": "pending_production_check",
+        "prompt_timing": "pending_production_check",
+        "generator_independence": "pending_provenance_check"
+      },
+      "transport": {
+        "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+        "export_integrity": "passed",
+        "manifest_sha256": "3d243c99312f2ef41b045936f97713982421a541fed48e21704177ed583cac96",
+        "events": 100,
+        "counts": {
+          "events": 100,
+          "tracks": 166247,
+          "points": 60949,
+          "hits": 0,
+          "links": 0
+        },
+        "events_without_bound_hgnd": 100,
+        "event_clock_counts": {
+          "unit_unverified": 100
+        },
+        "non_surface_links_by_type": {},
+        "first_entry": "pending_production_check",
+        "prompt_timing": "pending_production_check",
+        "generator_independence": "pending_provenance_check"
+      },
+      "tof_hit_acceptance": null
+    },
+    {
+      "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "events_with_exact_exported_tracks": 100,
+      "tracks": 167401,
+      "matched_surface_points": 1159,
+      "direction_counts": {
+        "2": 491,
+        "1": 668
+      },
+      "type6_direction_counts": {
+        "2": 559
+      },
+      "type6_crossing_order": {
+        "first_recorded_outside_to_inside": 559
+      },
+      "exceptional_type6_links": [],
+      "event_clock_counts": [
+        {
+          "status": "unit_unverified",
+          "raw": "0.0",
+          "unit": "native",
+          "count": 100
+        }
+      ],
+      "dst": {
+        "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+        "export_integrity": "passed",
+        "manifest_sha256": "a84c6b7b7b48851396df1ac7be7b7280237108d7f72bedaacc019c4770f63a4f",
+        "events": 100,
+        "counts": {
+          "events": 100,
+          "tracks": 167401,
+          "points": 1159,
+          "hits": 559,
+          "links": 4521
+        },
+        "events_without_bound_hgnd": 0,
+        "event_clock_counts": {
+          "unavailable": 100
+        },
+        "non_surface_links_by_type": {
+          "0": 2299,
+          "1": 1099
+        },
+        "first_entry": "pending_production_check",
+        "prompt_timing": "pending_production_check",
+        "generator_independence": "pending_provenance_check"
+      },
+      "transport": {
+        "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+        "export_integrity": "passed",
+        "manifest_sha256": "6b9441fe0cefae49eb17df03283cc38d48ad7990067f22b295d0969afce6641e",
+        "events": 100,
+        "counts": {
+          "events": 100,
+          "tracks": 167401,
+          "points": 62730,
+          "hits": 0,
+          "links": 0
+        },
+        "events_without_bound_hgnd": 100,
+        "event_clock_counts": {
+          "unit_unverified": 100
+        },
+        "non_surface_links_by_type": {},
+        "first_entry": "pending_production_check",
+        "prompt_timing": "pending_production_check",
+        "generator_independence": "pending_provenance_check"
+      },
+      "tof_hit_acceptance": null
+    },
+    {
+      "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "events_with_exact_exported_tracks": 100,
+      "tracks": 163511,
+      "matched_surface_points": 1118,
+      "direction_counts": {
+        "2": 470,
+        "1": 648
+      },
+      "type6_direction_counts": {
+        "2": 447
+      },
+      "type6_crossing_order": {
+        "first_recorded_outside_to_inside": 447
+      },
+      "exceptional_type6_links": [],
+      "event_clock_counts": [
+        {
+          "status": "unit_unverified",
+          "raw": "0.0",
+          "unit": "native",
+          "count": 100
+        }
+      ],
+      "dst": {
+        "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+        "export_integrity": "passed",
+        "manifest_sha256": "6fd0394dbf511c7883cd1c42088080497b2e3955b41b65b9f0bca70b751dd365",
+        "events": 100,
+        "counts": {
+          "events": 100,
+          "tracks": 163511,
+          "points": 1118,
+          "hits": 447,
+          "links": 3806
+        },
+        "events_without_bound_hgnd": 0,
+        "event_clock_counts": {
+          "unavailable": 100
+        },
+        "non_surface_links_by_type": {
+          "0": 1961,
+          "1": 946
+        },
+        "first_entry": "pending_production_check",
+        "prompt_timing": "pending_production_check",
+        "generator_independence": "pending_provenance_check"
+      },
+      "transport": {
+        "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+        "export_integrity": "passed",
+        "manifest_sha256": "5b25fedb5b2345221e9b5355eaf15ce0af85483076d093513751aa79fae11a77",
+        "events": 100,
+        "counts": {
+          "events": 100,
+          "tracks": 163511,
+          "points": 60633,
+          "hits": 0,
+          "links": 0
+        },
+        "events_without_bound_hgnd": 100,
+        "event_clock_counts": {
+          "unit_unverified": 100
+        },
+        "non_surface_links_by_type": {},
+        "first_entry": "pending_production_check",
+        "prompt_timing": "pending_production_check",
+        "generator_independence": "pending_provenance_check"
+      },
+      "tof_hit_acceptance": null
+    }
+  ],
+  "date": "2026-12-03",
+  "totals": {
+    "events": 300,
+    "matched_tracks": 497159,
+    "matched_surface_points": 3628,
+    "type6_first_recorded_outside_to_inside_same_arm_no_negative_delay": 1648,
+    "exceptional_type6_links": 0,
+    "tables_sha_verified": 30
+  },
+  "remaining_pair": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+  "clock_scope": "Native MC header clock is 0 for all 300 sampled rows. Header units and compatibility with the DST cell-time origin remain unverified.",
+  "proton_transport_reach": [
+    {
+      "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "events": 100,
+      "all_generated_primary_protons": 11131,
+      "primary_protons_in_shared_y": 6933,
+      "selected_tof_proxy": 3273,
+      "input_manifest_sha256": "3d243c99312f2ef41b045936f97713982421a541fed48e21704177ed583cac96",
+      "rapidity_grid_sha256": "d040a67239f39b8035d463a9408e1a91b0c21431ab72d55760e1fed5cc8d4e98",
+      "source_sha256": "042fbf09853816924c7776a594acd8558cee42055d73d54f4b2ca38a1932bfa7",
+      "scope": "MC primary-proton transported TOF-point reach in shared signed rapidity bins"
+    },
+    {
+      "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+      "events": 100,
+      "all_generated_primary_protons": 11159,
+      "primary_protons_in_shared_y": 7206,
+      "selected_tof_proxy": 3045,
+      "input_manifest_sha256": "6b9441fe0cefae49eb17df03283cc38d48ad7990067f22b295d0969afce6641e",
+      "rapidity_grid_sha256": "d040a67239f39b8035d463a9408e1a91b0c21431ab72d55760e1fed5cc8d4e98",
+      "source_sha256": "042fbf09853816924c7776a594acd8558cee42055d73d54f4b2ca38a1932bfa7",
+      "scope": "MC primary-proton transported TOF-point reach in shared signed rapidity bins"
+    },
+    {
+      "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+      "events": 100,
+      "all_generated_primary_protons": 11136,
+      "primary_protons_in_shared_y": 6920,
+      "selected_tof_proxy": 3236,
+      "input_manifest_sha256": "5b25fedb5b2345221e9b5355eaf15ce0af85483076d093513751aa79fae11a77",
+      "rapidity_grid_sha256": "d040a67239f39b8035d463a9408e1a91b0c21431ab72d55760e1fed5cc8d4e98",
+      "source_sha256": "042fbf09853816924c7776a594acd8558cee42055d73d54f4b2ca38a1932bfa7",
+      "scope": "MC primary-proton transported TOF-point reach in shared signed rapidity bins"
+    }
+  ],
+  "tof_dst_attempt": {
+    "status": "stopped_with_root_segmentation_violation",
+    "failure_site": "unknown; operator supplied no stack frames",
+    "output_present": false
+  },
+  "tof_dst_retry": {
+    "directory": "/scratch2/vboch/HGND/response_export_tof_probe_v2_20261203",
+    "output": "/scratch2/vboch/data/response_bmnsim_20261201/dst_tof_hits_pilot_v2_20261203.json",
+    "manifest_sha256": "19297d7134adf897fc0ef2526b7e59082a42b2a5a5698c79e11986872a634b5d",
+    "files_verified_after_copy": 13,
+    "scope": "Read only BmnTof400Hit and BmnTof700Hit, use GetRefIndex to validate hit owners against paired MC points. Merged contributors remain unmeasured.",
+    "state": "awaiting_operator_launch"
+  }
+}
