@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "reported_attempt": {
+    "state": "blocked_before_export",
+    "expected_transport_inputs": 4,
+    "present_transport_inputs": 3,
+    "missing_transport_input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "completed_transport_events": 0
+  },
+  "cross_arm_case": {
+    "state": "confirmed_in_dst_waiting_for_paired_transport",
+    "setting_mev": 90,
+    "batch": "500_1000",
+    "row": 22,
+    "cell_instance": 9,
+    "pdg_of_linked_track": 22,
+    "cell_arm": 1,
+    "linked_point_arm": 2,
+    "cell_time_raw": 29.094700196253708,
+    "linked_point_time_raw": 31.77792739868164
+  },
+  "tof": {
+    "transport_proxy": "At least one direct TOF400Point or TOF700Point.",
+    "dst_hit_check": "Owner of at least one stored BmnTof400Hit or BmnTof700Hit, validated via its MC-point reference. Count unique primary protons across walls.",
+    "source_commit": "8a35175ddcbdac61254efa15bad596c4b1f3298a",
+    "source_files": [
+      "macro/run/run_reco_bmn.C",
+      "detectors/tof1/BmnTof1HitProducer.cxx",
+      "detectors/tof1/BmnTof1HitProducerIdeal.cxx"
+    ],
+    "merged_contributions": "Additional contributors are recorded separately and do not assign the hit to more than one owner.",
+    "status": "implementation checked on a local fixture; actual hit counts require the NCX run and paired transport"
+  },
+  "delivery": {
+    "directory": "/scratch2/vboch/HGND/response_export_paired_pilot_20261203",
+    "checksum_manifest_sha256": "64d584af0eb459e19a30db37e731da950d4d9ffb888b1ab45c31e6af467efffa",
+    "payload_files_verified": 13,
+    "available_transport_rows_planned": 300,
+    "dst_hit_rows_planned": 400
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+    "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot0MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+    "source_mapping_status": "Exact NCX path supplied by the operator on 2026-12-01; ROOT branches and event identities await inspection.",
+    "tree": "auto"
+  },
+  {
+    "content": "ncx_0_1000/spot18/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+    "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot18MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_defaultSpot_10943245_999.mcini.root",
+    "source_mapping_status": "Exact NCX path supplied by the operator on 2026-12-01; ROOT branches and event identities await inspection.",
+    "tree": "auto"
+  },
+  {
+    "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+    "input": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/0_1000/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_545.mcini.root",
+    "source_mapping_status": "Exact NCX path supplied by the operator on 2026-12-01; ROOT branches and event identities await inspection.",
+    "tree": "auto"
+  }
+]

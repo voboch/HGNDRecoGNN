@@ -21,8 +21,15 @@ case "${1:-dst}" in
         branch_map="$reports/branch_map_transport_pilot_20261202.json"
         output="$output_root/transport_pilot_v2_20261203"
         ;;
+    transport-available)
+        manifest="$reports/input_bmnsim_pilot_available_20261203.json"
+        branch_map="$reports/branch_map_transport_pilot_20261202.json"
+        output="$output_root/transport_pilot_available_20261203"
+        ;;
+    tof)
+        ;;
     *)
-        echo "Usage: $0 [dst|transport]" >&2
+        echo "Usage: $0 [dst|transport|transport-available|tof]" >&2
         exit 2
         ;;
 esac
@@ -48,6 +55,13 @@ print("Surface point dictionary:", library, dictionary.GetClassVersion(), dictio
 PYTHON
 
 cd "$kit_dir"
+if [[ "${1:-}" == tof ]]; then
+    exec "$python" -B scripts/export_bmn_tof_pilot.py \
+      --dst-export-root "$output_root/dst_cells_pilot_v2_20261202" \
+      --inputs "$reports/input_bmndst_response_pilot_20261202.json" \
+      --load-lib "$ndet_library" \
+      --output "$output_root/dst_tof_hits_pilot_20261203.json"
+fi
 exec "$python" -B scripts/run_bmn_response_export.py \
   --manifest "$manifest" \
   --config "$branch_map" \
