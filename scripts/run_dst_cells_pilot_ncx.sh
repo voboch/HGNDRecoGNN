@@ -60,7 +60,7 @@ if [[ "${1:-}" == tof ]]; then
       --dst-export-root "$output_root/dst_cells_pilot_v2_20261202" \
       --inputs "$reports/input_bmndst_response_pilot_20261202.json" \
       --load-lib "$ndet_library" \
-      --output "$output_root/dst_tof_hits_pilot_v2_20261203.json"
+      --output "$output_root/dst_tof_hits_pilot_v3_20261203.json"
 fi
 exec "$python" -B scripts/run_bmn_response_export.py \
   --manifest "$manifest" \
