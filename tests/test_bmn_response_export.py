@@ -38,6 +38,32 @@ def test_clock_with_documented_units_and_missing_source():
         event_clock(tree_with_clock(float("nan")), config)
 
 
+def test_zero_transport_origin_keeps_header_units_unassigned():
+    config = {"event_time": {"mode": "zero_transport_origin",
+                             "branches": ["MCEventHeader.", "MCEventHeader"],
+                             "evidence": "simulated event clock"}}
+    result = event_clock(tree_with_clock(0), config)
+    assert result["EventTime_ns"] == 0
+    assert result["EventTimeUnit"] == "native"
+    with pytest.raises(ValueError, match="zero MC transport origin"):
+        event_clock(tree_with_clock(1), config)
+
+
+def test_hgnd_box_face_and_direction_keep_mismatches_unresolved():
+    geometry = {
+        "face_tolerance_cm": 0.001,
+        "arms": {"1": {"center_cm": [0, 0, 730], "half_sizes_cm": [22, 22, 24.8],
+                       "axes": [[1, 0, 0], [0, 1, 0], [0, 0, 1]]}},
+    }
+    row = {"ArmId": 1, "PlaneId": 5, "DirectionId": 2,
+           "X_cm": 0, "Y_cm": 0, "Z_cm": 705.2, "Px_GeV": 0, "Py_GeV": 0, "Pz_GeV": 1}
+    assert exporter.checked_box_face(row, geometry) == (1, 1)
+    assert exporter.checked_box_face({**row, "DirectionId": 1}, geometry) == (1, -1)
+    assert exporter.checked_box_face({**row, "Z_cm": 730}, geometry) == (-1, -1)
+    rear = {**row, "PlaneId": 6, "Z_cm": 754.8, "Pz_GeV": -1}
+    assert exporter.checked_box_face(rear, geometry) == (0, 1)
+
+
 def cell(signal, time=5.0, x=1.0):
     return SimpleNamespace(GetSignal=lambda: signal, GetTime=lambda: time,
                            GetX=lambda: x, GetY=lambda: 2., GetZ=lambda: 3.,

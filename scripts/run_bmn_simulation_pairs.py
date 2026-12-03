@@ -24,6 +24,10 @@ MAPS = {
     "transport": REPORTS / "branch_map_transport_pilot_20261202.json",
     "dst": REPORTS / "branch_map_dst_pilot_20261202.json",
 }
+FULL_MAPS = {
+    "transport": REPORTS / "branch_map_transport_full_20261203.json",
+    "dst": REPORTS / "branch_map_dst_full_20261203.json",
+}
 PREFIX = {"transport": "bmnsim_", "dst": "bmndst_"}
 
 
@@ -111,7 +115,7 @@ def checked_manifest(folder, identity, content, config, max_events):
     return manifest
 
 
-def compare_exports(dst, transport, count, hits):
+def compare_exports(dst, transport, count, hits, check_direction=False):
     """Check event alignment in order and resolve TOF references one event at a time."""
     totals = Counter()
     with ExitStack() as stack:
@@ -146,8 +150,11 @@ def compare_exports(dst, transport, count, hits):
                 if a["PDG"] == "2212" and a["MotherId"] == "-1":
                     protons.add(int(a["Id"]))
                 totals["exact_tracks"] += 1
+            point_fields = ("PointId", *POINT_IDENTITY, "EntranceSurface", "Inward")
+            if check_direction:
+                point_fields += ("DirectionId",)
             surface = {
-                role: [(p["PointId"], *(p[k] for k in POINT_IDENTITY)) for p in group[role, "points"]
+                role: [tuple(p[k] for k in point_fields) for p in group[role, "points"]
                        if p["collection"].startswith("surface:")]
                 for role in PREFIX
             }
@@ -172,16 +179,17 @@ def compare_exports(dst, transport, count, hits):
     return totals
 
 
-def run_pair(args):
-    raw_plan = args.plan.read_bytes()
-    plan_sha = sha256(raw_plan).hexdigest()
-    plan = json.loads(raw_plan)
-    pairs = plan["pairs"]
-    if plan["branch_map_sha256"] != {role: sha(path) for role, path in MAPS.items()}:
+def load_plan(path):
+    raw = path.read_bytes()
+    plan = json.loads(raw)
+    maps = FULL_MAPS if plan.get("full_export_config") == "smash_noabsorber_20261203" else MAPS
+    if plan["branch_map_sha256"] != {role: sha(path) for role, path in maps.items()}:
         raise ValueError("Branch maps differ from the inventory plan")
-    if not 1 <= args.pair <= len(pairs):
-        raise ValueError(f"Pair number must be in [1, {len(pairs)}]")
-    pair = pairs[args.pair - 1]
+    return plan, maps, sha256(raw).hexdigest()
+
+
+def run_pair(args, number, plan, maps, plan_sha):
+    pair = plan["pairs"][number - 1]
     content = pair["content"]
     key = Path(content)
     if key.is_absolute() or ".." in key.parts or len(key.parts) != 3:
@@ -197,12 +205,12 @@ def run_pair(args):
         print(f"Existing checked pair retained: {result}")
         return
     manifests = {}
-    for role in MAPS:
+    for role in maps:
         identity = pair[role]
         current = signature(Path(identity["input"]))
         if any(current[k] != identity[k] for k in ("input", "bytes", "mtime_ns")):
             raise ValueError(f"Input changed after inventory: {identity['input']}")
-    for role, config in MAPS.items():
+    for role, config in maps.items():
         identity = pair[role]
         folder = output / role
         if not folder.exists():
@@ -224,11 +232,18 @@ def run_pair(args):
         temporary.rename(hit_path)
     hits = read_part(hit_path, dst_manifest.read_bytes(), manifests["dst"])
     count = manifests["dst"]["entries_processed"]
-    totals = compare_exports(output / "dst", output / "transport", count, hits["rows"])
+    totals = compare_exports(output / "dst", output / "transport", count, hits["rows"],
+                             check_direction=maps == FULL_MAPS)
     write_new_json(result, {"state": "paired_rows_checked", "content": content,
                             "plan_sha256": plan_sha,
                             "input_rows": manifests["dst"]["entries_in_file"], "max_events": args.max_events,
                             "manifest_sha256": {r: sha(output / r / "manifest.json") for r in PREFIX},
+                            "surface_and_clock_scope": {
+                                "unresolved_surface_rows": manifests["transport"].get("unresolved_surface_geometry_rows"),
+                                "transport_event_clock_counts": manifests["transport"]["event_clock_counts"],
+                                "dst_clock": "Use the corresponding transport row for the event origin.",
+                                "prompt_window_applied": False,
+                            },
                             "tof_hits_sha256": sha(hit_path), "counts": totals,
                             "tof_scope": "Primary MC proton with at least one stored reference in TOF400 or TOF700. Additional merged contributors remain unknown."})
     print(result)
@@ -240,9 +255,14 @@ def main():
     plan = modes.add_parser("plan")
     plan.add_argument("--simulation-dir", type=Path, default=Path("/scratch2/shabanov/Simulation"))
     plan.add_argument("--output", type=Path, required=True)
+    full = modes.add_parser("full-plan", help="Use a frozen paired inventory with the checked HGND geometry and clock")
+    full.add_argument("--inventory", type=Path, required=True)
+    full.add_argument("--output", type=Path, required=True)
     run = modes.add_parser("run")
     run.add_argument("--plan", type=Path, required=True)
     run.add_argument("--pair", type=int, required=True, help="One-based position in the frozen plan")
+    run.add_argument("--through", type=int, help="Last pair in an inclusive serial range")
+    run.add_argument("--batch-receipt", type=Path, help="New JSON receipt for the selected range")
     run.add_argument("--output", type=Path, required=True)
     run.add_argument("--max-events", type=int, required=True, help="Rows per input; 0 means the whole pair")
     run.add_argument("--load-lib", required=True)
@@ -252,10 +272,39 @@ def main():
         write_new_json(args.output, result)
         print(f"{len(result['pairs'])} usable pathname pairs, {len(result['skipped'])} entries held back")
         return 0 if result["pairs"] else 1
+    if args.mode == "full-plan":
+        result, _, digest = load_plan(args.inventory)
+        if result.get("full_export_config") or not result["pairs"]:
+            parser.error("Expected the original nonempty pathname inventory")
+        result.update(full_export_config="smash_noabsorber_20261203", source_inventory_sha256=digest,
+                      branch_map_sha256={role: sha(path) for role, path in FULL_MAPS.items()})
+        write_new_json(args.output, result)
+        print(f"Pinned {len(result['pairs'])} available pairs for full export")
+        return 0
     if args.max_events < 0:
         parser.error("--max-events cannot be negative")
-    run_pair(args)
-    return 0
+    plan, maps, digest = load_plan(args.plan)
+    start = args.pair
+    stop = args.through if args.through is not None else start
+    if not 1 <= start <= stop <= len(plan["pairs"]):
+        parser.error(f"Require 1 <= --pair <= --through <= {len(plan['pairs'])}")
+    if start == stop and args.batch_receipt is None:
+        run_pair(args, start, plan, maps, digest)
+        return 0
+    if args.batch_receipt is None or args.batch_receipt.exists() or not args.batch_receipt.parent.is_dir():
+        parser.error("Specify a new --batch-receipt in an existing directory")
+    completed, failed = [], []
+    for number in range(start, stop + 1):
+        try:
+            run_pair(args, number, plan, maps, digest)
+        except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+            failed.append({"number": number, "error": str(exc)})
+            print(f"Pair {number}: {exc}", file=sys.stderr, flush=True)
+        else:
+            completed.append(number)
+    write_new_json(args.batch_receipt, {"plan_sha256": digest, "first_pair": start, "last_pair": stop,
+                                       "max_events": args.max_events, "completed": completed, "failed": failed})
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

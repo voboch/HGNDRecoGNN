@@ -1,0 +1,78 @@
+{
+  "require_surface_point_dictionary": true,
+  "entrance_surfaces": [],
+  "surface_geometry": {
+    "geometry_asset": "geometry/nDet_noFrame_Planes_RNF_TWODET_44x44cm_ZdistDET_1_730cm_rotY_-10.0deg_rotX_-4.50deg_ZdistDET_2_730cm_rotY_-10.0deg_rotX_4.50deg.root",
+    "geometry_sha256": "777a6f8eefdd53fee5c34520e86e2e987b831bbebf8f3bff15eecc45f9d2c255",
+    "bmnroot_revision": "097d0a46733d70eef58d21b698ffb75881fc2594",
+    "face_tolerance_cm": 0.001,
+    "arms": {
+      "1": {
+        "center_cm": [
+          -130.6656005312787,
+          59.22092545537736,
+          741.0414447424711
+        ],
+        "axes": [
+          [
+            0.984807753012208,
+            0.0,
+            0.17364817766693033
+          ],
+          [
+            0.013624278994535513,
+            0.996917333733128,
+            -0.0772671257671087
+          ],
+          [
+            -0.17311287828733268,
+            0.07845909572784494,
+            0.9817719193726432
+          ]
+        ],
+        "half_sizes_cm": [
+          22.0,
+          22.0,
+          24.8
+        ]
+      },
+      "2": {
+        "center_cm": [
+          -130.6656005312787,
+          -59.22092545537736,
+          741.0414447424711
+        ],
+        "axes": [
+          [
+            0.984807753012208,
+            0.0,
+            0.17364817766693033
+          ],
+          [
+            -0.013624278994535513,
+            0.996917333733128,
+            0.0772671257671087
+          ],
+          [
+            -0.17311287828733268,
+            -0.07845909572784494,
+            0.9817719193726432
+          ]
+        ],
+        "half_sizes_cm": [
+          22.0,
+          22.0,
+          24.8
+        ]
+      }
+    }
+  },
+  "event_time": {
+    "mode": "zero_transport_origin",
+    "branches": [
+      "MCEventHeader.",
+      "MCEventHeader"
+    ],
+    "evidence": "BmnRoot 097d0a46733d70eef58d21b698ffb75881fc2594: detectors/ndet/BmnNdet.cxx writes VMC track time in ns. Transport pilot has zero MC header and primary start times in all 400 events. Validate both invariants during export."
+  }
+}

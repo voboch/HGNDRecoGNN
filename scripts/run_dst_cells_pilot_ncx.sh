@@ -26,10 +26,10 @@ case "${1:-dst}" in
         branch_map="$reports/branch_map_transport_pilot_20261202.json"
         output="$output_root/transport_pilot_available_20261203"
         ;;
-    tof|simulation-plan|simulation-run)
+    tof|simulation-plan|simulation-full-plan|simulation-run)
         ;;
     *)
-        echo "Usage: $0 [dst|transport|transport-available|tof|simulation-plan|simulation-run]" >&2
+        echo "Usage: $0 [dst|transport|transport-available|tof|simulation-plan|simulation-full-plan|simulation-run]" >&2
         exit 2
         ;;
 esac
@@ -39,10 +39,13 @@ source "$BMNROOT_CONFIG"
 export LD_LIBRARY_PATH="$ndet_build/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 hash -r
 python=$(command -v python3)
-if [[ "${1:-}" == simulation-plan ]]; then
-    shift
-    exec "$python" -B "$kit_dir/scripts/run_bmn_simulation_pairs.py" plan "$@"
-fi
+case "${1:-}" in
+    simulation-plan|simulation-full-plan)
+        mode=${1#simulation-}
+        shift
+        exec "$python" -B "$kit_dir/scripts/run_bmn_simulation_pairs.py" "$mode" "$@"
+        ;;
+esac
 "$python" -B - "$ndet_library" <<'PYTHON'
 import sys
 print("Python:", sys.executable, flush=True)

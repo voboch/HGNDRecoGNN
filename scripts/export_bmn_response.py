@@ -157,6 +157,10 @@ def event_clock(tree, config):
     spec = config.get("event_time")
     if spec is None:
         branches, getter, unit = ("MCEventHeader.", "MCEventHeader"), "GetT", "native"
+    elif spec.get("mode") == "zero_transport_origin":
+        branches, getter, unit = tuple(spec["branches"]), "GetT", "native"
+        if not spec.get("evidence", "").strip():
+            raise ValueError("Fixed transport origin needs a production reference")
     else:
         branches, getter, unit = (spec["branch"],), spec["getter"], spec["unit"]
         if unit not in ("ns", "us", "ms", "s") or not spec.get("evidence", "").strip():
@@ -166,6 +170,12 @@ def event_clock(tree, config):
         if not callable(getattr(header, getter, None)):
             continue
         raw = float(need(header, (getter,)))
+        if spec and spec.get("mode") == "zero_transport_origin":
+            if raw != 0:
+                raise ValueError(f"Expected a zero MC transport origin, got {raw}")
+            return dict(EventTimeRaw=raw, EventTimeUnit=unit,
+                        EventTimeSource=f"{branch.rstrip('.')}.{getter}",
+                        EventTimeStatus="zero_transport_origin", EventTime_ns=0.)
         ns = None
         if unit != "native":
             ns = raw * {"ns": 1., "us": 1.e3, "ms": 1.e6, "s": 1.e9}[unit]
@@ -195,7 +205,27 @@ def positive_cell(cell, identity, index, instance):
         raise ValueError(f"{identity['content']}, Row={identity['Row']}, cell={index}: {exc}") from exc
 
 
-def point_row(point, identity, collection, index, entrance):
+def checked_box_face(row, geometry):
+    arm_id = row["ArmId"]
+    plane = row["PlaneId"]
+    if arm_id not in (1, 2) or plane not in range(1, 7):
+        return -1, -1
+    arm = geometry["arms"][str(int(arm_id))]
+    offset = [row[f"{k}_cm"] - center for k, center in zip("XYZ", arm["center_cm"])]
+    local = [sum(x * a for x, a in zip(offset, axis)) for axis in arm["axes"]]
+    axis, side = divmod(int(plane) - 1, 2)
+    sign = 2 * side - 1
+    half = arm["half_sizes_cm"]
+    eps = geometry["face_tolerance_cm"]
+    if abs(local[axis] - sign * half[axis]) >= eps or any(abs(x) > h + eps for x, h in zip(local, half)):
+        return -1, -1
+    dot = sign * sum(row[f"P{k}_GeV"] * a for k, a in zip("xyz", arm["axes"][axis]))
+    expected = 2 if dot < 0 else 1 if dot > 0 else 0
+    direction = row["DirectionId"]
+    return int(plane == 5), int(direction == 2) if direction in (1, 2) and direction == expected else -1
+
+
+def point_row(point, identity, collection, index, entrance, geometry=None):
     row = dict(
         identity,
         collection=collection,
@@ -237,6 +267,8 @@ def point_row(point, identity, collection, index, entrance):
         if normal
         else -1
     )
+    if collection == "surface" and geometry is not None:
+        row["EntranceSurface"], row["Inward"] = checked_box_face(row, geometry)
     return row
 
 
@@ -434,6 +466,11 @@ def export(args):
         "Raw stored GetNPoints counters. Filling and agreement with point collections "
         "must be established on the production before use as a reach selection."
     )
+    geometry = config.get("surface_geometry")
+    if geometry is not None:
+        if (set(geometry["arms"]) != {"1", "2"} or geometry["face_tolerance_cm"] <= 0
+                or not geometry.get("geometry_sha256")):
+            raise ValueError("Invalid HGND box geometry")
     entrance = {}
     for item in config.get("entrance_surfaces", []):
         normal = tuple(float(v) for v in item["outward_normal"])
@@ -459,7 +496,8 @@ def export(args):
     }
     totals = {key: 0 for key in specs}
     clock_status = {}
-    entrance_points = inward_points = 0
+    entrance_points = inward_points = unresolved_surface_rows = 0
+    fixed_transport_origin = (config.get("event_time") or {}).get("mode") == "zero_transport_origin"
     with ExitStack() as stack:
         writers = {}
         for key, fields in specs.items():
@@ -508,6 +546,8 @@ def export(args):
                 ):
                     values[field] = float(need(track, (getter,)))
                 values["StartTime_ns"] = member(track, ("GetStartT",))
+                if primary and fixed_transport_origin and float(values["StartTime_ns"]) != 0:
+                    raise ValueError(f"{args.content}, Row={row_index}, track={index}: nonzero primary start time")
                 get_n_points = getattr(track, "GetNPoints", None)
                 for field, detector in counter_ids.items():
                     value = (
@@ -531,12 +571,13 @@ def export(args):
                         surfaces = points
                     for index in range(points.GetEntriesFast()):
                         try:
-                            point = point_row(points.At(index), identity, family, index, entrance)
+                            point = point_row(points.At(index), identity, family, index, entrance, geometry)
                         except (AttributeError, TypeError, ValueError) as exc:
                             raise ValueError(f"{args.content}, Row={row_index}, {name}[{index}]: {exc}") from exc
                         point["collection"] = family + ":" + name
                         entrance_points += point["EntranceSurface"] == 1
-                        inward_points += point["Inward"] == 1
+                        inward_points += point["EntranceSurface"] == 1 and point["Inward"] == 1
+                        unresolved_surface_rows += geometry is not None and family == "surface" and point["Inward"] < 0
                         if not 0 <= point["Id"] < len(tracks):
                             raise ValueError(f"Invalid point MC track: {name}/{index}")
                         writers["points"].writerow(point)
@@ -640,14 +681,20 @@ def export(args):
             "momenta": "GeV/c",
             "energies": "GeV",
             "point_time": "ns; verify production class",
-            "start_time": "native GetStartT units; verify production",
+            "start_time": "ns (CbmMCTrack::GetStartT)" if geometry is not None
+                          else "native GetStartT units; verify production",
+            **({"hgnd_surface_time": "ns, VMC event clock", "hgnd_cell_time": "ns, digit threshold clock"}
+               if geometry is not None else {}),
         },
         event_clock_counts=clock_status,
-        entrance_map_configured=bool(entrance),
+        entrance_map_configured=bool(entrance) or geometry is not None,
         mapped_surface_points=entrance_points,
         inward_mapped_surface_points=inward_points,
-        entrance_definition_resolved=False,
-        entrance_validation="First front entry and orientation require a production pilot.",
+        unresolved_surface_geometry_rows=unresolved_surface_rows if geometry is not None else None,
+        entrance_definition_resolved=geometry is not None and unresolved_surface_rows == 0,
+        entrance_validation=("Each surface row was checked against the pinned HGND arm envelope. "
+                             "First entry and prompt-response selection remain downstream."
+                             if geometry is not None else "First front entry and orientation require a production pilot."),
         bmn_reach_status="transport-point MC proxy; no tracking/PID efficiency applied",
         event_key="(content, Row); Row is the zero-based TTree entry, including zero-hit events",
     )

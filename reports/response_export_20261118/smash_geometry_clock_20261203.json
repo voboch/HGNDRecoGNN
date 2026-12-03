@@ -1,0 +1,55 @@
+{
+  "state": "geometry_and_simulated_clock_checked_on_pilot",
+  "events": 400,
+  "source": {
+    "bmnroot_revision": "097d0a46733d70eef58d21b698ffb75881fc2594",
+    "geometry_file": "geometry/nDet_noFrame_Planes_RNF_TWODET_44x44cm_ZdistDET_1_730cm_rotY_-10.0deg_rotX_-4.50deg_ZdistDET_2_730cm_rotY_-10.0deg_rotX_4.50deg.root",
+    "geometry_sha256": "777a6f8eefdd53fee5c34520e86e2e987b831bbebf8f3bff15eecc45f9d2c255",
+    "geometry_match": "Independent comparison of the two ROOT box matrices with saved crossing positions and momentum signs on all 12 faces. The owner production macro and generated geometry file are not mounted locally.",
+    "code": {
+      "faces_and_direction": "detectors/ndet/BmnNdetGeo.h:25, detectors/ndet/BmnNdetGeo.cxx:21",
+      "surface_clock": "detectors/ndet/BmnNdet.cxx:106",
+      "digit_clock": "detectors/ndet/BmnNdet.cxx:147, detectors/ndet/BmnNdetDigitizer.cxx:92",
+      "cell_clock": "reconstruction/ndet/BmnNdetReconstructor.cxx:158",
+      "primary_and_start_clock": "generators/MpdUnigenGenerator.cxx:110, generators/MpdUnigenGenerator.cxx:143, base/data/CbmMCTrack.cxx:92"
+    }
+  },
+  "geometry": {
+    "front_plane_id": 5,
+    "front_is_local_negative_z": true,
+    "from_outside_direction_id": 2,
+    "from_inside_direction_id": 1,
+    "arm_1_front_outward_normal": [0.17311287828733268, -0.07845909572784494, -0.9817719193726432],
+    "arm_2_front_outward_normal": [0.17311287828733268, 0.07845909572784494, -0.9817719193726432],
+    "native_face_tolerance_cm": 0.001,
+    "surface_points_checked": 4683,
+    "direction_disagreements": 0,
+    "points_outside_face_bounds_with_native_tolerance": 0,
+    "maximum_abs_normal_residual_cm": 0.00013052274089631055
+  },
+  "timing": {
+    "scope": "Simulated VMC event origin for transport points and MC digit threshold time copied to reconstructed HGND cells by BmnRoot. A nonzero production offset or detector timing resolution is not estimated here.",
+    "raw_mc_header_get_t_zero_events": 400,
+    "primary_mc_track_start_time_zero_tracks": 118130,
+    "primary_mc_tracks_checked": 118130,
+    "event_origin_ns": 0,
+    "dst_event_origin_join": "Use paired transport Row within the same planned content.",
+    "prompt_window": null
+  },
+  "entry_energy": {
+    "unique_neutrons_with_first_recorded_inward_front_crossing": 363,
+    "entry_and_birth_energy_abs_difference_at_least_1_mev": 18,
+    "maximum_abs_difference_gev": 0.21305026077475264,
+    "energy_band_changes_for_edges_0p3_1_2_4_gev": 0,
+    "example": {
+      "content": "ncx_0_1000/spot0/bmnsim_smash_xecs_2.87gev_hardSkyrme_zeroSpot_11548352_999.mcini.root",
+      "row": 27,
+      "track_id": 1189,
+      "surface_point_id": 4,
+      "birth_kinetic_energy_gev": 0.23856686325552512,
+      "entry_kinetic_energy_gev": 0.025516602480772477
+    },
+    "decision": "Compute first-entry kinetic energy from the stored surface momentum and the matched neutron mass. Preserve birth energy for diagnostics."
+  },
+  "pilot_acceptance": "four_pair_pilot_acceptance_20261203.json"
+}
