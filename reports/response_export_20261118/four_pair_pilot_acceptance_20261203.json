@@ -1,0 +1,147 @@
+{
+  "state": "four_pilot_pairs_checked",
+  "checked_on": "2026-12-03",
+  "prior_transport_receipt": {
+    "file": "three_pair_transport_acceptance_20261203.json",
+    "sha256": "29f8d54f0aebff0262d474be6dead185958c2f475fff452fd702dddafaa1b28b"
+  },
+  "prior_tof_receipt": {
+    "file": "three_pair_tof_acceptance_20261203.json",
+    "sha256": "5391b95d9e5d5d2f44c8ac4f579562b1582e8187734747dd717f6f540558c5eb"
+  },
+  "fourth_pair": {
+    "number": 2373,
+    "ncx_relative_path": "available.C7sQ8C/pilot_100/ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "pair_receipt_sha256": "3798995fb718f0d4bb9fb2e6c55d247c7bd7566066333231452b83b5588a906e",
+    "plan_sha256": "795d05be33947b3d1c1cae190285f6580c335a838f5d896e054f9c9a69e966a5",
+    "manifest_sha256": {
+      "transport": "63efc572b2e05d45809d573e9cbed5d3086273a4293c00ad12e951f45a4920de",
+      "dst": "7e664fa5eb06c05157f901ce9a80f065278e946e6e1e5a705ec40a380c3ec6dc"
+    },
+    "tof_hits_sha256": "1dd0982d3dff8956e2711fde2168f37bfbc2499972b7f733fb716370fbcd024e",
+    "dst_input_sha256_matches_old_location": "4463abc7bfd6f79cf5236eb81a4a6c599e40f6eab0458224ef457d9fd2420788",
+    "dst_tables_exact_on_original_fields_after_content_rekey": {
+      "events": 100,
+      "tracks": 165766,
+      "points": 1055,
+      "hits": 451,
+      "links": 3883
+    },
+    "dst_and_transport_raw_surface_directions_exact": true,
+    "tof": {
+      "primary_protons": 11223,
+      "by_wall": {
+        "tof400": {
+          "hits": 2958,
+          "unresolved": 0,
+          "primary_protons_with_hit": 999
+        },
+        "tof700": {
+          "hits": 5440,
+          "unresolved": 0,
+          "primary_protons_with_hit": 2423
+        }
+      },
+      "primary_protons_with_any_verified_tof_hit": 2837,
+      "unresolved_hits_remain_unknown": true,
+      "merged_contributions": null
+    },
+    "primary_protons_in_shared_y": 7615,
+    "primary_protons_with_transport_point_in_shared_y": 2989,
+    "primary_protons_with_hit_in_shared_y": 2837
+  },
+  "transport_totals": {
+    "events": 400,
+    "tracks": 662925,
+    "matched_surface_points": 4683,
+    "raw_direction_counts": {
+      "2": 1893,
+      "1": 2790
+    },
+    "surface_link_checks": {
+      "5": 2109,
+      "6": 2099,
+      "type6_linked_surface_time_strictly_before_cell": 2098,
+      "type6_same_arm_and_surface_time_strictly_before_cell": 2098,
+      "type6_equal_time": 0
+    },
+    "event_clock_raw_zero_with_units_unverified_events": 400
+  },
+  "cross_arm_case": {
+    "status": "verified_in_dst_and_paired_transport",
+    "surface_links_with_different_arm": [
+      [
+        "5",
+        22,
+        9,
+        1069,
+        7
+      ],
+      [
+        "6",
+        22,
+        9,
+        1069,
+        7
+      ]
+    ],
+    "point_order": {
+      "row": 22,
+      "cell": 9,
+      "cell_arm": 1,
+      "cell_time": 29.094700196253708,
+      "point_time_difference": -2.6832272024279327,
+      "track": 1069,
+      "pdg": 22,
+      "linked_point": 7,
+      "link_order": "first_recorded_outside_to_inside",
+      "crossings": [
+        {
+          "PointId": "6",
+          "ArmId": "1",
+          "PlaneId": "3",
+          "DirectionId": "1",
+          "Time_ns": "29.31498146057129"
+        },
+        {
+          "PointId": "7",
+          "ArmId": "2",
+          "PlaneId": "4",
+          "DirectionId": "2",
+          "Time_ns": "31.77792739868164"
+        }
+      ]
+    },
+    "linked_photon_1069_daughter_in_cell_mc_track_links": {
+      "id": 1072,
+      "pdg": 11,
+      "mother_id": 1069
+    },
+    "source": {
+      "bmnroot_commit": "52615613203c008a0d758f107ab2b0f62f3dbd4f",
+      "files": [
+        "detectors/ndet/BmnNdet.cxx",
+        "detectors/ndet/BmnNdetDigitizer.cxx"
+      ],
+      "mechanism_consistent_with_observation": "GetSurfacePoint scans stored crossings by track and follows mothers without arm, direction or time filters. The digitizer copies the threshold-crossing contribution's surface reference into type 6."
+    },
+    "usage": "Keep raw links for audit. This cross-arm reference does not identify a prompt response to the linked entrance."
+  },
+  "tof_totals": {
+    "events": 400,
+    "primary_protons_in_shared_y": 28674,
+    "primary_protons_with_transport_point": 12543,
+    "primary_protons_with_stored_hit_reference": 11900,
+    "primary_protons_with_stored_hit_reference_in_both_walls": 2287,
+    "hit_rows": 35050,
+    "unresolved_hit_rows": 0
+  },
+  "tof_scope": "Primary MC protons in the shared rapidity range with at least one reconstructed hit whose stored reference identifies the proton transport point. Join by production content, row, wall and MC point index. Count each proton once across walls.",
+  "rapidity_grid_sha256": "d040a67239f39b8035d463a9408e1a91b0c21431ab72d55760e1fed5cc8d4e98",
+  "rapidity_convention": "Shared signed rapidity bins shifted by the fixed-target NN center-of-mass rapidity. Acceptance count uses the full shared interval [-1.1, 1.4) in those coordinates.",
+  "merged_contributions": null,
+  "open_checks": [
+    "Verify front-surface roles and the common event/cell/point time convention before constructing the prompt signal population.",
+    "Confirm production provenance before independent closure."
+  ]
+}
