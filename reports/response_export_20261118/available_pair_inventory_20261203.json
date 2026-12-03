@@ -1,0 +1,22 @@
+{
+  "state": "pathname_inventory_checked",
+  "checked_on": "2026-12-03",
+  "ncx_plan": "/scratch2/vboch/data/response_bmnsim_20261201/available.C7sQ8C/pairs.json",
+  "plan_sha256": "795d05be33947b3d1c1cae190285f6580c335a838f5d896e054f9c9a69e966a5",
+  "usable_path_pairs": 2373,
+  "by_spot_mev": {"0": 496, "18": 993, "90": 884},
+  "skipped_directory": "/scratch2/shabanov/Simulation/Smash_XeCs_2870MeV_Spot90MeV_NoAbsorber/500_1000",
+  "skip_reason": "Directory absent on NCX at inventory time.",
+  "spot90_prior_path_inventory_sha256": "b38849da755370c0978b928b63e7856122b9c952882c4dea368ec9f61effc94e",
+  "spot90_current_dst_basenames_equal_prior_two_batch_union": true,
+  "prior_500_1000_basenames_in_current_0_1000": 497,
+  "pair_to_check": {
+    "number": 2373,
+    "content": "ncx_0_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "previous_content": "ncx_500_1000/spot90/bmnsim_smash_xecs_2.87gev_hardSkyrme_bigSpot_11358698_999.mcini.root",
+    "dst_size_and_mtime_match_previous_export": true,
+    "previous_dst_input_sha256": "4463abc7bfd6f79cf5236eb81a4a6c599e40f6eab0458224ef457d9fd2420788",
+    "next_check": "Export 100 events, compare DST input SHA-256, verify HGND cross-arm record and TOF hit references."
+  },
+  "scope": "Filesystem inventory and prior DST basename comparison. ROOT content equality after relocation remains pending."
+}
