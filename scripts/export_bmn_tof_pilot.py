@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export reconstructed TOF hit references for the accepted DST pilot rows."""
+"""Export reconstructed TOF hit references for completed DST exports."""
 
 import argparse
 from hashlib import sha256
@@ -41,8 +41,8 @@ def accepted_input(manifest):
 def export_hits(manifest_path, library):
     raw = manifest_path.read_bytes()
     manifest = json.loads(raw)
-    if manifest["state"] != "complete" or manifest["entries_processed"] != 100:
-        raise ValueError(f"{manifest_path}: expected a completed 100-row DST pilot")
+    if manifest["state"] != "complete" or not 0 < manifest["entries_processed"] <= manifest["entries_in_file"]:
+        raise ValueError(f"{manifest_path}: expected a complete DST export with a valid row range")
     path = accepted_input(manifest)
     print(f"Opening accepted DST: {path.name}", file=sys.stderr, flush=True)
     tof_library = str(Path(library).with_name("libTOF1.so"))
@@ -115,6 +115,8 @@ def export_pilot(args):
         manifest_path = args.dst_export_root / item["content"] / "manifest.json"
         raw = manifest_path.read_bytes()
         manifest = json.loads(raw)
+        if manifest["entries_processed"] != 100:
+            raise ValueError(f"{manifest_path}: expected 100 pilot rows")
         if (manifest["content"], manifest["input"]) != (item["content"], item["input"]):
             raise ValueError(f"{manifest_path}: accepted DST differs from the pilot inputs")
         part = parts / f"{index:02}.json"

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Export the four DST files or their matching transport sample.
+# Launch BM@N simulation inventories and response exports on NCX.
 
 set -e
 
@@ -26,10 +26,10 @@ case "${1:-dst}" in
         branch_map="$reports/branch_map_transport_pilot_20261202.json"
         output="$output_root/transport_pilot_available_20261203"
         ;;
-    tof)
+    tof|simulation-plan|simulation-run)
         ;;
     *)
-        echo "Usage: $0 [dst|transport|transport-available|tof]" >&2
+        echo "Usage: $0 [dst|transport|transport-available|tof|simulation-plan|simulation-run]" >&2
         exit 2
         ;;
 esac
@@ -39,6 +39,10 @@ source "$BMNROOT_CONFIG"
 export LD_LIBRARY_PATH="$ndet_build/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 hash -r
 python=$(command -v python3)
+if [[ "${1:-}" == simulation-plan ]]; then
+    shift
+    exec "$python" -B "$kit_dir/scripts/run_bmn_simulation_pairs.py" plan "$@"
+fi
 "$python" -B - "$ndet_library" <<'PYTHON'
 import sys
 print("Python:", sys.executable, flush=True)
@@ -55,6 +59,10 @@ print("Surface point dictionary:", library, dictionary.GetClassVersion(), dictio
 PYTHON
 
 cd "$kit_dir"
+if [[ "${1:-}" == simulation-run ]]; then
+    shift
+    exec "$python" -B scripts/run_bmn_simulation_pairs.py run --load-lib "$ndet_library" "$@"
+fi
 if [[ "${1:-}" == tof ]]; then
     exec "$python" -B scripts/export_bmn_tof_pilot.py \
       --dst-export-root "$output_root/dst_cells_pilot_v2_20261202" \
